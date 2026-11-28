@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T18:49:42.046616Z",
+  "generatedAt": "2026-11-28T19:04:47.747135Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-28T18:40:12Z",
-    "fetchedAt": "2026-11-28T18:49:42.046616Z",
+    "sourceAt": "2026-11-28T19:03:14Z",
+    "fetchedAt": "2026-11-28T19:04:47.747135Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811443212
+            "end": 1811444594
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "284dfc3f54957d041094b7801619b57880f3f2ed8178ad7658d264da716170ea"
+    "sha256": "19a47ba0a093027fe669abc61a733ffd8a494a49cf64e4fdb9b24d61c8caedad"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-28T18:49:42.046616Z",
+    "fetchedAt": "2026-11-28T19:04:47.747135Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

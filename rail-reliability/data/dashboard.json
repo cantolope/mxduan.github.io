@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T19:38:43.397988Z",
+  "generatedAt": "2026-11-29T19:53:44.868291Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-11-29T19:34:13Z",
-    "fetchedAt": "2026-11-29T19:38:43.397988Z",
+    "fetchedAt": "2026-11-29T19:53:44.868291Z",
     "state": "ok",
     "alerts": [
       {
@@ -46,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-29T19:38:43.397988Z",
+    "fetchedAt": "2026-11-29T19:53:44.868291Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

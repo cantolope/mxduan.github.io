@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T05:36:29.742272Z",
+  "generatedAt": "2026-11-29T05:51:32.418548Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-29T05:02:50Z",
-    "fetchedAt": "2026-11-29T05:36:29.742272Z",
+    "sourceAt": "2026-11-29T05:47:13Z",
+    "fetchedAt": "2026-11-29T05:51:32.418548Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278406:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica Center-York College-bound [E] trains are delayed while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1795930834,
+            "end": null
+          }
+        ],
+        "createdAt": 1795930834,
+        "updatedAt": 1795930834
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811480569
+            "end": 1811483233
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "6079538326316726fa0a71b8917e4979670ff66be9e2507be85f456132c6fc3a"
+    "sha256": "4b46df131008a431d8450b3b191a4992c7da4cbdd409d93a0b6fe66291e6d23d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-29T05:36:29.742272Z",
+    "fetchedAt": "2026-11-29T05:51:32.418548Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

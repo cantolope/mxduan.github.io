@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T05:51:32.418548Z",
+  "generatedAt": "2026-11-29T06:06:35.446283Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-29T05:47:13Z",
-    "fetchedAt": "2026-11-29T05:51:32.418548Z",
+    "sourceAt": "2026-11-29T06:05:24Z",
+    "fetchedAt": "2026-11-29T06:06:35.446283Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Jamaica Center-York College-bound [E] trains are delayed while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "description": "",
+        "header": "[E] trains are delayed in both directions while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
+        "description": "Boarding Changes:\nJamaica Center-York College-bound [E] trains will arrive and depart on Manhattan-bound tracks at Jamaica-Van Wyck and Sutphin Blvd/Archer Av-JFK Airport.",
         "periods": [
           {
             "start": 1795930834,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1795930834,
-        "updatedAt": 1795930834
+        "updatedAt": 1795932323
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811483233
+            "end": 1811484324
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4b46df131008a431d8450b3b191a4992c7da4cbdd409d93a0b6fe66291e6d23d"
+    "sha256": "ad3dab3145d8b460ec17e34b896804667500308bc78ca1c2dd8fd1b3220ff82c"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-29T05:51:32.418548Z",
+    "fetchedAt": "2026-11-29T06:06:35.446283Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

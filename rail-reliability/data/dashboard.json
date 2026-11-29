@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T16:08:06.289269Z",
+  "generatedAt": "2026-11-29T16:23:07.387420Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-29T16:00:29Z",
-    "fetchedAt": "2026-11-29T16:08:06.289269Z",
+    "sourceAt": "2026-11-29T16:13:21Z",
+    "fetchedAt": "2026-11-29T16:23:07.387420Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278435:32",
+        "type": "Reroute",
+        "planned": false,
+        "priority": 32,
+        "header": "Downtown [E] trains are running via the [F] line from 5 Av/53 St to W 4 St-Wash Sq.",
+        "description": "What's Happening? \nWe are requesting EMS for someone in need of medical assistance on a train at 7 Av. \n\nExpect delays on downtown [F] trains while they share the track with rerouted trains.",
+        "periods": [
+          {
+            "start": 1795968564,
+            "end": null
+          }
+        ],
+        "createdAt": 1795968564,
+        "updatedAt": 1795968800
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811520029
+            "end": 1811520801
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "865de8d1d4410e8dbaee845bdc934d9d355ef8443b54c6a07848bc77270cf756"
+    "sha256": "78a782eb2f62a306ccd02910192e0a5d84ba887d2435bc49b63b36f4087f893a"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-29T16:08:06.289269Z",
+    "fetchedAt": "2026-11-29T16:23:07.387420Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

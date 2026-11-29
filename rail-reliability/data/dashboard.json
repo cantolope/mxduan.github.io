@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T16:23:07.387420Z",
+  "generatedAt": "2026-11-29T16:38:11.868694Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-29T16:13:21Z",
-    "fetchedAt": "2026-11-29T16:23:07.387420Z",
+    "sourceAt": "2026-11-29T16:25:49Z",
+    "fetchedAt": "2026-11-29T16:38:11.868694Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:278435:32",
-        "type": "Reroute",
+        "id": "lmm:alert:278435:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 32,
-        "header": "Downtown [E] trains are running via the [F] line from 5 Av/53 St to W 4 St-Wash Sq.",
-        "description": "What's Happening? \nWe are requesting EMS for someone in need of medical assistance on a train at 7 Av. \n\nExpect delays on downtown [F] trains while they share the track with rerouted trains.",
+        "priority": 26,
+        "header": "Downtown [E] trains are running with delays after EMS responded to someone in need of medical assistance on a train at 7 Av.",
+        "description": "Downtown [E] trains have resumed making scheduled stops.",
         "periods": [
           {
             "start": 1795968564,
-            "end": null
+            "end": 1795970400
           }
         ],
         "createdAt": 1795968564,
-        "updatedAt": 1795968800
+        "updatedAt": 1795969549
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811520801
+            "end": 1811521547
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "78a782eb2f62a306ccd02910192e0a5d84ba887d2435bc49b63b36f4087f893a"
+    "sha256": "787a7a7443d3695debf170c5662b48fe766abfa1a67baa2ae3d63fee9fce597b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-29T16:23:07.387420Z",
+    "fetchedAt": "2026-11-29T16:38:11.868694Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

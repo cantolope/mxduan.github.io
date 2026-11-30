@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T13:56:35.651305Z",
+  "generatedAt": "2026-11-30T14:11:40.013628Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T13:43:30Z",
-    "fetchedAt": "2026-11-30T13:56:35.651305Z",
+    "sourceAt": "2026-11-30T14:04:47Z",
+    "fetchedAt": "2026-11-30T14:11:40.013628Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278552:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E][F] trains are running with delays after we addressed a signal problem at 5 Av/53 St.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796044664,
-            "end": null
-          }
-        ],
-        "createdAt": 1796044664,
-        "updatedAt": 1796044961
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811598210
+            "end": 1811599483
           }
         ],
         "createdAt": 1784303199,
@@ -58,33 +42,21 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "805498be15fa3f4618bb8216995f2ffd32a7f40ce78f230103c15a2d9ba2ea6b"
+    "sha256": "760d0f69b78f2fb74db284ce88c536f063b4a923416135d009faf413ecc4035d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T13:56:35.651305Z",
+    "fetchedAt": "2026-11-30T14:11:40.013628Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Part Suspended",
-        "reason": "Victoria Line: No service between Highbury & Islington and Warren Street, and MINOR DELAYS on the rest of the line while we fix a faulty train at Euston.",
+        "label": "Severe Delays",
+        "reason": "Victoria Line: Severe delays due to an earlier faulty train at Euston. London Buses, Weaver line, Suffragette line, Great Northern, Thameslink, Greater Anglia and South Western Railway are accepting valid tickets via any reasonable route.",
         "validity": [
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-11-30T13:55:47Z",
-            "toDate": "2026-11-30T16:55:58Z",
-            "isNow": true
-          }
-        ]
-      },
-      {
-        "label": "Minor Delays",
-        "reason": "Victoria Line: No service between Highbury & Islington and Warren Street, and MINOR DELAYS on the rest of the line while we fix a faulty train at Euston.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-11-30T13:55:47Z",
+            "fromDate": "2026-11-30T14:01:46Z",
             "toDate": "2026-12-01T01:29:00Z",
             "isNow": true
           }

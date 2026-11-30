@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T13:41:34.191871Z",
+  "generatedAt": "2026-11-30T13:56:35.651305Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T13:36:18Z",
-    "fetchedAt": "2026-11-30T13:41:34.191871Z",
+    "sourceAt": "2026-11-30T13:43:30Z",
+    "fetchedAt": "2026-11-30T13:56:35.651305Z",
     "state": "ok",
     "alerts": [
       {
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811597777
+            "end": 1811598210
           }
         ],
         "createdAt": 1784303199,
@@ -58,18 +58,37 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "abd778a990412e03caeed5d335db57755eb23bb5a02040fccf1e6f1ab2ddbcee"
+    "sha256": "805498be15fa3f4618bb8216995f2ffd32a7f40ce78f230103c15a2d9ba2ea6b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T13:41:34.191871Z",
+    "fetchedAt": "2026-11-30T13:56:35.651305Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Part Suspended",
+        "reason": "Victoria Line: No service between Highbury & Islington and Warren Street, and MINOR DELAYS on the rest of the line while we fix a faulty train at Euston.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-11-30T13:55:47Z",
+            "toDate": "2026-11-30T16:55:58Z",
+            "isNow": true
+          }
+        ]
+      },
+      {
+        "label": "Minor Delays",
+        "reason": "Victoria Line: No service between Highbury & Islington and Warren Street, and MINOR DELAYS on the rest of the line while we fix a faulty train at Euston.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-11-30T13:55:47Z",
+            "toDate": "2026-12-01T01:29:00Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

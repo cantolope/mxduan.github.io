@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T17:12:10.276383Z",
+  "generatedAt": "2026-11-30T17:27:05.404571Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T17:03:04Z",
-    "fetchedAt": "2026-11-30T17:12:10.276383Z",
+    "sourceAt": "2026-11-30T17:21:10Z",
+    "fetchedAt": "2026-11-30T17:27:05.404571Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278581:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Some downtown [E] will run via [F] from 5 Av/53 St to W 4 St.\nSome downtown [C] will run express from 59 St to Canal St.",
+        "description": "What's Happening?\nWe are addressing a signal malfunction near 50 St\n.\nListen for announcements to hear how your train will run.",
+        "periods": [
+          {
+            "start": 1796058958,
+            "end": null
+          }
+        ],
+        "createdAt": 1796058958,
+        "updatedAt": 1796059270
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811610184
+            "end": 1811611269
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "11d00902837b7983df188aec1ef9df13992234de739dadd8ace9067090c653ce"
+    "sha256": "e3824f189aacaac766166a5bfb0e653fbf752ee2f43c7058e31677ddedc2f0c2"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T17:12:10.276383Z",
+    "fetchedAt": "2026-11-30T17:27:05.404571Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

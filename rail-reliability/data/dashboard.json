@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T19:27:22.295896Z",
+  "generatedAt": "2026-11-30T19:42:19.268800Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T19:24:36Z",
-    "fetchedAt": "2026-11-30T19:27:22.295896Z",
+    "sourceAt": "2026-11-30T19:41:45Z",
+    "fetchedAt": "2026-11-30T19:42:19.268800Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278581:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[C][E] trains are running with delays in both directions after we addressed a signal malfunction near 50 St.",
-        "description": "Downtown [C][E]  trains have resumed making scheduled stops.",
-        "periods": [
-          {
-            "start": 1796058958,
-            "end": null
-          }
-        ],
-        "createdAt": 1796058958,
-        "updatedAt": 1796063468
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811618676
+            "end": 1811619705
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "2434892495d3f4f75aa588fa6e94dc3a74f4a2ee76c24e21e4ad29a01737443a"
+    "sha256": "d18b0117644383327bd2a24335d3bf386357f7048cf50ddeeb23ca2383b49886"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T19:27:22.295896Z",
+    "fetchedAt": "2026-11-30T19:42:19.268800Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T01:09:30.145749Z",
+  "generatedAt": "2026-11-30T01:24:35.233556Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T01:06:15Z",
-    "fetchedAt": "2026-11-30T01:09:30.145749Z",
+    "sourceAt": "2026-11-30T01:10:04Z",
+    "fetchedAt": "2026-11-30T01:24:35.233556Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,7 +29,7 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "[E] trains are running with delays in both directions while we investigate what caused a train's brakes to activate at Sutphin Blvd/Archer Av-JFK Airport.",
+        "header": "[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
         "description": "",
         "periods": [
           {
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1795999339,
-        "updatedAt": 1795999495
+        "updatedAt": 1796001004
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811552775
+            "end": 1811553003
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b89e34188582e839f156b18f41e115cbba70297daf5abcf8f1809718e3feff32"
+    "sha256": "bf63653a376d979f458880855679fcc6f34a92ee98c3b61cbb8863fdafe79201"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T01:09:30.145749Z",
+    "fetchedAt": "2026-11-30T01:24:35.233556Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -73,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-11-30T00:43:27Z",
-            "toDate": "2026-11-30T04:07:40Z",
+            "toDate": "2026-11-30T04:23:41Z",
             "isNow": true
           }
         ]

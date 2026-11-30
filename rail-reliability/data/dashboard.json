@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T12:41:24.650236Z",
+  "generatedAt": "2026-11-30T12:56:24.828670Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T12:23:34Z",
-    "fetchedAt": "2026-11-30T12:41:24.650236Z",
+    "sourceAt": "2026-11-30T12:52:17Z",
+    "fetchedAt": "2026-11-30T12:56:24.828670Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278546:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Uptown [C][E] trains are running with delays after NYPD responded to someone being disruptive at W 4 St-Wash Sq.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796042969,
+            "end": 1796044500
+          }
+        ],
+        "createdAt": 1796042969,
+        "updatedAt": 1796043136
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811593410
+            "end": 1811595136
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "3726336149b32feae00dcb5a49dc833fda9868d83719f8506aae50cc3532f0d2"
+    "sha256": "d699f0d704972db68ab783cac741f2daf8ef1f40d43d98215d60f9b34c9b02ca"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T12:41:24.650236Z",
+    "fetchedAt": "2026-11-30T12:56:24.828670Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

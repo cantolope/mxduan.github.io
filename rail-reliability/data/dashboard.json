@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T17:27:05.404571Z",
+  "generatedAt": "2026-11-30T17:42:06.504758Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T17:21:10Z",
-    "fetchedAt": "2026-11-30T17:27:05.404571Z",
+    "sourceAt": "2026-11-30T17:40:03Z",
+    "fetchedAt": "2026-11-30T17:42:06.504758Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Some downtown [E] will run via [F] from 5 Av/53 St to W 4 St.\nSome downtown [C] will run express from 59 St to Canal St.",
-        "description": "What's Happening?\nWe are addressing a signal malfunction near 50 St\n.\nListen for announcements to hear how your train will run.",
+        "header": "Downtown [C][F] trains are running with delays.\n[E] trains are running with delays in both directions.\nWe are addressing a signal malfunction near 50 St.",
+        "description": "Some downtown [C] trains will run express from 59 St to Canal St.\nSome downtown [E] trains are rerouted via Roosevelt Island from Jackson Heights-Roosevelt Av to 47-50 Sts-Rockefeller Ctr, then via the [F] line to W 4 St-Wash Sq.\nSome downtown [E] trains will run via [F] from 5 Av/53 St to W 4 St.\nSome downtown [F] trains will run via [G] from Court Sq to Bergen St.\nListen for announcements to hear how your train will run.",
         "periods": [
           {
             "start": 1796058958,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796058958,
-        "updatedAt": 1796059270
+        "updatedAt": 1796060402
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811611269
+            "end": 1811612402
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e3824f189aacaac766166a5bfb0e653fbf752ee2f43c7058e31677ddedc2f0c2"
+    "sha256": "7ade1ea4cf23dc5b3c5056fd3e0f19f3cd8eb475ad0100a4aae88bff45546839"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T17:27:05.404571Z",
+    "fetchedAt": "2026-11-30T17:42:06.504758Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

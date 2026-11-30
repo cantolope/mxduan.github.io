@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T17:57:15.322620Z",
+  "generatedAt": "2026-11-30T18:12:18.775945Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T17:48:56Z",
-    "fetchedAt": "2026-11-30T17:57:15.322620Z",
+    "sourceAt": "2026-11-30T18:08:36Z",
+    "fetchedAt": "2026-11-30T18:12:18.775945Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [C][F] trains are running with delays.\n[E] trains are running with delays in both directions.\nWe are addressing a signal malfunction near 50 St.",
-        "description": "Some downtown [C] trains will run express from 59 St to Canal St.\nSome downtown [E] trains are rerouted via Roosevelt Island from Jackson Heights-Roosevelt Av to 47-50 Sts-Rockefeller Ctr, then via the [F] line to W 4 St-Wash Sq.\nSome downtown [E] trains will run via [F] from 5 Av/53 St to W 4 St.\nSome downtown [F] trains will run via [G] from Court Sq to Bergen St.\nListen for announcements to hear how your train will run.",
+        "header": "Downtown [C][F] train delays.\n[E] delays in both directions.\nDowntown [C] express from 59 St to Canal St.\nWe are addressing a signal malfunction near 50 St.",
+        "description": "For skipped stops, take an uptown [C] train.\nSome downtown [E] trains are rerouted via Roosevelt Island from Jackson Heights-Roosevelt Av to 47-50 Sts-Rockefeller Ctr, then via the [F] line to W 4 St-Wash Sq.\nSome downtown [E] trains will run via [F] from 5 Av/53 St to W 4 St.\nSome downtown [F] trains will run via [G] from Court Sq to Bergen St.\nListen for announcements to hear how your train will run.",
         "periods": [
           {
             "start": 1796058958,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796058958,
-        "updatedAt": 1796060402
+        "updatedAt": 1796061478
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811612936
+            "end": 1811614115
           }
         ],
         "createdAt": 1784303199,
@@ -58,25 +58,18 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "130b11e058aad6d9411a4c56814a11fcc57c20debd0b58e2a22084a8451f1117"
+    "sha256": "ffa51c58d25e53cf9f939c3afb2ef248cba702fe65e3fa408f7dfb1c9f442045"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T17:57:15.322620Z",
+    "fetchedAt": "2026-11-30T18:12:18.775945Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Minor Delays",
-        "reason": "Victoria Line: Minor delays due to an earlier faulty train at Euston.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-11-30T15:19:19Z",
-            "toDate": "2026-12-01T01:29:00Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

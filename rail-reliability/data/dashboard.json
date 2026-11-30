@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T23:27:53.127589Z",
+  "generatedAt": "2026-11-30T23:42:53.487248Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T23:25:50Z",
-    "fetchedAt": "2026-11-30T23:27:53.127589Z",
+    "sourceAt": "2026-11-30T23:42:16Z",
+    "fetchedAt": "2026-11-30T23:42:53.487248Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated near Court Sq-23 St.",
-        "description": "Downtown [E][F] trains have resumed making scheduled stops in Manhattan and Queens.",
+        "header": "[E][F] trains are running with delays in both directions after we moved a train that had its brakes activated near Court Sq-23 St.",
+        "description": "",
         "periods": [
           {
             "start": 1796079280,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796079280,
-        "updatedAt": 1796081139
+        "updatedAt": 1796082042
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811633149
+            "end": 1811634136
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "13a0abde33ef35f84c1bfd8184c35627da6f3e4e46542ec87fa069542a3e54fc"
+    "sha256": "8d06ee610350fd64b511f5ff8d104eec9b4867375dbe4ad625e94cffdc4ae477"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T23:27:53.127589Z",
+    "fetchedAt": "2026-11-30T23:42:53.487248Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

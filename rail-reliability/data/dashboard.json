@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T22:42:45.727027Z",
+  "generatedAt": "2026-11-30T22:57:50.254275Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T21:36:39Z",
-    "fetchedAt": "2026-11-30T22:42:45.727027Z",
+    "sourceAt": "2026-11-30T22:54:41Z",
+    "fetchedAt": "2026-11-30T22:57:50.254275Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278625:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are delayed while we investigate why a train's brakes activated near Court Sq-23 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796079280,
+            "end": null
+          }
+        ],
+        "createdAt": 1796079280,
+        "updatedAt": 1796079280
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811626599
+            "end": 1811631278
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1624a2a24607ba1fd06578465a067b0d9021d874d8499019bb63e58745700d4e"
+    "sha256": "bfd897f4f97831b50a3b67aa09636415631ac13b1ac6574bd631f4239df9fe23"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T22:42:45.727027Z",
+    "fetchedAt": "2026-11-30T22:57:50.254275Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

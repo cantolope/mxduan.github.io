@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T23:12:52.080036Z",
+  "generatedAt": "2026-11-30T23:27:53.127589Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-11-30T23:02:51Z",
-    "fetchedAt": "2026-11-30T23:12:52.080036Z",
+    "sourceAt": "2026-11-30T23:25:50Z",
+    "fetchedAt": "2026-11-30T23:27:53.127589Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:278625:32",
-        "type": "Reroute",
+        "id": "lmm:alert:278625:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 32,
-        "header": "Downtown [E][F] trains are rerouted via Roosevelt Island from Queens to Manhattan.",
-        "description": "What's Happening?\nWe are investigating why a train's brakes activated near Court Sq-23 St.\n\nService Changes:\nDowntown [E] trains are rerouted via Roosevelt Island from Jackson Hts-Roosevelt Av to 47-50 Sts Rockefeller Ctr and then on the [F] line to W 4 St-Wash Sq.\nDowntown [F] trains are rerouted via Roosevelt Island from Jackson Hts-Roosevelt Av to 47-50 Sts Rockefeller Ctr.\nSome downtown [F] trains are rerouted via [G] line from Court Sq to Bergen St, bypassing Manhattan.\nListen for train crew announcements to hear how your train will run.  \n\nTravel Alternatives:\nAt Queens Plaza, use the [R] train.\nAt Court Sq-23 St, use [7][G] trains.\nAt Lexington Av/53 St, use the [6] train.\nAt 5 Av/53 St, take a Queens-bound train.\nAt 7 Av/53 St, use [B][D] trains.\nFor service along 8 Ave in Manhattan, use [A][C] trains.",
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated near Court Sq-23 St.",
+        "description": "Downtown [E][F] trains have resumed making scheduled stops in Manhattan and Queens.",
         "periods": [
           {
             "start": 1796079280,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796079280,
-        "updatedAt": 1796079696
+        "updatedAt": 1796081139
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811631771
+            "end": 1811633149
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "230e1fc7494598f4722d327d35ac83b38241682b395eb963bed9ef60aedebf47"
+    "sha256": "13a0abde33ef35f84c1bfd8184c35627da6f3e4e46542ec87fa069542a3e54fc"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-11-30T23:12:52.080036Z",
+    "fetchedAt": "2026-11-30T23:27:53.127589Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

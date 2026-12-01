@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T19:16:27.551401Z",
+  "generatedAt": "2026-12-01T19:31:31.587691Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T19:09:31Z",
-    "fetchedAt": "2026-12-01T19:16:27.551401Z",
+    "sourceAt": "2026-12-01T19:30:32Z",
+    "fetchedAt": "2026-12-01T19:31:31.587691Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278755:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E] trains are running with delays after we requested NYPD assistance for someone being disruptive on a train at 7 Av.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796151990,
-            "end": null
-          }
-        ],
-        "createdAt": 1796151990,
-        "updatedAt": 1796152171
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811704171
+            "end": 1811705431
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "34b9e16b74b3ca998001ef084bf550b8ad0963ebcdeccf54a325b325fe297708"
+    "sha256": "41b084ba3fdc0bc3da6c259bd06afddf5e8022ba379edf0c0b322a9510180d2f"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T19:16:27.551401Z",
+    "fetchedAt": "2026-12-01T19:31:31.587691Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

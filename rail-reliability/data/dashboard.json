@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T09:14:42.565672Z",
+  "generatedAt": "2026-12-01T09:29:42.474782Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T09:05:59Z",
-    "fetchedAt": "2026-12-01T09:14:42.565672Z",
+    "sourceAt": "2026-12-01T09:26:50Z",
+    "fetchedAt": "2026-12-01T09:29:42.474782Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278682:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions after we moved a train that had its brakes activated near Forest Hills-71 Av.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796113397,
-            "end": 1796116500
-          }
-        ],
-        "createdAt": 1796113397,
-        "updatedAt": 1796114902
-      },
       {
         "id": "lmm:planned_work:36195",
         "type": "Planned - Stops Skipped",
@@ -122,7 +106,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811667958
+            "end": 1811669209
           }
         ],
         "createdAt": 1784303199,
@@ -130,11 +114,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "8d66223401b9e31bf6b2bc829f4e1fd7a21163d23e8970afa154c82fb06fe37a"
+    "sha256": "25e338a940ba8a82ebc5fd859c0ba43c04152fa2c687d97806b9ae9e03a2bf04"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T09:14:42.565672Z",
+    "fetchedAt": "2026-12-01T09:29:42.474782Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

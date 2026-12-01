@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T12:45:08.809940Z",
+  "generatedAt": "2026-12-01T13:00:12.739193Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T12:33:40Z",
-    "fetchedAt": "2026-12-01T12:45:08.809940Z",
+    "sourceAt": "2026-12-01T13:00:10Z",
+    "fetchedAt": "2026-12-01T13:00:12.739193Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278713:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica Ctr-bound [E] and Jamaica-179th St-bound [F] trains are delayed while we investigate why a train\u2019s brakes were activated near Sutphin Blvd-Archer Ave.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796130009,
+            "end": null
+          }
+        ],
+        "createdAt": 1796130009,
+        "updatedAt": 1796130009
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811680420
+            "end": 1811682008
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "f93475014266c0ea7bbd6a9d33d6c229a73aca070c67adee4f9ba6d235d26186"
+    "sha256": "112ea9e6600a25d644268611440b6209b0961fb7adcfeb41516ede84c6baf34b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T12:45:08.809940Z",
+    "fetchedAt": "2026-12-01T13:00:12.739193Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

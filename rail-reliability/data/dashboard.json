@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T20:31:40.040198Z",
+  "generatedAt": "2026-12-01T20:46:46.567955Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T20:27:03Z",
-    "fetchedAt": "2026-12-01T20:31:40.040198Z",
+    "sourceAt": "2026-12-01T20:45:08Z",
+    "fetchedAt": "2026-12-01T20:46:46.567955Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [M] express from Jackson Heights-Roosevelt Av to 21 St-Queensbridge\n.\nDowntown [R] express from Jackson Heights-Roosevelt Av to Queens Plaza.",
-        "description": "If your stop is skipped, take a Forest Hills-71 Av-bound [M][R] train. \nExpect delays on downtown [E][F] trains while they share the tracks with rerouted trains. \nWhat's Happening?\n \nWe are requesting NYPD assistance for someone being disruptive on a train at Northern Blvd.",
+        "header": "Downtown [E][F][M][R] trains are running with delays after we requested NYPD assistance for someone being disruptive on a train at Northern Blvd.",
+        "description": "Downtown [M][R] trains have resumed making scheduled stops in Queens.",
         "periods": [
           {
             "start": 1796156324,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796156324,
-        "updatedAt": 1796156552
+        "updatedAt": 1796157639
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811708820
+            "end": 1811709908
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "96baa943f05cb26afbac709e4ebf18576a2d22cff53cf594c2d85818b3a920ff"
+    "sha256": "76cd0f0d5e37792bf728b183979f570e324a7bec02f824489473470d1d04ea9d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T20:31:40.040198Z",
+    "fetchedAt": "2026-12-01T20:46:46.567955Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -1268,7 +1268,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-11-30T20:42:23.809543Z",
+    "fetchedAt": "2026-12-01T20:46:46.567955Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

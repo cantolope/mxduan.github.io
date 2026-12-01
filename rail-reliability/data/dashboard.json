@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T13:00:12.739193Z",
+  "generatedAt": "2026-12-01T13:15:20.021485Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T13:00:10Z",
-    "fetchedAt": "2026-12-01T13:00:12.739193Z",
+    "sourceAt": "2026-12-01T13:14:29Z",
+    "fetchedAt": "2026-12-01T13:15:20.021485Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,16 +29,16 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Jamaica Ctr-bound [E] and Jamaica-179th St-bound [F] trains are delayed while we investigate why a train\u2019s brakes were activated near Sutphin Blvd-Archer Ave.",
+        "header": "[E][F] trains are running with delays in both directions after we moved a train that had its brakes activated near Sutphin Blvd-Archer Ave.",
         "description": "",
         "periods": [
           {
             "start": 1796130009,
-            "end": null
+            "end": 1796132100
           }
         ],
         "createdAt": 1796130009,
-        "updatedAt": 1796130009
+        "updatedAt": 1796130710
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811682008
+            "end": 1811682869
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "112ea9e6600a25d644268611440b6209b0961fb7adcfeb41516ede84c6baf34b"
+    "sha256": "dfcdcc844c1d8f07042ad6143cfc4efe9e91a93c0ed2a9d712b9c1e73a91d763"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T13:00:12.739193Z",
+    "fetchedAt": "2026-12-01T13:15:20.021485Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

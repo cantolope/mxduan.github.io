@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T22:47:01.309841Z",
+  "generatedAt": "2026-12-01T23:02:03.494711Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T22:46:48Z",
-    "fetchedAt": "2026-12-01T22:47:01.309841Z",
+    "sourceAt": "2026-12-01T22:55:14Z",
+    "fetchedAt": "2026-12-01T23:02:03.494711Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278784:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E] trains are running with delays after someone was being disruptive on a train at World Trade Center.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796165524,
+            "end": 1796167200
+          }
+        ],
+        "createdAt": 1796165524,
+        "updatedAt": 1796165524
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811717208
+            "end": 1811717713
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "01b1771b5043dd28f44eb4eae1ab590b6c8a88880c56294ebb0d4d50f0657a0c"
+    "sha256": "8dadf9fdccd980cd8247484309185ec8da6432d0fe956e551cb7941a184af9a6"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T22:47:01.309841Z",
+    "fetchedAt": "2026-12-01T23:02:03.494711Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

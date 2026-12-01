@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T20:46:46.567955Z",
+  "generatedAt": "2026-12-01T21:01:49.768763Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T20:45:08Z",
-    "fetchedAt": "2026-12-01T20:46:46.567955Z",
+    "sourceAt": "2026-12-01T20:57:31Z",
+    "fetchedAt": "2026-12-01T21:01:49.768763Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278769:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F][M][R] trains are running with delays after we requested NYPD assistance for someone being disruptive on a train at Northern Blvd.",
-        "description": "Downtown [M][R] trains have resumed making scheduled stops in Queens.",
-        "periods": [
-          {
-            "start": 1796156324,
-            "end": null
-          }
-        ],
-        "createdAt": 1796156324,
-        "updatedAt": 1796157639
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811709908
+            "end": 1811710651
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "76cd0f0d5e37792bf728b183979f570e324a7bec02f824489473470d1d04ea9d"
+    "sha256": "338677dd6be1a31621780b500291df9e0305198126200ea905d2753f20881f27"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T20:46:46.567955Z",
+    "fetchedAt": "2026-12-01T21:01:49.768763Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

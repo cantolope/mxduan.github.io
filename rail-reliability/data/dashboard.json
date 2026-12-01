@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T20:16:41.938818Z",
+  "generatedAt": "2026-12-01T20:31:40.040198Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T20:12:34Z",
-    "fetchedAt": "2026-12-01T20:16:41.938818Z",
+    "sourceAt": "2026-12-01T20:27:03Z",
+    "fetchedAt": "2026-12-01T20:31:40.040198Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278769:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [M] express from Jackson Heights-Roosevelt Av to 21 St-Queensbridge\n.\nDowntown [R] express from Jackson Heights-Roosevelt Av to Queens Plaza.",
+        "description": "If your stop is skipped, take a Forest Hills-71 Av-bound [M][R] train. \nExpect delays on downtown [E][F] trains while they share the tracks with rerouted trains. \nWhat's Happening?\n \nWe are requesting NYPD assistance for someone being disruptive on a train at Northern Blvd.",
+        "periods": [
+          {
+            "start": 1796156324,
+            "end": null
+          }
+        ],
+        "createdAt": 1796156324,
+        "updatedAt": 1796156552
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811707953
+            "end": 1811708820
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "0eeb59c8ceb385024090659d3824477afaaa5637dc1a969ff7cbfa31f81f9bbb"
+    "sha256": "96baa943f05cb26afbac709e4ebf18576a2d22cff53cf594c2d85818b3a920ff"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T20:16:41.938818Z",
+    "fetchedAt": "2026-12-01T20:31:40.040198Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T13:30:24.421029Z",
+  "generatedAt": "2026-12-01T13:45:19.993580Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T13:20:23Z",
-    "fetchedAt": "2026-12-01T13:30:24.421029Z",
+    "sourceAt": "2026-12-01T13:43:32Z",
+    "fetchedAt": "2026-12-01T13:45:19.993580Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278713:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions after we moved a train that had its brakes activated near Sutphin Blvd-Archer Ave.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796130009,
-            "end": 1796132100
-          }
-        ],
-        "createdAt": 1796130009,
-        "updatedAt": 1796130710
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811683223
+            "end": 1811684612
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "938f50836965fc22d1743777c2ed2ea2acac85282fb1a926ea388e697b9b14d5"
+    "sha256": "b253507864990c9a7e7cfc5829f357030aa005bddba4a5fc491da9c6074a0295"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T13:30:24.421029Z",
+    "fetchedAt": "2026-12-01T13:45:19.993580Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

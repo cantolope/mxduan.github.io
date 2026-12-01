@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T09:59:48.498972Z",
+  "generatedAt": "2026-12-01T10:14:49.108965Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,82 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-01T09:50:09Z",
-    "fetchedAt": "2026-12-01T09:59:48.498972Z",
+    "sourceAt": "2026-12-01T10:06:10Z",
+    "fetchedAt": "2026-12-01T10:14:49.108965Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:planned_work:36195",
-        "type": "Planned - Stops Skipped",
-        "planned": true,
-        "priority": 16,
-        "header": "In Queens, Manhattan-bound [E] skips Briarwood",
-        "description": "For service to this station, take the [E] to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound [E] or Jamaica-bound [F].\n\nFor service from this station, take the [E] to Jamaica-Van Wyck and transfer to a Manhattan-bound [E].\n\nWhat's happening?\nWe're making station improvements",
-        "periods": [
-          {
-            "start": 1796100300,
-            "end": 1796119200
-          },
-          {
-            "start": 1796186700,
-            "end": 1796205600
-          },
-          {
-            "start": 1796273100,
-            "end": 1796292000
-          },
-          {
-            "start": 1796359500,
-            "end": 1796378400
-          }
-        ],
-        "createdAt": 1793294668,
-        "updatedAt": 1793889833
-      },
-      {
-        "id": "lmm:planned_work:36201",
-        "type": "Planned - Stops Skipped",
-        "planned": true,
-        "priority": 16,
-        "header": "In Queens, Jamaica-bound [E][F] local skips Elmhurst Av, Grand Av-Newtown, Woodhaven Blvd, 63 Dr-Rego Park and 67 Av",
-        "description": "For service to these stations, take a train to Forest Hills-71 Av and transfer to a Manhattan-bound [E][F].\n\nFor service from these stations, take the [E] or [F] to Jackson Hts-Roosevelt Av and transfer to a Jamaica-bound train.\n\nNote: Jamaica-bound trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nWe're making accessibility improvements",
-        "periods": [
-          {
-            "start": 1796100300,
-            "end": 1796119200
-          },
-          {
-            "start": 1796186700,
-            "end": 1796205600
-          },
-          {
-            "start": 1796273100,
-            "end": 1796292000
-          },
-          {
-            "start": 1796359500,
-            "end": 1796378400
-          }
-        ],
-        "createdAt": 1793297216,
-        "updatedAt": 1793985249
-      },
-      {
-        "id": "lmm:planned_work:36203",
-        "type": "Planned - Stops Skipped",
-        "planned": true,
-        "priority": 16,
-        "header": "In Queens, Manhattan-bound [E][F] local skips 65 St, Northern Blvd, 46 St, Steinway St and 36 St",
-        "description": "For service to these stations, take the [E] to Queens Plaza [accessibility icon] or the [F] to 21 St-Queensbridge [accessibility icon] and transfer to a Jamaica-bound local train.\n\nFor service from these stations, take a train to Jackson Heights-Roosevelt Av [accessibility icon] and transfer to a Manhattan-bound [E][F].\n\nNote: Manhattan-bound [E] trains at Queens Plaza board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
-        "periods": [
-          {
-            "start": 1796100300,
-            "end": 1796119200
-          }
-        ],
-        "createdAt": 1793298066,
-        "updatedAt": 1793985205
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -106,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811670608
+            "end": 1811671570
           }
         ],
         "createdAt": 1784303199,
@@ -114,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e3bc2e8fa260a17579417554a9263c029d04f84ba3126b857b9e9eb0d16ea548"
+    "sha256": "7412af73d770119516910536eade1e0ad55bea0bba5c66a4373c8b96ef11ffbf"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-01T09:59:48.498972Z",
+    "fetchedAt": "2026-12-01T10:14:49.108965Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

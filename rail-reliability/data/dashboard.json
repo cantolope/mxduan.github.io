@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T12:34:22.287811Z",
+  "generatedAt": "2026-12-02T12:49:31.032068Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T12:27:13Z",
-    "fetchedAt": "2026-12-02T12:34:22.287811Z",
+    "sourceAt": "2026-12-02T12:48:42Z",
+    "fetchedAt": "2026-12-02T12:49:31.032068Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278877:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are delayed while we investigate why a train's brakes activated near Lexington Av/53 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796215249,
+            "end": null
+          }
+        ],
+        "createdAt": 1796215249,
+        "updatedAt": 1796215249
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811766432
+            "end": 1811767721
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "52ba08ae17913239bce24f7406da30dd3a6070f92c5cc4c51835bc3f07b41dfb"
+    "sha256": "dbc92148c93c2ab9e2f2387d1a64dc29fd681421d02f89e12a60c9746ec2426c"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T12:34:22.287811Z",
+    "fetchedAt": "2026-12-02T12:49:31.032068Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

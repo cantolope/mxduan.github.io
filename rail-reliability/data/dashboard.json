@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T08:03:28.347664Z",
+  "generatedAt": "2026-12-02T08:18:33.492782Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T07:25:31Z",
-    "fetchedAt": "2026-12-02T08:03:28.347664Z",
+    "sourceAt": "2026-12-02T08:08:13Z",
+    "fetchedAt": "2026-12-02T08:18:33.492782Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,11 +34,11 @@
         "periods": [
           {
             "start": 1796193371,
-            "end": null
+            "end": 1796205540
           }
         ],
         "createdAt": 1796193371,
-        "updatedAt": 1796193371
+        "updatedAt": 1796198778
       },
       {
         "id": "lmm:planned_work:36195",
@@ -122,7 +122,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811748330
+            "end": 1811750893
           }
         ],
         "createdAt": 1784303199,
@@ -130,18 +130,25 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "0717fc86aa93a5aaa800526412bd6858b13bcd6fa5f75a6ac6a778699bce3951"
+    "sha256": "57cbb4505019dd7c9e0f50c467a1723215ffe3632ce8bfaa61a2fb3cec3de7c3"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T08:03:28.347664Z",
+    "fetchedAt": "2026-12-02T08:18:33.492782Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Minor Delays",
+        "reason": "Victoria Line: Minor delays due to train cancellations.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-02T08:05:30Z",
+            "toDate": "2026-12-03T01:29:00Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T21:35:54.396692Z",
+  "generatedAt": "2026-12-02T21:50:52.735494Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T21:33:09Z",
-    "fetchedAt": "2026-12-02T21:35:54.396692Z",
+    "sourceAt": "2026-12-02T21:48:07Z",
+    "fetchedAt": "2026-12-02T21:50:52.735494Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:278930:30",
-        "type": "Severe Delays",
+        "id": "lmm:alert:278930:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 30,
-        "header": "[E][F][M][R] trains are running with severe delays in both directions after emergency teams responded to a person who was struck by a train near 65 St.",
-        "description": "[E][F][M][R] trains have resumed making scheduled stops in Manhattan and Queens. \nTravel Alternatives:\nWhile we work to get trains back on schedule, consider the following alternatives:\nTake [N][W][7] trains instead or local bus service.\nIn Queens, consider taking a Q32, Q52-SBS, Q53-SBS, Q60, Q63, or Q66 bus.",
+        "priority": 26,
+        "header": "[E][F][M][R] trains are running with delays in both directions after emergency teams responded to a person who was struck by a train near 65 St.",
+        "description": "",
         "periods": [
           {
             "start": 1796240343,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796240343,
-        "updatedAt": 1796244500
+        "updatedAt": 1796247563
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811799187
+            "end": 1811800086
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4560700dff2b283a8a0f6f830018faa884405d801d65e3be7c2cd3e2f7d6a8c8"
+    "sha256": "04d19fc549def60592cb91f00ef1d1c5a3d3e81da1383855e24a812ae636ea13"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T21:35:54.396692Z",
+    "fetchedAt": "2026-12-02T21:50:52.735494Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

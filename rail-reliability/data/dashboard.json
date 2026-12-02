@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T13:04:24.969669Z",
+  "generatedAt": "2026-12-02T13:19:41.429195Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T12:58:58Z",
-    "fetchedAt": "2026-12-02T13:04:24.969669Z",
+    "sourceAt": "2026-12-02T13:17:51Z",
+    "fetchedAt": "2026-12-02T13:19:41.429195Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated near Lexington Av/53 St.",
-        "description": "",
+        "header": "[E] trains are running with delays in both directions.\nDowntown [F] trains are running with delays.",
+        "description": "What Happened? \nWe moved a train that had its brakes activated near Lexington Av/53 St.",
         "periods": [
           {
             "start": 1796215249,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796215249,
-        "updatedAt": 1796215959
+        "updatedAt": 1796217471
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811768338
+            "end": 1811769470
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "376b016298e0ed405142c35bc5aa92d3d1fcbf15c282052a776501942704bb57"
+    "sha256": "3324b2cb25e31b34c12c6219e5954a135fd9a13069f12f5e6044f2a99f093dcf"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T13:04:24.969669Z",
+    "fetchedAt": "2026-12-02T13:19:41.429195Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

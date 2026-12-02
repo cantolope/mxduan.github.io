@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T00:17:15.292074Z",
+  "generatedAt": "2026-12-02T00:32:16.438729Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T00:11:33Z",
-    "fetchedAt": "2026-12-02T00:17:15.292074Z",
+    "sourceAt": "2026-12-02T00:28:42Z",
+    "fetchedAt": "2026-12-02T00:32:16.438729Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278789:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E] trains are running with delays after we addressed a door problem on a train at Jamaica-Van Wyck.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796167892,
-            "end": null
-          }
-        ],
-        "createdAt": 1796167892,
-        "updatedAt": 1796168847
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811722293
+            "end": 1811723318
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "840390b3186bcbb85e39d022408f0a4e4b3cb9fc4129572b0524e22b42faf733"
+    "sha256": "3f46252c665159226ed3866e52361d830f52dd3f4637c2882ca8eb66cf67d121"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T00:17:15.292074Z",
+    "fetchedAt": "2026-12-02T00:32:16.438729Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

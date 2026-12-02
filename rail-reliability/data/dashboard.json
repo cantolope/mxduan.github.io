@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T05:32:58.091075Z",
+  "generatedAt": "2026-12-02T05:48:11.443537Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T05:22:57Z",
-    "fetchedAt": "2026-12-02T05:32:58.091075Z",
+    "sourceAt": "2026-12-02T05:38:22Z",
+    "fetchedAt": "2026-12-02T05:48:11.443537Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:278828:29",
-        "type": "Stops Skipped",
+        "id": "lmm:alert:278828:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 29,
-        "header": "Uptown [E] trains are running express from Canal St to 42 St-Port Authority Bus Terminal.",
-        "description": "If your stop is skipped, take a downtown [E] train. \nBoarding Change:\n \nAt 34 St-Penn Station, uptown [E] trains will arrive on the express platform. \nWhat's Happening?\nFastrack maintenance on the [A][C] lines is causing congestion in Midtown Manhattan.",
+        "priority": 26,
+        "header": "[E] trains are running with delays in both directions after congestion due to Fastrack maintenance in Midtown Manhattan cleared.",
+        "description": "Uptown [E] trains have resumed running local from Canal St to 42 St-Port Authority Bus Terminal.",
         "periods": [
           {
             "start": 1796183313,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796183313,
-        "updatedAt": 1796183313
+        "updatedAt": 1796189902
       },
       {
         "id": "lmm:planned_work:36195",
@@ -122,7 +122,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811740976
+            "end": 1811741902
           }
         ],
         "createdAt": 1784303199,
@@ -130,11 +130,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "fd369a87a5858ba85e69ba361360a47a8ff3c70dff703ecf0c4d2471e5d6102c"
+    "sha256": "0efb8ae2a994b9782711d89c45592a91a1189ae41b1b11438ace9c62a92f0c05"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T05:32:58.091075Z",
+    "fetchedAt": "2026-12-02T05:48:11.443537Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

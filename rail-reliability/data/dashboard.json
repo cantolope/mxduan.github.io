@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T02:32:35.016377Z",
+  "generatedAt": "2026-12-02T02:47:46.250036Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,38 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T02:28:53Z",
-    "fetchedAt": "2026-12-02T02:32:35.016377Z",
+    "sourceAt": "2026-12-02T02:42:47Z",
+    "fetchedAt": "2026-12-02T02:47:46.250036Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:planned_work:36807",
+        "type": "Expect Delays",
+        "planned": true,
+        "priority": 12,
+        "header": "[A][E][D] trains will run at slower speeds in Midtown Manhattan and you may experience longer wait times",
+        "description": "What's happening?\nFastrack maintenance",
+        "periods": [
+          {
+            "start": 1796093100,
+            "end": 1796100300
+          },
+          {
+            "start": 1796179500,
+            "end": 1796186700
+          },
+          {
+            "start": 1796265900,
+            "end": 1796273100
+          },
+          {
+            "start": 1796352300,
+            "end": 1796359500
+          }
+        ],
+        "createdAt": 1795635791,
+        "updatedAt": 1796060935
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +62,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811730533
+            "end": 1811731366
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +70,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "350e4a34c2b249644ddb921e82606b88b14c57d030f06a85ac29167eeb4fda93"
+    "sha256": "ae7f217947afdef9d6bc0f5423a55a6181783b417e8db8baabec5f0c0feb4b9f"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T02:32:35.016377Z",
+    "fetchedAt": "2026-12-02T02:47:46.250036Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -57,7 +85,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-02T01:16:49Z",
-            "toDate": "2026-12-02T05:31:58Z",
+            "toDate": "2026-12-02T05:46:02Z",
             "isNow": true
           }
         ]

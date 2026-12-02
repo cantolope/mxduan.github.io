@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T04:32:51.577174Z",
+  "generatedAt": "2026-12-02T04:47:52.291363Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T04:20:54Z",
-    "fetchedAt": "2026-12-02T04:32:51.577174Z",
+    "sourceAt": "2026-12-02T04:47:46Z",
+    "fetchedAt": "2026-12-02T04:47:52.291363Z",
     "state": "ok",
     "alerts": [
       {
@@ -41,32 +41,76 @@
         "updatedAt": 1796183313
       },
       {
-        "id": "lmm:planned_work:36807",
-        "type": "Expect Delays",
+        "id": "lmm:planned_work:36195",
+        "type": "Planned - Stops Skipped",
         "planned": true,
-        "priority": 12,
-        "header": "[A][E][D] trains will run at slower speeds in Midtown Manhattan and you may experience longer wait times",
-        "description": "What's happening?\nFastrack maintenance",
+        "priority": 16,
+        "header": "In Queens, Manhattan-bound [E] skips Briarwood",
+        "description": "For service to this station, take the [E] to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound [E] or Jamaica-bound [F].\n\nFor service from this station, take the [E] to Jamaica-Van Wyck and transfer to a Manhattan-bound [E].\n\nWhat's happening?\nWe're making station improvements",
         "periods": [
           {
-            "start": 1796093100,
-            "end": 1796100300
+            "start": 1796100300,
+            "end": 1796119200
           },
           {
-            "start": 1796179500,
-            "end": 1796186700
+            "start": 1796186700,
+            "end": 1796205600
           },
           {
-            "start": 1796265900,
-            "end": 1796273100
+            "start": 1796273100,
+            "end": 1796292000
           },
           {
-            "start": 1796352300,
-            "end": 1796359500
+            "start": 1796359500,
+            "end": 1796378400
           }
         ],
-        "createdAt": 1795635791,
-        "updatedAt": 1796060935
+        "createdAt": 1793294668,
+        "updatedAt": 1793889833
+      },
+      {
+        "id": "lmm:planned_work:36201",
+        "type": "Planned - Stops Skipped",
+        "planned": true,
+        "priority": 16,
+        "header": "In Queens, Jamaica-bound [E][F] local skips Elmhurst Av, Grand Av-Newtown, Woodhaven Blvd, 63 Dr-Rego Park and 67 Av",
+        "description": "For service to these stations, take a train to Forest Hills-71 Av and transfer to a Manhattan-bound [E][F].\n\nFor service from these stations, take the [E] or [F] to Jackson Hts-Roosevelt Av and transfer to a Jamaica-bound train.\n\nNote: Jamaica-bound trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nWe're making accessibility improvements",
+        "periods": [
+          {
+            "start": 1796100300,
+            "end": 1796119200
+          },
+          {
+            "start": 1796186700,
+            "end": 1796205600
+          },
+          {
+            "start": 1796273100,
+            "end": 1796292000
+          },
+          {
+            "start": 1796359500,
+            "end": 1796378400
+          }
+        ],
+        "createdAt": 1793297216,
+        "updatedAt": 1793985249
+      },
+      {
+        "id": "lmm:planned_work:36204",
+        "type": "Planned - Stops Skipped",
+        "planned": true,
+        "priority": 16,
+        "header": "In Queens, Jamaica-bound [E][F] local skips 36 St, Steinway St, 46 St, Northern Blvd and 65 St",
+        "description": "For service to these stations, take a train to Jackson Hts-Roosevelt Av [accessibility icon] and transfer to a Manhattan-bound [E][F] local.\n\nFor service from these stations, take the [E] to Queens Plaza [accessibility icon], or the [F] to 21 St-Queensbridge [accessibility icon] and transfer to a Jamaica-bound train.\n\nNote: Jamaica-bound trains at Jackson Heights-Roosevelt Av board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
+        "periods": [
+          {
+            "start": 1796186700,
+            "end": 1796205600
+          }
+        ],
+        "createdAt": 1793298300,
+        "updatedAt": 1793985167
       },
       {
         "id": "lmm:planned_work:33366",
@@ -78,7 +122,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811737252
+            "end": 1811738865
           }
         ],
         "createdAt": 1784303199,
@@ -86,11 +130,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "80f097aa7559326e1db441a0c1508fe0e07041360674184361da2a35238f5313"
+    "sha256": "b1ad9b61299cd7afb806e15c61e1e3b017ebac27ecab2c1885a599bf707c7f8b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T04:32:51.577174Z",
+    "fetchedAt": "2026-12-02T04:47:52.291363Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

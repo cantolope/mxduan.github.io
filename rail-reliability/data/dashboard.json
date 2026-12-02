@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T19:50:36.708429Z",
+  "generatedAt": "2026-12-02T20:05:49.534147Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T19:48:30Z",
-    "fetchedAt": "2026-12-02T19:50:36.708429Z",
+    "sourceAt": "2026-12-02T20:04:28Z",
+    "fetchedAt": "2026-12-02T20:05:49.534147Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "[E][F][M][R] trains are delayed in both directions while emergency teams respond to someone who was struck by a train near 65 St.",
-        "description": "",
+        "header": "[E][F][M][R] trains are disrupted in both directions between Manhattan and Queens while emergency teams respond to someone who was struck by a train near 65 St.",
+        "description": "Service changes:\nSome uptown [E] will end at 168 St on the [C] line. \nSome uptown [F] will end at 21 St-Queensbridge . \nSome uptown [F] will run on the [G] line from Bergen St to Court Sq where they will end. \nSome Forest Hills-71 Av-bound [M] will end at 21 St-Queensbridge or at 96 St on the [Q].\nListen for announcements to hear how your train will operate. \n\n\nTake [N][R][7] trains instead.",
         "periods": [
           {
             "start": 1796240343,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796240343,
-        "updatedAt": 1796240910
+        "updatedAt": 1796241867
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811792910
+            "end": 1811793867
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c56b06e4d073001e8e2c8ae52e5ed2a3b908ae6b6dc085e93f3eaafa55d7256b"
+    "sha256": "b7272ca5b54915fd1b1a910d92dcffc616967290fa1461acef3b7cc8bbe69618"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T19:50:36.708429Z",
+    "fetchedAt": "2026-12-02T20:05:49.534147Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

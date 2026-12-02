@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T03:47:46.594641Z",
+  "generatedAt": "2026-12-02T04:02:51.872344Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T03:31:10Z",
-    "fetchedAt": "2026-12-02T03:47:46.594641Z",
+    "sourceAt": "2026-12-02T03:53:30Z",
+    "fetchedAt": "2026-12-02T04:02:51.872344Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278828:29",
+        "type": "Stops Skipped",
+        "planned": false,
+        "priority": 29,
+        "header": "Uptown [E] trains are running express from Canal St to 42 St-Port Authority Bus Terminal.",
+        "description": "If your stop is skipped, take a downtown [E] train. \nBoarding Change:\n \nAt 34 St-Penn Station, uptown [E] trains will arrive on the express platform. \nWhat's Happening?\nFastrack maintenance on the [A][C] lines is causing congestion in Midtown Manhattan.",
+        "periods": [
+          {
+            "start": 1796183313,
+            "end": null
+          }
+        ],
+        "createdAt": 1796183313,
+        "updatedAt": 1796183313
+      },
       {
         "id": "lmm:planned_work:36807",
         "type": "Expect Delays",
@@ -62,7 +78,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811734267
+            "end": 1811735607
           }
         ],
         "createdAt": 1784303199,
@@ -70,11 +86,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "68d9182c321daff9421dbc9e76c5eaff5608971c75949cf07eda4474abb6c9a8"
+    "sha256": "959d08d93a51e162931106cb2f49c8b3c94e21907fefd355a91324499999569d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T03:47:46.594641Z",
+    "fetchedAt": "2026-12-02T04:02:51.872344Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -85,7 +101,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-02T01:16:49Z",
-            "toDate": "2026-12-02T06:47:04Z",
+            "toDate": "2026-12-02T07:02:12Z",
             "isNow": true
           }
         ]

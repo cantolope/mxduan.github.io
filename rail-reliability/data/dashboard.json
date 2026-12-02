@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T14:04:35.355600Z",
+  "generatedAt": "2026-12-02T14:19:37.931102Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T14:02:41Z",
-    "fetchedAt": "2026-12-02T14:04:35.355600Z",
+    "sourceAt": "2026-12-02T14:14:02Z",
+    "fetchedAt": "2026-12-02T14:19:37.931102Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278891:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [C][E] trains are running with delays after we removed a train with a mechanical problem from service at 7 Av.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796219015,
-            "end": 1796220300
-          }
-        ],
-        "createdAt": 1796219015,
-        "updatedAt": 1796219338
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811772161
+            "end": 1811772842
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1c064232d4fea0a9eba73954f953fb28f9044c0d186bb0ea9a23967dcb30c6c2"
+    "sha256": "2540cee695337549cb3c381280bde086f60bb809ffb25734230e2c693171fbba"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T14:04:35.355600Z",
+    "fetchedAt": "2026-12-02T14:19:37.931102Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

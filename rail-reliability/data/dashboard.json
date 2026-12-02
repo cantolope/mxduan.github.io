@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T01:47:27.191030Z",
+  "generatedAt": "2026-12-02T02:02:29.594030Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T01:46:58Z",
-    "fetchedAt": "2026-12-02T01:47:27.191030Z",
+    "sourceAt": "2026-12-02T01:58:42Z",
+    "fetchedAt": "2026-12-02T02:02:29.594030Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:278809:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E] trains are running with delays after we removed a train with a door problem from service at Kew Gardens-Union Tpke.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796175600,
-            "end": 1796176500
-          }
-        ],
-        "createdAt": 1796175600,
-        "updatedAt": 1796175600
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811728017
+            "end": 1811728720
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4bca7ba0352c99dc4df3fd32b007cc42d5ce628f649aba70764d05a2c770937d"
+    "sha256": "65947ad87454ce0bd4ba78b94f4e1da2f70855a7c587e813e583a0b7629b8705"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T01:47:27.191030Z",
+    "fetchedAt": "2026-12-02T02:02:29.594030Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -73,7 +57,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-02T01:16:49Z",
-            "toDate": "2026-12-02T04:45:55Z",
+            "toDate": "2026-12-02T05:00:55Z",
             "isNow": true
           }
         ]

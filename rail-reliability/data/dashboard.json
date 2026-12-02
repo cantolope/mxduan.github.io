@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T20:20:40.226406Z",
+  "generatedAt": "2026-12-02T20:35:46.060972Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-02T20:16:48Z",
-    "fetchedAt": "2026-12-02T20:20:40.226406Z",
+    "sourceAt": "2026-12-02T20:34:54Z",
+    "fetchedAt": "2026-12-02T20:35:46.060972Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:278930:26",
-        "type": "Delays",
+        "id": "lmm:alert:278930:34",
+        "type": "Part Suspended",
         "planned": false,
-        "priority": 26,
-        "header": "[E][F][M][R] trains are disrupted in both directions between Manhattan and Queens while emergency teams respond to someone who was struck by a train near 65 St.",
-        "description": "Service changes:\nSome uptown [E] will end at 168 St on the [C] line. \nSome uptown [F] will end at 21 St-Queensbridge . \nSome uptown [F] will run on the [G] line from Bergen St to Court Sq where they will end. \nSome Forest Hills-71 Av-bound [M] will end at 21 St-Queensbridge or at 96 St on the [Q].\nListen for announcements to hear how your train will operate. \n\n\nTake [N][R][7] trains instead.",
+        "priority": 34,
+        "header": "No [E][F][M][R] in most of Queens while emergency teams respond to a person who was struck by a train near 65 St.",
+        "description": "Uptown [F] trains are rerouted via Roosevelt Island and will end at 21 St-Queensbridge. \nNo [F] service between Jamaica-179 St and 21 St-Queensbridge, \nNo [M] service between Forest Hills-71 Av and Essex St. \nNo [R] between Forest Hills-71 Av and Queens Plaza. \nNo [E] between Jamaica Center-York College and Queens Plaza. \nService changes:\nMost uptown [E] will end at 168 St on the [C] line.\nSome uptown [F] will run on the [G] line from Bergen St to Court Sq where they will end.\nForest Hills-71 Av-bound [M] will end at Essex St or Chambers St on the [J].\nListen for announcements to hear how your train will operate.\n\nTravel Alternatives:\nTake [N][W][7] trains instead or local bus service. \nLIRR is cross-honoring between Jamaica and Grand Central/Penn Station\n.\nIn Queens, consider taking a Q32, Q52-SBS, Q53-SBS, Q60, Q63, or Q66 bus.",
         "periods": [
           {
             "start": 1796240343,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796240343,
-        "updatedAt": 1796241867
+        "updatedAt": 1796243487
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811794608
+            "end": 1811795694
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "5bf6da6916d63f9cd35206e8432120f61693921f0cc60cb3e776ae2da6bfa36c"
+    "sha256": "1c368ce240472042a785bd43c3048c514b7da8088c6b6312fafbcb2647f26d7a"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-02T20:20:40.226406Z",
+    "fetchedAt": "2026-12-02T20:35:46.060972Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T03:06:54.432759Z",
+  "generatedAt": "2026-12-03T03:21:58.139553Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-03T03:05:02Z",
-    "fetchedAt": "2026-12-03T03:06:54.432759Z",
+    "sourceAt": "2026-12-03T03:18:51Z",
+    "fetchedAt": "2026-12-03T03:21:58.139553Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:278984:32",
-        "type": "Reroute",
+        "id": "lmm:alert:278984:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 32,
-        "header": "Downtown [A] trains are running with severe delays.\nDowntown [C] express from 59 St to Canal St.\nDowntown [E] express from 42 St to Canal St.",
-        "description": "What's Happening?\nEmergency teams are responding to someone struck by a train at 34 St-Penn Station.\n\nSome downtown [E] trains are running via the [F] line from 5 Av/53 St to W 4 St-Wash Sq.\nListen to announcements to hear how your train will run.",
+        "priority": 26,
+        "header": "[A][E] trains are running with delays in both directions.\nDowntown [C] trains are running with delays.",
+        "description": "What Happened?\nEmergency teams responded to someone struck by a train at 34 St-Penn Station.",
         "periods": [
           {
             "start": 1796264672,
-            "end": null
+            "end": 1796269200
           }
         ],
         "createdAt": 1796264672,
-        "updatedAt": 1796266055
+        "updatedAt": 1796267680
       },
       {
         "id": "lmm:planned_work:36807",
@@ -78,7 +78,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811819099
+            "end": 1811819931
           }
         ],
         "createdAt": 1784303199,
@@ -86,11 +86,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "ec08cbe803d62d0acf7e6206d78a71a945f2d05c432ddcd7e2aa6e78054ab956"
+    "sha256": "475054b0407db01531f666e8886cfdd31d937a68c359298684942a57ccc099f4"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-03T03:06:54.432759Z",
+    "fetchedAt": "2026-12-03T03:21:58.139553Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -101,7 +101,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-03T01:13:23Z",
-            "toDate": "2026-12-03T06:05:48Z",
+            "toDate": "2026-12-03T06:20:48Z",
             "isNow": true
           }
         ]

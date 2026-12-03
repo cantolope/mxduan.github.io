@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T14:52:45.383759Z",
+  "generatedAt": "2026-12-03T15:07:48.606691Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-03T14:50:21Z",
-    "fetchedAt": "2026-12-03T14:52:45.383759Z",
+    "sourceAt": "2026-12-03T15:06:56Z",
+    "fetchedAt": "2026-12-03T15:07:48.606691Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [E] trains are running with delays.",
-        "description": "What's Happening?\n\nSome [E] trains are running via the [F] line W 4 St-Wash Sq to 47-50 Sts-Rockefeller Ctr due to train brakes being activated near 135 St on the [A][B][C][D] lines.",
+        "header": "[E] trains are running with delays in both directions.\n\nExpect delays with [F] train service.",
+        "description": "What's Happening?\n\nSome [E] trains are running via the [F] line W 4 St-Wash Sq to 47-50 Sts-Rockefeller Ctr due to train brakes being activated near 135 St on the [A][B][C][D] lines.\n\nListen for announcements to hear how your train will run.",
         "periods": [
           {
             "start": 1796309141,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796309141,
-        "updatedAt": 1796309141
+        "updatedAt": 1796310415
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811861421
+            "end": 1811862415
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "50ad34d8076aed151d417b715a03de9f2294e52cd661515b929228b0d3f83b58"
+    "sha256": "16ba39746c618400d23154ef5f4f06faee716f5d174ddeef8a3ad25682543ad9"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-03T14:52:45.383759Z",
+    "fetchedAt": "2026-12-03T15:07:48.606691Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

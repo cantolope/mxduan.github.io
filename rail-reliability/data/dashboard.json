@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T07:07:28.681786Z",
+  "generatedAt": "2026-12-03T07:22:29.833189Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-12-03T06:48:55Z",
-    "fetchedAt": "2026-12-03T07:07:28.681786Z",
+    "fetchedAt": "2026-12-03T07:22:29.833189Z",
     "state": "ok",
     "alerts": [
       {
@@ -90,7 +90,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-03T07:07:28.681786Z",
+    "fetchedAt": "2026-12-03T07:22:29.833189Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -104,17 +104,10 @@
   },
   "history": {
     "coverageEnd": "2026-08-11T23:51:00.000",
-    "fetchedAt": "2026-12-02T07:18:33.879400Z",
+    "fetchedAt": "2026-12-03T07:22:29.833189Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-05",
-          "end": "2026-08-06",
-          "coverage": "archive-window",
-          "count": 6,
-          "days": 1
-        },
         {
           "start": "2026-08-06",
           "end": "2026-08-07",
@@ -944,6 +937,13 @@
         {
           "start": "2026-12-02",
           "end": "2026-12-03",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
+        },
+        {
+          "start": "2026-12-03",
+          "end": "2026-12-04",
           "coverage": "unavailable",
           "count": null,
           "days": null

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T12:22:39.352240Z",
+  "generatedAt": "2026-12-03T12:37:40.489083Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-03T12:19:33Z",
-    "fetchedAt": "2026-12-03T12:22:39.352240Z",
+    "sourceAt": "2026-12-03T12:35:54Z",
+    "fetchedAt": "2026-12-03T12:37:40.489083Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279026:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][M][R] trains are running with delays after we moved a train that had its brakes activated near Forest Hills-71 Av.",
+        "description": "Downtown [E] trains have resumed making express stops from Forest Hills-71 Av to Queens Plaza.",
+        "periods": [
+          {
+            "start": 1796300830,
+            "end": null
+          }
+        ],
+        "createdAt": 1796300830,
+        "updatedAt": 1796301353
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811852372
+            "end": 1811853353
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "f2da08df1fd0f723208713ff8c52b953558af0f4198f3c1649934184596474bb"
+    "sha256": "32c55bb1e39c21eb9dd8ec65db7983098ad0fd5c142d8148a1b1febfae5ac8dd"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-03T12:22:39.352240Z",
+    "fetchedAt": "2026-12-03T12:37:40.489083Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

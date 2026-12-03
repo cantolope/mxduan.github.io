@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T02:21:54.390065Z",
+  "generatedAt": "2026-12-03T02:37:03.478209Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-03T02:16:34Z",
-    "fetchedAt": "2026-12-03T02:21:54.390065Z",
+    "sourceAt": "2026-12-03T02:35:35Z",
+    "fetchedAt": "2026-12-03T02:37:03.478209Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:278984:32",
+        "type": "Reroute",
+        "planned": false,
+        "priority": 32,
+        "header": "Downtown [E] trains are running via the [F] line from 5 Av/53 St to W 4 St-Wash Sq.\nDowntown [A][C] trains are delayed.",
+        "description": "What's Happening?\nEmergency teams are responding to someone struck by a train at 34 St-Penn Station.",
+        "periods": [
+          {
+            "start": 1796264672,
+            "end": null
+          }
+        ],
+        "createdAt": 1796264672,
+        "updatedAt": 1796265334
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811816194
+            "end": 1811817334
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1f0a958f7c461d1b07c944faf6c542209b02feca3d4675783d181afcb6168b6c"
+    "sha256": "ab4769c7f97f31669afa91114a862b83534b455ebc112575aae71bca7ed69810"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-03T02:21:54.390065Z",
+    "fetchedAt": "2026-12-03T02:37:03.478209Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -57,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-03T01:13:23Z",
-            "toDate": "2026-12-03T05:20:43Z",
+            "toDate": "2026-12-03T05:36:47Z",
             "isNow": true
           }
         ]

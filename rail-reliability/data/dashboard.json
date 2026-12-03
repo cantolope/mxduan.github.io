@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T17:23:07.239198Z",
+  "generatedAt": "2026-12-03T17:38:06.885345Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-03T17:00:08Z",
-    "fetchedAt": "2026-12-03T17:23:07.239198Z",
+    "sourceAt": "2026-12-03T17:36:24Z",
+    "fetchedAt": "2026-12-03T17:38:06.885345Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279060:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E] trains are running with delays after sharing the tracks with rerouted trains due to multiple trains\u2019 brakes activated near 135 St on the [A][B][C][D] lines.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796309141,
-            "end": null
-          }
-        ],
-        "createdAt": 1796309141,
-        "updatedAt": 1796316198
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811869208
+            "end": 1811871383
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "3c26d05b5897111c4852f80d076bf9b00e3d8deb10db7886f119409acced780c"
+    "sha256": "8f02a41e4dfdf8000832fa45e6b101a8e1b8304c900bbae8a385128c500c314e"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-03T17:23:07.239198Z",
+    "fetchedAt": "2026-12-03T17:38:06.885345Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

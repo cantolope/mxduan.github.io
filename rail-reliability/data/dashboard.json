@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T04:37:15.147200Z",
+  "generatedAt": "2026-12-03T04:52:09.444230Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-12-03T04:22:30Z",
-    "fetchedAt": "2026-12-03T04:37:15.147200Z",
+    "fetchedAt": "2026-12-03T04:52:09.444230Z",
     "state": "ok",
     "alerts": [
       {
@@ -41,32 +41,32 @@
         "updatedAt": 1796269472
       },
       {
-        "id": "lmm:planned_work:36807",
-        "type": "Expect Delays",
+        "id": "lmm:planned_work:36201",
+        "type": "Planned - Stops Skipped",
         "planned": true,
-        "priority": 12,
-        "header": "[A][E][D] trains will run at slower speeds in Midtown Manhattan and you may experience longer wait times",
-        "description": "What's happening?\nFastrack maintenance",
+        "priority": 16,
+        "header": "In Queens, Jamaica-bound [E][F] local skips Elmhurst Av, Grand Av-Newtown, Woodhaven Blvd, 63 Dr-Rego Park and 67 Av",
+        "description": "For service to these stations, take a train to Forest Hills-71 Av and transfer to a Manhattan-bound [E][F].\n\nFor service from these stations, take the [E] or [F] to Jackson Hts-Roosevelt Av and transfer to a Jamaica-bound train.\n\nNote: Jamaica-bound trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nWe're making accessibility improvements",
         "periods": [
           {
-            "start": 1796093100,
-            "end": 1796100300
+            "start": 1796100300,
+            "end": 1796119200
           },
           {
-            "start": 1796179500,
-            "end": 1796186700
+            "start": 1796186700,
+            "end": 1796205600
           },
           {
-            "start": 1796265900,
-            "end": 1796273100
+            "start": 1796273100,
+            "end": 1796292000
           },
           {
-            "start": 1796352300,
-            "end": 1796359500
+            "start": 1796359500,
+            "end": 1796378400
           }
         ],
-        "createdAt": 1795635791,
-        "updatedAt": 1796060935
+        "createdAt": 1793297216,
+        "updatedAt": 1793985249
       },
       {
         "id": "lmm:planned_work:33366",
@@ -90,7 +90,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-03T04:37:15.147200Z",
+    "fetchedAt": "2026-12-03T04:52:09.444230Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

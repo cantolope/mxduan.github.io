@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T01:24:29.018546Z",
+  "generatedAt": "2026-12-04T01:39:09.363340Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T01:24:16Z",
-    "fetchedAt": "2026-12-04T01:24:29.018546Z",
+    "sourceAt": "2026-12-04T01:28:45Z",
+    "fetchedAt": "2026-12-04T01:39:09.363340Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,7 +29,7 @@
         "type": "Express to Local",
         "planned": false,
         "priority": 25,
-        "header": "Jamaica-bound [E] [F] running local from Queens Plaza to Jackson Heights-Roosevelt Av.\nSome Jamaica-bound [F] are rerouted.\nExpect Forest Hills-bound [M] delays.",
+        "header": "Jamaica-bound [E] [F] running local from Queens Plaza to Jackson Heights-Roosevelt Av.\nSome Jamaica-bound [F] are rerouted.\n[E][F][M] delays in both directions.",
         "description": "Additional Service Changes:\n\nSome Jamaica-bound [F] trains are rerouted via Roosevelt Island from 47-50 Sts-Rockefeller Ctr to Jackson Heights-Roosevelt Av.\n\nSome Jamaica-bound [F] trains are rerouted via the [G] from Bergen St to Court Sq, bypassing Manhattan.\n\nListen for crew announcements to hear how your train will run.\n\nWhat's Happening?\nWe're addressing a signal problem at Queens Plaza.",
         "periods": [
           {
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796346021,
-        "updatedAt": 1796347455
+        "updatedAt": 1796347725
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811899456
+            "end": 1811899725
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b2c0c88d27a1e80049166992b14ed22c50bee462bf202b15796395e6f142f050"
+    "sha256": "68c9189a66bc6f9c4e066c2057bb8b57313f89ccb011c2513da9d60ed2900d55"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T01:24:29.018546Z",
+    "fetchedAt": "2026-12-04T01:39:09.363340Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -73,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-04T01:21:55Z",
-            "toDate": "2026-12-04T04:24:20Z",
+            "toDate": "2026-12-04T04:38:20Z",
             "isNow": true
           }
         ]

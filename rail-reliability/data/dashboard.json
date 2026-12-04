@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T17:55:59.488026Z",
+  "generatedAt": "2026-12-04T18:11:11.901473Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T17:54:10Z",
-    "fetchedAt": "2026-12-04T17:55:59.488026Z",
+    "sourceAt": "2026-12-04T17:58:54Z",
+    "fetchedAt": "2026-12-04T18:11:11.901473Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,16 +29,16 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [E][F] trains are delayed while we address a door problem on a train at Court Sq-23 St.",
+        "header": "Downtown [E][F] trains are running with delays after we addressed a door problem on a train at Court Sq-23 St.",
         "description": "",
         "periods": [
           {
             "start": 1796406844,
-            "end": null
+            "end": 1796408400
           }
         ],
         "createdAt": 1796406844,
-        "updatedAt": 1796406844
+        "updatedAt": 1796407075
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811958850
+            "end": 1811959134
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "97e197e21ec9e06ab7db979aa4005a3dfe847ad659f0fe8c698c56552d843393"
+    "sha256": "7d31cf1e18523b0312c899b810cb3e933e16bc942e37f7b4b828ad279c602a88"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T17:55:59.488026Z",
+    "fetchedAt": "2026-12-04T18:11:11.901473Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T05:24:54.810140Z",
+  "generatedAt": "2026-12-04T05:39:48.238829Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-12-04T05:07:57Z",
-    "fetchedAt": "2026-12-04T05:24:54.810140Z",
+    "fetchedAt": "2026-12-04T05:39:48.238829Z",
     "state": "ok",
     "alerts": [
       {
@@ -39,22 +39,6 @@
         ],
         "createdAt": 1796354650,
         "updatedAt": 1796354650
-      },
-      {
-        "id": "lmm:alert:279148:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E][F] trains are running with delays after we requested EMS assistance for a person in need on a train at Steinway St.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796358664,
-            "end": 1796362200
-          }
-        ],
-        "createdAt": 1796358664,
-        "updatedAt": 1796360876
       },
       {
         "id": "lmm:planned_work:36201",
@@ -106,7 +90,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T05:24:54.810140Z",
+    "fetchedAt": "2026-12-04T05:39:48.238829Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T13:10:23.286282Z",
+  "generatedAt": "2026-12-04T13:25:23.667535Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T12:46:05Z",
-    "fetchedAt": "2026-12-04T13:10:23.286282Z",
+    "sourceAt": "2026-12-04T13:22:38Z",
+    "fetchedAt": "2026-12-04T13:25:23.667535Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279188:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we removed a train car in need of cleaning from service at Court Sq-23 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796389924,
+            "end": 1796391240
+          }
+        ],
+        "createdAt": 1796389924,
+        "updatedAt": 1796390481
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811940365
+            "end": 1811942557
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "a58e92560c4fb40174018dc31b658badac6d2f2d2e0c503df81f44b8ad03d80c"
+    "sha256": "24f8678ebc0492c3f74f6aa9c2ce04b141f664816c8db21d1ea9315f0d58e206"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T13:10:23.286282Z",
+    "fetchedAt": "2026-12-04T13:25:23.667535Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

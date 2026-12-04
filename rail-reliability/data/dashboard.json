@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T01:20:10.296599Z",
+  "generatedAt": "2026-12-04T01:24:29.018546Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T01:18:10Z",
-    "fetchedAt": "2026-12-04T01:20:10.296599Z",
+    "sourceAt": "2026-12-04T01:24:16Z",
+    "fetchedAt": "2026-12-04T01:24:29.018546Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:279131:26",
-        "type": "Delays",
+        "id": "lmm:alert:279131:25",
+        "type": "Express to Local",
         "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] trains are running with delays.\nSome Jamaica-bound [E] [F] trains are running local from Queens Plaza to Jackson Heights-Roosevelt Av.",
-        "description": "Additional Service Changes:\nSome Jamaica-bound [F] trains are rerouted via the [G] from Bergen St to Court Sq, bypassing Manhattan.\n\nListen for crew announcements to hear how your train will run.\n\nWhat's Happening?\nWe're addressing a signal problem at Queens Plaza.",
+        "priority": 25,
+        "header": "Jamaica-bound [E] [F] running local from Queens Plaza to Jackson Heights-Roosevelt Av.\nSome Jamaica-bound [F] are rerouted.\nExpect Forest Hills-bound [M] delays.",
+        "description": "Additional Service Changes:\n\nSome Jamaica-bound [F] trains are rerouted via Roosevelt Island from 47-50 Sts-Rockefeller Ctr to Jackson Heights-Roosevelt Av.\n\nSome Jamaica-bound [F] trains are rerouted via the [G] from Bergen St to Court Sq, bypassing Manhattan.\n\nListen for crew announcements to hear how your train will run.\n\nWhat's Happening?\nWe're addressing a signal problem at Queens Plaza.",
         "periods": [
           {
             "start": 1796346021,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796346021,
-        "updatedAt": 1796346802
+        "updatedAt": 1796347455
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811899087
+            "end": 1811899456
           }
         ],
         "createdAt": 1784303199,
@@ -58,18 +58,25 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "a9bc6091a05d0590608f5e20a7a7194054ce3785133558f76aa8aa0d357902ea"
+    "sha256": "b2c0c88d27a1e80049166992b14ed22c50bee462bf202b15796395e6f142f050"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T01:20:10.296599Z",
+    "fetchedAt": "2026-12-04T01:24:29.018546Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Service Closed",
+        "reason": "Victoria Line: Service will resume later this morning.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-04T01:21:55Z",
+            "toDate": "2026-12-04T04:24:20Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

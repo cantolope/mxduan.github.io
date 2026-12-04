@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T06:39:54.823600Z",
+  "generatedAt": "2026-12-04T06:54:54.252457Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T06:22:52Z",
-    "fetchedAt": "2026-12-04T06:39:54.823600Z",
+    "sourceAt": "2026-12-04T06:49:46Z",
+    "fetchedAt": "2026-12-04T06:54:54.252457Z",
     "state": "ok",
     "alerts": [
       {
@@ -39,22 +39,6 @@
         ],
         "createdAt": 1796363870,
         "updatedAt": 1796363870
-      },
-      {
-        "id": "lmm:alert:279153:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after we requested EMS assistance for a person in need on a train at Jackson Heights-Roosevelt Av.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796365078,
-            "end": 1796366700
-          }
-        ],
-        "createdAt": 1796365078,
-        "updatedAt": 1796365372
       },
       {
         "id": "lmm:planned_work:36201",
@@ -94,7 +78,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811917372
+            "end": 1811918986
           }
         ],
         "createdAt": 1784303199,
@@ -102,11 +86,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "6a97d417312fbc77e613ea5a45dbadd66c604685210a838e29b93efa4dd69687"
+    "sha256": "d0c9a0c4dea2ee2deb9689031594d9313b2ec70da5dc681427bf068740b101a8"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T06:39:54.823600Z",
+    "fetchedAt": "2026-12-04T06:54:54.252457Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

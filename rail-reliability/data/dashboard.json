@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T00:43:27.091111Z",
+  "generatedAt": "2026-12-04T01:06:33.896575Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T00:31:30Z",
-    "fetchedAt": "2026-12-04T00:43:27.091111Z",
+    "sourceAt": "2026-12-04T01:03:46Z",
+    "fetchedAt": "2026-12-04T01:06:33.896575Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279131:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E][F] trains are delayed while we address a signal problem at Queens Plaza.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796346021,
+            "end": null
+          }
+        ],
+        "createdAt": 1796346021,
+        "updatedAt": 1796346113
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811896290
+            "end": 1811898222
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "0aa85aab134172e4c65f1c1f82d8088f7ee3374377553157f1550ced02b8db4f"
+    "sha256": "51bb0b3729dfaf8a54d52118ace41d29fd0009bbf4fc9e03fb2de7e91b974456"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T00:43:27.091111Z",
+    "fetchedAt": "2026-12-04T01:06:33.896575Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

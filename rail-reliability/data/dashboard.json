@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T03:54:39.828818Z",
+  "generatedAt": "2026-12-04T04:09:32.615265Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T03:47:40Z",
-    "fetchedAt": "2026-12-04T03:54:39.828818Z",
+    "sourceAt": "2026-12-04T04:08:44Z",
+    "fetchedAt": "2026-12-04T04:09:32.615265Z",
     "state": "ok",
     "alerts": [
       {
@@ -41,20 +41,36 @@
         "updatedAt": 1796354650
       },
       {
-        "id": "lmm:alert:279131:25",
-        "type": "Express to Local",
+        "id": "lmm:alert:279131:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 25,
-        "header": "Jamaica-bound [E] [F] running local from Queens Plaza to Jackson Heights-Roosevelt Av.\nSome Jamaica-bound [F] are rerouted.\n[E][F]  delays in both directions.",
-        "description": "Additional Service Changes:\n\nSome Jamaica-bound [F] trains are rerouted via the [G] from Bergen St to Court Sq, bypassing Manhattan.\n\nListen for crew announcements to hear how your train will run.\n\nWhat's Happening?\nWe're addressing a signal problem at Queens Plaza.",
+        "priority": 26,
+        "header": "[E][F]  are running with delays in both directions after we addressed a signal problem at Queens Plaza.",
+        "description": "Jamaica-bound [E] [F] trains have resumed running express from Queens Plaza to Jackson Heights-Roosevelt Av.",
         "periods": [
           {
             "start": 1796346021,
-            "end": null
+            "end": 1796358300
           }
         ],
         "createdAt": 1796346021,
-        "updatedAt": 1796353357
+        "updatedAt": 1796357323
+      },
+      {
+        "id": "lmm:alert:279141:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E][F] trains are running with delays in both directions after we restored third-rail power in Queens.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796356610,
+            "end": 1796358000
+          }
+        ],
+        "createdAt": 1796356610,
+        "updatedAt": 1796356610
       },
       {
         "id": "lmm:planned_work:36807",
@@ -94,7 +110,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811908059
+            "end": 1811909324
           }
         ],
         "createdAt": 1784303199,
@@ -102,11 +118,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "ec543f23b7b7b4d43c7fa7209eb9e3d20192a7fbd362f5a7c9aee7f942ae447d"
+    "sha256": "c931130d6b01ca98c20ca9834e4677a0d61b8751b5c7ce67f7a855d036207fbd"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T03:54:39.828818Z",
+    "fetchedAt": "2026-12-04T04:09:32.615265Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -117,7 +133,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-04T01:21:55Z",
-            "toDate": "2026-12-04T06:53:38Z",
+            "toDate": "2026-12-04T07:08:38Z",
             "isNow": true
           }
         ]

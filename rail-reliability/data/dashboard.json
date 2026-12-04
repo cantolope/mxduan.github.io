@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T15:26:06.310986Z",
+  "generatedAt": "2026-12-04T15:40:46.174551Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T15:24:49Z",
-    "fetchedAt": "2026-12-04T15:26:06.310986Z",
+    "sourceAt": "2026-12-04T15:40:30Z",
+    "fetchedAt": "2026-12-04T15:40:46.174551Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279201:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E] trains are running with delays in both directions while we investigate a train with a mechanical problem at World Trade Center.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796394039,
-            "end": null
-          }
-        ],
-        "createdAt": 1796394039,
-        "updatedAt": 1796394039
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811949889
+            "end": 1811950830
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "ad2ce81c089b64ca17bedac6b240ec331fa21ce51d99deca0b43bc24d667fe55"
+    "sha256": "7a8e8beacc49f552bb02ed4047f946171d0309e1cc2f4a5e512706e3c868c50e"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T15:26:06.310986Z",
+    "fetchedAt": "2026-12-04T15:40:46.174551Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

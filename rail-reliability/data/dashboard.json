@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T05:54:49.182252Z",
+  "generatedAt": "2026-12-04T06:09:52.165420Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-04T05:07:57Z",
-    "fetchedAt": "2026-12-04T05:54:49.182252Z",
+    "sourceAt": "2026-12-04T05:57:50Z",
+    "fetchedAt": "2026-12-04T06:09:52.165420Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:279140:29",
-        "type": "Stops Skipped",
+        "id": "lmm:alert:279152:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 29,
-        "header": "Uptown [E] trains are running express from Canal St to 42 St-Port Authority Bus Terminal to avoid congestion. Take [A] local trains.",
-        "description": "What's Happening?\nFastrack maintenance on the [A][C] lines is causing congestion on the local track in Midtown Manhattan. To reduce this congestion, we are rerouting [E] trains onto the express track.\n\nAlternatives\nFor service to/from Spring St and 23 St, take [A] trains, which are making local stops. Transfer between [A] and [E] trains at 42 St-Port Authority Bus Terminal.",
+        "priority": 26,
+        "header": "[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.",
+        "description": "",
         "periods": [
           {
-            "start": 1796354650,
+            "start": 1796363870,
             "end": null
           }
         ],
-        "createdAt": 1796354650,
-        "updatedAt": 1796354650
+        "createdAt": 1796363870,
+        "updatedAt": 1796363870
       },
       {
         "id": "lmm:planned_work:36201",
@@ -78,7 +78,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811912877
+            "end": 1811915869
           }
         ],
         "createdAt": 1784303199,
@@ -86,11 +86,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "de6e1cb4b4bb2b27895ef836c5b0df5e602890e9f5d6734345db7e4e061f1ecb"
+    "sha256": "0bca02081dfce5403aa993c34a901dc286109a4a89803a8043419633375f8a33"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T05:54:49.182252Z",
+    "fetchedAt": "2026-12-04T06:09:52.165420Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

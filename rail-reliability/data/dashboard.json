@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T04:09:32.615265Z",
+  "generatedAt": "2026-12-04T04:24:32.626222Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-12-04T04:08:44Z",
-    "fetchedAt": "2026-12-04T04:09:32.615265Z",
+    "fetchedAt": "2026-12-04T04:24:32.626222Z",
     "state": "ok",
     "alerts": [
       {
@@ -55,22 +55,6 @@
         ],
         "createdAt": 1796346021,
         "updatedAt": 1796357323
-      },
-      {
-        "id": "lmm:alert:279141:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions after we restored third-rail power in Queens.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796356610,
-            "end": 1796358000
-          }
-        ],
-        "createdAt": 1796356610,
-        "updatedAt": 1796356610
       },
       {
         "id": "lmm:planned_work:36807",
@@ -122,21 +106,14 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-04T04:09:32.615265Z",
+    "fetchedAt": "2026-12-04T04:24:32.626222Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Service Closed",
-        "reason": "Victoria Line: Service will resume later this morning.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-04T01:21:55Z",
-            "toDate": "2026-12-04T07:08:38Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

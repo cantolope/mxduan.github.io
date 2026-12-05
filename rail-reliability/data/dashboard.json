@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T00:11:36.243137Z",
+  "generatedAt": "2026-12-05T00:26:35.519472Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-05T00:07:04Z",
-    "fetchedAt": "2026-12-05T00:11:36.243137Z",
+    "sourceAt": "2026-12-05T00:23:55Z",
+    "fetchedAt": "2026-12-05T00:26:35.519472Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279278:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E] trains are delayed entering/leaving World Trade Center while we request NYPD assistance for someone being disruptive on a train at that station.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796430059,
+            "end": null
+          }
+        ],
+        "createdAt": 1796430059,
+        "updatedAt": 1796430059
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811981224
+            "end": 1811982234
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "dc3b326bdf9fdc4e91ad23d6ba52f986f6cb8c33aaff3d2e9c391119c240b036"
+    "sha256": "433da47db5e0b17fdb373a351d6e082475cbd7bb76909663d49ff7886d6a2108"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-05T00:11:36.243137Z",
+    "fetchedAt": "2026-12-05T00:26:35.519472Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

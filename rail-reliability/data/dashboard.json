@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T00:56:36.265835Z",
+  "generatedAt": "2026-12-05T01:26:34.545939Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-05T00:56:35Z",
-    "fetchedAt": "2026-12-05T00:56:36.265835Z",
+    "sourceAt": "2026-12-05T01:22:58Z",
+    "fetchedAt": "2026-12-05T01:26:34.545939Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279279:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Uptown [A][C][E] trains are running with delays after we moved a train that had its brakes activated at 34 St-Penn Station.",
+        "description": "Uptown [A] trains have resumed making express stops from Canal St to 59 St-Columbus Circle.",
+        "periods": [
+          {
+            "start": 1796431115,
+            "end": null
+          }
+        ],
+        "createdAt": 1796431115,
+        "updatedAt": 1796433300
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811984192
+            "end": 1811985777
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "a40f9220bb903cd612a1c6f893c7509c0d0777c10374a012ca30687ea3f67506"
+    "sha256": "025bbeaf3d06cd1443aad073de8ce1fd351da222d325468c99f464a1dbdb9bb7"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-05T00:56:36.265835Z",
+    "fetchedAt": "2026-12-05T01:26:34.545939Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

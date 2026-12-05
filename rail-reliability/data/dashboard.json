@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T01:56:36.411207Z",
+  "generatedAt": "2026-12-05T02:11:36.489636Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-05T01:39:34Z",
-    "fetchedAt": "2026-12-05T01:56:36.411207Z",
+    "sourceAt": "2026-12-05T02:08:12Z",
+    "fetchedAt": "2026-12-05T02:11:36.489636Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "[A][C][E] trains are running with delays in both directions after we moved a train that had its brakes activated at 34 St-Penn Station.",
-        "description": "Uptown [A] trains have resumed making express stops from Canal St to 59 St-Columbus Circle.",
+        "header": "Downtown [A][E] trains are running with delays after we moved a train that had its brakes activated at 34 St-Penn Station.",
+        "description": "",
         "periods": [
           {
             "start": 1796431115,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796431115,
-        "updatedAt": 1796434083
+        "updatedAt": 1796436491
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811986772
+            "end": 1811988492
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "543a3d9bf5b12a6db6d30b898a78b045534333e2860341863edc872441301c26"
+    "sha256": "9ec769a1d618bfd9cc16c4d19450abccb9c025f423a7867e95adb06d8d5e48d7"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-05T01:56:36.411207Z",
+    "fetchedAt": "2026-12-05T02:11:36.489636Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

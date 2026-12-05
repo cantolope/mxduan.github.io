@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T00:26:35.519472Z",
+  "generatedAt": "2026-12-05T00:41:46.117909Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-05T00:23:55Z",
-    "fetchedAt": "2026-12-05T00:26:35.519472Z",
+    "sourceAt": "2026-12-05T00:41:36Z",
+    "fetchedAt": "2026-12-05T00:41:46.117909Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,16 +29,16 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "[E] trains are delayed entering/leaving World Trade Center while we request NYPD assistance for someone being disruptive on a train at that station.",
+        "header": "[E] trains are running with delays in both directions after we requested NYPD assistance for someone being disruptive on a train at World Trade Center.",
         "description": "",
         "periods": [
           {
             "start": 1796430059,
-            "end": null
+            "end": 1796431500
           }
         ],
         "createdAt": 1796430059,
-        "updatedAt": 1796430059
+        "updatedAt": 1796430509
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811982234
+            "end": 1811983296
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "433da47db5e0b17fdb373a351d6e082475cbd7bb76909663d49ff7886d6a2108"
+    "sha256": "161dfacb1c76c18136bec7147e1e5f072cc441b5f0751e0675562d8c0bc4e2ac"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-05T00:26:35.519472Z",
+    "fetchedAt": "2026-12-05T00:41:46.117909Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

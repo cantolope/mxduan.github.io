@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T01:26:34.545939Z",
+  "generatedAt": "2026-12-05T01:41:36.098391Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-05T01:22:58Z",
-    "fetchedAt": "2026-12-05T01:26:34.545939Z",
+    "sourceAt": "2026-12-05T01:39:34Z",
+    "fetchedAt": "2026-12-05T01:41:36.098391Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,7 +29,7 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [A][C][E] trains are running with delays after we moved a train that had its brakes activated at 34 St-Penn Station.",
+        "header": "[A][C][E] trains are running with delays in both directions after we moved a train that had its brakes activated at 34 St-Penn Station.",
         "description": "Uptown [A] trains have resumed making express stops from Canal St to 59 St-Columbus Circle.",
         "periods": [
           {
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796431115,
-        "updatedAt": 1796433300
+        "updatedAt": 1796434083
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1811985777
+            "end": 1811986772
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "025bbeaf3d06cd1443aad073de8ce1fd351da222d325468c99f464a1dbdb9bb7"
+    "sha256": "543a3d9bf5b12a6db6d30b898a78b045534333e2860341863edc872441301c26"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-05T01:26:34.545939Z",
+    "fetchedAt": "2026-12-05T01:41:36.098391Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

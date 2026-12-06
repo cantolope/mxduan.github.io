@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T02:14:47.143488Z",
+  "generatedAt": "2026-12-06T02:29:56.962889Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-06T02:01:35Z",
-    "fetchedAt": "2026-12-06T02:14:47.143488Z",
+    "sourceAt": "2026-12-06T02:29:56Z",
+    "fetchedAt": "2026-12-06T02:29:56.962889Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279391:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [A][E] trains are delayed while we conduct an investigation at 42 St-Port Authority Bus Terminal.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796523809,
+            "end": null
+          }
+        ],
+        "createdAt": 1796523809,
+        "updatedAt": 1796523809
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812074493
+            "end": 1812076196
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c6b7680727f95672a3a019763a0265042adf9934f133b12ab28317057cd43e8c"
+    "sha256": "f8abf46b80072ae39775320db779f59d42c567a9cfcb1ece334a49be26ed6e5e"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-06T02:14:47.143488Z",
+    "fetchedAt": "2026-12-06T02:29:56.962889Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

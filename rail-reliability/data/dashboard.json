@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T04:00:05.942345Z",
+  "generatedAt": "2026-12-06T04:15:14.666669Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-06T03:52:05Z",
-    "fetchedAt": "2026-12-06T04:00:05.942345Z",
+    "sourceAt": "2026-12-06T04:13:59Z",
+    "fetchedAt": "2026-12-06T04:15:14.666669Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279391:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E] trains are running with delays after we conducted an investigation at 42 St-PABT.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796523809,
-            "end": 1796529900
-          }
-        ],
-        "createdAt": 1796523809,
-        "updatedAt": 1796529124
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812081123
+            "end": 1812082439
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "cba37aa281a448b19ce0cebd1fe9069441d681cb8f1fc6c504cedca061fc8673"
+    "sha256": "ae5c520630955a8896d6e200230fab731416d1bd708f86697f4a8b6c3d7861da"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-06T04:00:05.942345Z",
+    "fetchedAt": "2026-12-06T04:15:14.666669Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

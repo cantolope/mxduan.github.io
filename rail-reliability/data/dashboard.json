@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T03:14:54.169485Z",
+  "generatedAt": "2026-12-06T03:29:55.842518Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-06T02:47:36Z",
-    "fetchedAt": "2026-12-06T03:14:54.169485Z",
+    "sourceAt": "2026-12-06T03:16:56Z",
+    "fetchedAt": "2026-12-06T03:29:55.842518Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:279391:32",
-        "type": "Reroute",
+        "id": "lmm:alert:279391:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 32,
-        "header": "Downtown [A][E] trains are rerouted in Manhattan while we conduct an investigation at 42 St-PABT.\nAt W 4 St-Wash Sq, board downtown [A][E] on lower level ([D][F] platform).",
-        "description": "Service Changes:\nDowntown [A] trains are rerouted via the [D] from 59 St-Columbus Circle to W 4 St-Wash Sq, then via the [F] to Jay St-MetroTech.\n\nDowntown [E] trains are rerouted via the [F] from 5 Av/53 St to W 4 St-Wash Sq\n.\nIf your stop is skipped, take an uptown [A][E] train.",
+        "priority": 26,
+        "header": "Downtown [A][E] trains are running with delays after we conducted an investigation at 42 St-PABT.",
+        "description": "Downtown [A][E] trains have resumed making scheduled stops.",
         "periods": [
           {
             "start": 1796523809,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796523809,
-        "updatedAt": 1796525256
+        "updatedAt": 1796527016
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812077256
+            "end": 1812079016
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "459c055c0495fd3ee938b405bb2dfe4b6d65b07a5307597459419850293d66ab"
+    "sha256": "70d5929f9010e2a1d5fdbfd12201bec0dec003216db03f9bed753eee9ce0c3d6"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-06T03:14:54.169485Z",
+    "fetchedAt": "2026-12-06T03:29:55.842518Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T07:15:27.558994Z",
+  "generatedAt": "2026-12-06T07:30:32.444048Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-06T07:14:25Z",
-    "fetchedAt": "2026-12-06T07:15:27.558994Z",
+    "sourceAt": "2026-12-06T07:27:14Z",
+    "fetchedAt": "2026-12-06T07:30:32.444048Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812093264
+            "end": 1812094032
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "3cf557db87c7c93277104478c42a8fa2c2ef2a2d6520d63a151e537688baa780"
+    "sha256": "37ea53af807c38d27aaf7b9c3662fe0c9beddfaf1ab12da01a22c84a7a9e8d52"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-06T07:15:27.558994Z",
+    "fetchedAt": "2026-12-06T07:30:32.444048Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -60,17 +60,10 @@
   },
   "history": {
     "coverageEnd": "2026-08-11T23:51:00.000",
-    "fetchedAt": "2026-12-05T07:27:11.924315Z",
+    "fetchedAt": "2026-12-06T07:30:32.444048Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-08",
-          "end": "2026-08-09",
-          "coverage": "archive-window",
-          "count": 0,
-          "days": 0
-        },
         {
           "start": "2026-08-09",
           "end": "2026-08-10",
@@ -900,6 +893,13 @@
         {
           "start": "2026-12-05",
           "end": "2026-12-06",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
+        },
+        {
+          "start": "2026-12-06",
+          "end": "2026-12-07",
           "coverage": "unavailable",
           "count": null,
           "days": null

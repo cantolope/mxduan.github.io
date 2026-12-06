@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T03:45:00.973290Z",
+  "generatedAt": "2026-12-06T04:00:05.942345Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-06T03:16:56Z",
-    "fetchedAt": "2026-12-06T03:45:00.973290Z",
+    "sourceAt": "2026-12-06T03:52:05Z",
+    "fetchedAt": "2026-12-06T04:00:05.942345Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,16 +29,16 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [A][E] trains are running with delays after we conducted an investigation at 42 St-PABT.",
-        "description": "Downtown [A][E] trains have resumed making scheduled stops.",
+        "header": "Downtown [E] trains are running with delays after we conducted an investigation at 42 St-PABT.",
+        "description": "",
         "periods": [
           {
             "start": 1796523809,
-            "end": null
+            "end": 1796529900
           }
         ],
         "createdAt": 1796523809,
-        "updatedAt": 1796527016
+        "updatedAt": 1796529124
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812079016
+            "end": 1812081123
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "70d5929f9010e2a1d5fdbfd12201bec0dec003216db03f9bed753eee9ce0c3d6"
+    "sha256": "cba37aa281a448b19ce0cebd1fe9069441d681cb8f1fc6c504cedca061fc8673"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-06T03:45:00.973290Z",
+    "fetchedAt": "2026-12-06T04:00:05.942345Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T00:29:31.440036Z",
+  "generatedAt": "2026-12-06T00:44:32.857701Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-06T00:28:44Z",
-    "fetchedAt": "2026-12-06T00:29:31.440036Z",
+    "sourceAt": "2026-12-06T00:42:22Z",
+    "fetchedAt": "2026-12-06T00:44:32.857701Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279383:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E] trains are running with delays after we conducted an investigation on a train at Queens Plaza.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796516636,
-            "end": 1796517600
-          }
-        ],
-        "createdAt": 1796516636,
-        "updatedAt": 1796516652
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812068923
+            "end": 1812069742
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "48921db3f67cddbea05067886374c8ba5fbd10af1a4b66a482e5279fe55b6f6f"
+    "sha256": "36ac122462b5963657e0d60a3fa4c011fb6c58ef933955b504362d902544e1ca"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-06T00:29:31.440036Z",
+    "fetchedAt": "2026-12-06T00:44:32.857701Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

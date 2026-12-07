@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T05:17:26.793499Z",
+  "generatedAt": "2026-12-07T05:32:30.661001Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-07T05:16:11Z",
-    "fetchedAt": "2026-12-07T05:17:26.793499Z",
+    "sourceAt": "2026-12-07T05:19:04Z",
+    "fetchedAt": "2026-12-07T05:32:30.661001Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812172570
+            "end": 1812172739
           }
         ],
         "createdAt": 1784303199,
@@ -42,18 +42,25 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4886faf3d4ad87fb42a2e880961fb04db9187cb55f44b72a39610399e76d30f5"
+    "sha256": "d72ed4035b418e1b3c5ecbf56ca24dcdca493138fabb93f90b9eb53e6eaf1b11"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-07T05:17:26.793499Z",
+    "fetchedAt": "2026-12-07T05:32:30.661001Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Severe Delays",
+        "reason": "Victoria Line: Severe delays between Walthamstow Central and Seven Sisters due to train cancellations. Tickets are being accepted on London Buses, Weaver line, Suffragette line, Great Northern and Greater Anglia services. GOOD SERVICE on the rest of the line.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-07T05:19:35Z",
+            "toDate": "2026-12-08T01:29:00Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

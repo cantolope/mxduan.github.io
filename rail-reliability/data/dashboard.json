@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T13:18:51.100952Z",
+  "generatedAt": "2026-12-07T13:33:52.661992Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-07T13:15:03Z",
-    "fetchedAt": "2026-12-07T13:18:51.100952Z",
+    "sourceAt": "2026-12-07T13:32:12Z",
+    "fetchedAt": "2026-12-07T13:33:52.661992Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279531:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we removed a train car in need of cleaning from service at Jackson Heights-Roosevelt Av.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796650052,
+            "end": 1796652600
+          }
+        ],
+        "createdAt": 1796650052,
+        "updatedAt": 1796650319
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812201300
+            "end": 1812202331
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "646d71d854c7610514e115d704eeba2698db665c7d70ff2072ccf721099652c0"
+    "sha256": "8e1913c02e8c1e56a37477f411417d27fadb64d000b405cc52b2a6c289f56593"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-07T13:18:51.100952Z",
+    "fetchedAt": "2026-12-07T13:33:52.661992Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

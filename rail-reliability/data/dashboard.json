@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T08:21:32.654245Z",
+  "generatedAt": "2026-12-08T08:36:36.868612Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-12-08T08:19:53Z",
-    "fetchedAt": "2026-12-08T08:21:32.654245Z",
+    "fetchedAt": "2026-12-08T08:36:36.868612Z",
     "state": "ok",
     "alerts": [
       {
@@ -39,22 +39,6 @@
         ],
         "createdAt": 1796707791,
         "updatedAt": 1796712045
-      },
-      {
-        "id": "lmm:alert:279661:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F] are running with delays after we moved a train that had its brakes activated at Queens Plaza.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796714956,
-            "end": 1796718900
-          }
-        ],
-        "createdAt": 1796714956,
-        "updatedAt": 1796717690
       },
       {
         "id": "lmm:planned_work:36388",
@@ -106,7 +90,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-08T08:21:32.654245Z",
+    "fetchedAt": "2026-12-08T08:36:36.868612Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

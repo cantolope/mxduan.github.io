@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T08:06:32.064569Z",
+  "generatedAt": "2026-12-08T08:21:32.654245Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-08T08:04:15Z",
-    "fetchedAt": "2026-12-08T08:06:32.064569Z",
+    "sourceAt": "2026-12-08T08:19:53Z",
+    "fetchedAt": "2026-12-08T08:21:32.654245Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279661:29",
-        "type": "Stops Skipped",
-        "planned": false,
-        "priority": 29,
-        "header": "Downtown [E] trains are disrupted in Queens.",
-        "description": "Service Changes:\nSome downtown [E] trains are running express from Jackson Heights-Roosevelt Av to Queens Plaza.\nSome downtown [E] trains are running via the [F] line from 21 St-Queensbridge to W 4 St-Wash Sq.\nListen to onboard announcements to know how your train will run. \nIf your stop is skipped, take a Jamaica Center-York College-bound [E] train. \n\nWhat's happening?\nWe are investigating why a train's brakes activated at Queens Plaza.",
-        "periods": [
-          {
-            "start": 1796714956,
-            "end": null
-          }
-        ],
-        "createdAt": 1796714956,
-        "updatedAt": 1796715557
-      },
       {
         "id": "lmm:alert:279653:26",
         "type": "Delays",
@@ -55,6 +39,22 @@
         ],
         "createdAt": 1796707791,
         "updatedAt": 1796712045
+      },
+      {
+        "id": "lmm:alert:279661:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] are running with delays after we moved a train that had its brakes activated at Queens Plaza.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796714956,
+            "end": 1796718900
+          }
+        ],
+        "createdAt": 1796714956,
+        "updatedAt": 1796717690
       },
       {
         "id": "lmm:planned_work:36388",
@@ -94,7 +94,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812269053
+            "end": 1812269993
           }
         ],
         "createdAt": 1784303199,
@@ -102,11 +102,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "bb243bde2de8beb1a173b644f24310c6da7787779ff60c86a0a28f005915a569"
+    "sha256": "2da24eb4e85dbc837dd34e04b724d174b2dc6d19160ba6ab6af4cf305c9bb0ed"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-08T08:06:32.064569Z",
+    "fetchedAt": "2026-12-08T08:21:32.654245Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

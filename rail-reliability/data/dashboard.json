@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T08:51:37.893834Z",
+  "generatedAt": "2026-12-08T09:06:51.283105Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-08T08:38:48Z",
-    "fetchedAt": "2026-12-08T08:51:37.893834Z",
+    "sourceAt": "2026-12-08T08:58:56Z",
+    "fetchedAt": "2026-12-08T09:06:51.283105Z",
     "state": "ok",
     "alerts": [
       {
@@ -45,7 +45,7 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [E] trains are delayed while we perform track maintenance near Court Sq-23 St.",
+        "header": "Uptown [E] trains are running with delays after track maintenance near Court Sq-23 St concluded.",
         "description": "",
         "periods": [
           {
@@ -54,7 +54,7 @@
           }
         ],
         "createdAt": 1796719127,
-        "updatedAt": 1796719127
+        "updatedAt": 1796720335
       },
       {
         "id": "lmm:planned_work:36388",
@@ -94,7 +94,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812271128
+            "end": 1812272336
           }
         ],
         "createdAt": 1784303199,
@@ -102,11 +102,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "50bf694068bc6977f2bd759167dfb1dbee1b2764d1ea5baf3996c06927e6c9f6"
+    "sha256": "13d7c93b50ff52bb4b88a0636e8fa96a7f44783356ff3f9808fdff5cd462e02d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-08T08:51:37.893834Z",
+    "fetchedAt": "2026-12-08T09:06:51.283105Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T19:57:02.299624Z",
+  "generatedAt": "2026-12-09T20:12:10.471618Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-09T19:53:25Z",
-    "fetchedAt": "2026-12-09T19:57:02.299624Z",
+    "sourceAt": "2026-12-09T20:08:20Z",
+    "fetchedAt": "2026-12-09T20:12:10.471618Z",
     "state": "ok",
     "alerts": [
       {
@@ -41,22 +41,6 @@
         "updatedAt": 1796845351
       },
       {
-        "id": "lmm:planned_work:36383",
-        "type": "Planned - Express to Local",
-        "planned": true,
-        "priority": 14,
-        "header": "In Queens, Manhattan-bound [E] stops at Briarwood and 75 Av",
-        "description": "Note: Service runs as scheduled at these stations all other times.\n\nWhat's happening?\nSignal maintenance",
-        "periods": [
-          {
-            "start": 1796828400,
-            "end": 1796846400
-          }
-        ],
-        "createdAt": 1793902492,
-        "updatedAt": 1794489526
-      },
-      {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
         "planned": true,
@@ -66,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812398005
+            "end": 1812398900
           }
         ],
         "createdAt": 1784303199,
@@ -74,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4b2839026369c6009072053545fa225d1c5dd4e8e9b88d5e18569b779f36753d"
+    "sha256": "4f853333f657cee537e5283fa225cb14f041fab9a4728bedb77d83fddaba25f1"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-09T19:57:02.299624Z",
+    "fetchedAt": "2026-12-09T20:12:10.471618Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

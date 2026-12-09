@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T14:56:21.093211Z",
+  "generatedAt": "2026-12-09T15:11:27.698498Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-09T14:52:02Z",
-    "fetchedAt": "2026-12-09T14:56:21.093211Z",
+    "sourceAt": "2026-12-09T15:05:07Z",
+    "fetchedAt": "2026-12-09T15:11:27.698498Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:279828:29",
-        "type": "Stops Skipped",
+        "id": "lmm:alert:279828:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 29,
-        "header": "Uptown [C] express from Canal St to 59 St-Columbus Circle\n.\nUptown [E] express from Canal St to 42 St-Port Authority Bus Terminal.",
-        "description": "What's Happening? \nWe are conducting urgent track maintenance near 14 St\n.\nBoarding Change:\n \nBoard uptown [C][E] trains on the [A] platform at 34 St-Penn Station. \nFor service to/from bypassed stops, take a downtown train.\nExpect delays on uptown [A] trains while tracks are shared.",
+        "priority": 26,
+        "header": "Uptown [A][C][E] trains are running with delays after we conducted urgent track maintenance near 14 St\n.",
+        "description": "Uptown [C][E] trains have resumed making scheduled stops.",
         "periods": [
           {
             "start": 1796827521,
@@ -38,7 +38,23 @@
           }
         ],
         "createdAt": 1796827521,
-        "updatedAt": 1796827921
+        "updatedAt": 1796828697
+      },
+      {
+        "id": "lmm:planned_work:36383",
+        "type": "Planned - Express to Local",
+        "planned": true,
+        "priority": 14,
+        "header": "In Queens, Manhattan-bound [E] stops at Briarwood and 75 Av",
+        "description": "Note: Service runs as scheduled at these stations all other times.\n\nWhat's happening?\nSignal maintenance",
+        "periods": [
+          {
+            "start": 1796828400,
+            "end": 1796846400
+          }
+        ],
+        "createdAt": 1793902492,
+        "updatedAt": 1794489526
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812379921
+            "end": 1812380707
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "accf7f87a53ad80358a442f236aff309f690042cd22fa691cf3a5bfaf513dd44"
+    "sha256": "d0fd0486c5e9d583abe9d3905edf7a5814b7249cb4be1fc4b3f77b5502bef409"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-09T14:56:21.093211Z",
+    "fetchedAt": "2026-12-09T15:11:27.698498Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

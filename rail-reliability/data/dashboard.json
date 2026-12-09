@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T19:42:06.669407Z",
+  "generatedAt": "2026-12-09T19:57:02.299624Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-09T19:39:33Z",
-    "fetchedAt": "2026-12-09T19:42:06.669407Z",
+    "sourceAt": "2026-12-09T19:53:25Z",
+    "fetchedAt": "2026-12-09T19:57:02.299624Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:279854:34",
-        "type": "Part Suspended",
+        "id": "lmm:alert:279854:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 34,
-        "header": "No [E] between Jamaica-Van Wyck and Jamaica Center-York College.\nJamaica Center-York College-bound [E] via [F] from Kew Gardens-Union Tpke to Jamaica-179 St.",
-        "description": "What's Happening?\nWe are requesting NYPD assistance for an unauthorized person on the tracks at Jamaica-Van Wyck.\n\nFor service between Jamaica-Van Wyck and Jamaica Center-York College, take [J] trains and nearby Q56 buses.\nFor service to Manhattan, take [F][M][R][7] trains.\n\nSome Jamaica Center-York College-bound [E] will end at Queens Plaza. \nListen for announcements to hear how your train will operate. \n\nExpect delays in [F] service while they share the tracks with rerouted [E] trains.",
+        "priority": 26,
+        "header": "[E][F] trains are running with delays in both directions after NYPD removed an unauthorized person from the tracks at Jamaica-Van Wyck.",
+        "description": "[E] trains have resumed making scheduled stops in both directions.",
         "periods": [
           {
             "start": 1796844110,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1796844110,
-        "updatedAt": 1796845165
+        "updatedAt": 1796845351
       },
       {
         "id": "lmm:planned_work:36383",
@@ -66,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812397172
+            "end": 1812398005
           }
         ],
         "createdAt": 1784303199,
@@ -74,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "aad22d8339b4d20fee996426a8f7fd5657f88f9fae3c9c9392c5e0c77bdbd8f5"
+    "sha256": "4b2839026369c6009072053545fa225d1c5dd4e8e9b88d5e18569b779f36753d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-09T19:42:06.669407Z",
+    "fetchedAt": "2026-12-09T19:57:02.299624Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

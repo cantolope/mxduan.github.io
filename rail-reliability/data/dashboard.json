@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T20:27:15.928375Z",
+  "generatedAt": "2026-12-09T20:42:16.044000Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,25 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-09T20:20:58Z",
-    "fetchedAt": "2026-12-09T20:27:15.928375Z",
+    "fetchedAt": "2026-12-09T20:42:16.044000Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279854:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions after NYPD removed an unauthorized person from the tracks at Jamaica-Van Wyck.",
-        "description": "[E] trains have resumed making scheduled stops in both directions.",
-        "periods": [
-          {
-            "start": 1796844110,
-            "end": 1796848200
-          }
-        ],
-        "createdAt": 1796844110,
-        "updatedAt": 1796847341
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -62,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-09T20:27:15.928375Z",
+    "fetchedAt": "2026-12-09T20:42:16.044000Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

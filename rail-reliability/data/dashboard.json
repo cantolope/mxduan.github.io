@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T19:11:57.154193Z",
+  "generatedAt": "2026-12-09T19:26:59.324114Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-09T18:57:49Z",
-    "fetchedAt": "2026-12-09T19:11:57.154193Z",
+    "sourceAt": "2026-12-09T19:26:50Z",
+    "fetchedAt": "2026-12-09T19:26:59.324114Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279854:34",
+        "type": "Part Suspended",
+        "planned": false,
+        "priority": 34,
+        "header": "No [E] between Jamaica-Van Wyck and Jamaica Center-York College.  \nJamaica Center-York College-bound [E] via  [F] from Kew Gardens-Union Tpke to Jamaica-179 St.",
+        "description": "What's Happening? \nWe are requesting NYPD assistance for an unauthorized person on the tracks at Jamaica-Van Wyck.\n\nFor service between Jamaica-Van Wyck and Jamaica Center-York College, take [J] trains and nearby Q56 buses. \n\nExpect delays in [F] service while they share the tracks with rerouted [E] trains.",
+        "periods": [
+          {
+            "start": 1796844110,
+            "end": null
+          }
+        ],
+        "createdAt": 1796844110,
+        "updatedAt": 1796844410
+      },
       {
         "id": "lmm:planned_work:36383",
         "type": "Planned - Express to Local",
@@ -50,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812394667
+            "end": 1812396410
           }
         ],
         "createdAt": 1784303199,
@@ -58,25 +74,18 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "23dd0552a3f03b0e140d40a25a7264e9199409cd7fc412e9fa8ab6de40ca91a2"
+    "sha256": "987d0d88af26a0c20177161f2de083f9d896e9be7c818c22d2e2664ea1c70cbe"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-09T19:11:57.154193Z",
+    "fetchedAt": "2026-12-09T19:26:59.324114Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Minor Delays",
-        "reason": "Victoria Line: Minor delays due to train cancellations.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-09T17:01:19Z",
-            "toDate": "2026-12-10T01:29:00Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

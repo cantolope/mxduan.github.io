@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T15:41:33.420161Z",
+  "generatedAt": "2026-12-09T15:56:30.437557Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-09T15:34:53Z",
-    "fetchedAt": "2026-12-09T15:41:33.420161Z",
+    "sourceAt": "2026-12-09T15:53:06Z",
+    "fetchedAt": "2026-12-09T15:56:30.437557Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279828:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [A][C][E] trains are running with delays after we conducted urgent track maintenance near 14 St\n.",
-        "description": "Uptown [C][E] trains have resumed making scheduled stops.",
-        "periods": [
-          {
-            "start": 1796827521,
-            "end": 1796831100
-          }
-        ],
-        "createdAt": 1796827521,
-        "updatedAt": 1796830366
-      },
       {
         "id": "lmm:planned_work:36383",
         "type": "Planned - Express to Local",
@@ -66,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812382493
+            "end": 1812383586
           }
         ],
         "createdAt": 1784303199,
@@ -74,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "babe8324e8cd492f5b14d3f3dcc1fb53cea70658fceb79e929f450c8b1a9dfcb"
+    "sha256": "26ef78809163699e53d535b1df2c0cf44c920d41b4623a8456b1188795746245"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-09T15:41:33.420161Z",
+    "fetchedAt": "2026-12-09T15:56:30.437557Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

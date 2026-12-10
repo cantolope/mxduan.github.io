@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T14:00:01.338814Z",
+  "generatedAt": "2026-12-10T14:15:04.831691Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T13:59:37Z",
-    "fetchedAt": "2026-12-10T14:00:01.338814Z",
+    "sourceAt": "2026-12-10T14:14:32Z",
+    "fetchedAt": "2026-12-10T14:15:04.831691Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:279945:26",
-        "type": "Delays",
+        "id": "lmm:alert:279949:32",
+        "type": "Reroute",
         "planned": false,
-        "priority": 26,
-        "header": "Uptown [E][F]  trains are running with delays after we addressed a door problem on a train at Lexington Av/53 St.",
-        "description": "",
+        "priority": 32,
+        "header": "Uptown [E][F] trains are rerouted via Roosevelt Island from Manhattan to Queens.",
+        "description": "Service Changes:\nUptown [E] via [M] W 4 St-Wash Sq to 21 St-Queensbridge, next stop will be Jackson Heights-Roosevelt Av.\n\nUptown [F] via [M] 47-50 Sts-Rockefeller Ctr to 21 St-Queensbridge, next stop will be Jackson Heights-Roosevelt Av.\n\nThe last stop on some 71 Av-bound [M] trains will be Chambers St on the [J].\n\nSome uptown [F] via [G] Bergen St to Court Sq, bypassing Manhattan. \nWhat's Happening?\n \nWe're addressing a signal problem at Lexington Av/53 St.",
         "periods": [
           {
-            "start": 1796910027,
+            "start": 1796911479,
             "end": null
           }
         ],
-        "createdAt": 1796910027,
-        "updatedAt": 1796910027
+        "createdAt": 1796911479,
+        "updatedAt": 1796911479
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812463177
+            "end": 1812464072
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1683ec3366899ee60b66855da2e21401dc25a8e0a42d224a64c576097cfa3bf0"
+    "sha256": "4435bc7bc4cdec45450e694cafd50a0184a0f3a624d84e66b0654b191761bde8"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T14:00:01.338814Z",
+    "fetchedAt": "2026-12-10T14:15:04.831691Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

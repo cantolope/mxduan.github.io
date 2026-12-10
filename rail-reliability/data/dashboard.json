@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:15:09.580477Z",
+  "generatedAt": "2026-12-10T15:30:12.089141Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T15:14:26Z",
-    "fetchedAt": "2026-12-10T15:15:09.580477Z",
+    "sourceAt": "2026-12-10T15:28:42Z",
+    "fetchedAt": "2026-12-10T15:30:12.089141Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279949:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E][F] trains are running with delays after we addressed a signal problem at Lexington Av/53 St\n.",
-        "description": "Uptown [E][F] trains have resumed making scheduled stops via Court Sq-23 St from  Manhattan to Queens.",
-        "periods": [
-          {
-            "start": 1796911479,
-            "end": 1796915940
-          }
-        ],
-        "createdAt": 1796911479,
-        "updatedAt": 1796914480
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812467666
+            "end": 1812468521
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "6491608d991c669517f2355370f4498253fd85989da124e59272d08ba0c78932"
+    "sha256": "5a5b7213afd8cddc47f3edbd674688a1caf202c3dd2ade6b2cf5b78b32d01984"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T15:15:09.580477Z",
+    "fetchedAt": "2026-12-10T15:30:12.089141Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

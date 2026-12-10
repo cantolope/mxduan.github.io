@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T18:45:43.831647Z",
+  "generatedAt": "2026-12-10T19:00:49.739459Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T18:39:41Z",
-    "fetchedAt": "2026-12-10T18:45:43.831647Z",
+    "sourceAt": "2026-12-10T18:58:57Z",
+    "fetchedAt": "2026-12-10T19:00:49.739459Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279966:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [C] trains are running with delays after we conducted track maintenance earlier at 34 St-Penn Station.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796924616,
-            "end": 1796928600
-          }
-        ],
-        "createdAt": 1796924616,
-        "updatedAt": 1796927696
-      },
       {
         "id": "lmm:alert:279972:25",
         "type": "Express to Local",
@@ -66,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812479980
+            "end": 1812481137
           }
         ],
         "createdAt": 1784303199,
@@ -74,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "5307ba6190cf2914d63e8e44c358438df4a6d2ac3dbf58de500669407db606aa"
+    "sha256": "63e8935e6a08fae47a14298a492ce5a141acfaa44cbfcc76ceefa574d163cf50"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T18:45:43.831647Z",
+    "fetchedAt": "2026-12-10T19:00:49.739459Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

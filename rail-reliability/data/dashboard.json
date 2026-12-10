@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T19:15:50.202978Z",
+  "generatedAt": "2026-12-10T19:31:02.943821Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T19:10:34Z",
-    "fetchedAt": "2026-12-10T19:15:50.202978Z",
+    "sourceAt": "2026-12-10T19:26:12Z",
+    "fetchedAt": "2026-12-10T19:31:02.943821Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279972:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions after EMS responded to someone in need at Jackson Heights-Roosevelt Av.",
-        "description": "Jamaica-bound [E][F] trains have resumed making scheduled stops in Queens.",
-        "periods": [
-          {
-            "start": 1796927780,
-            "end": 1796931000
-          }
-        ],
-        "createdAt": 1796927780,
-        "updatedAt": 1796929368
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812481831
+            "end": 1812482773
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e0416085aaa289b5b33930ddcdd5333f407b52781d148403d6bd1abd338edee4"
+    "sha256": "2396726e7bc021d326953328b567a0faa04e057647f2c24d570534a3148d4382"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T19:15:50.202978Z",
+    "fetchedAt": "2026-12-10T19:31:02.943821Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

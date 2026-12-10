@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T00:57:55.077614Z",
+  "generatedAt": "2026-12-10T01:12:49.587711Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T00:55:38Z",
-    "fetchedAt": "2026-12-10T00:57:55.077614Z",
+    "sourceAt": "2026-12-10T01:11:11Z",
+    "fetchedAt": "2026-12-10T01:12:49.587711Z",
     "state": "ok",
     "alerts": [
       {
@@ -41,6 +41,22 @@
         "updatedAt": 1796864137
       },
       {
+        "id": "lmm:alert:279892:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Uptown [C][E] trains are running with delays after we removed a train from service at 14 St.",
+        "description": "Uptown [C][E] trains have resumed making scheduled stops from Canal St to 34 St-Penn Station.",
+        "periods": [
+          {
+            "start": 1796864804,
+            "end": 1796866800
+          }
+        ],
+        "createdAt": 1796864804,
+        "updatedAt": 1796865070
+      },
+      {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
         "planned": true,
@@ -50,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812416134
+            "end": 1812417068
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b00a27ea8e485b7b2d1c26fc44035c0b5144859c40b73fd33d5e9a49d8fe6a82"
+    "sha256": "8d74fd86dcce1e633db19ff08e28c86de17629d7de7d8e11141c7fa7fea22756"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T00:57:55.077614Z",
+    "fetchedAt": "2026-12-10T01:12:49.587711Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

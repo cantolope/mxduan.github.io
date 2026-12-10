@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T18:30:43.374411Z",
+  "generatedAt": "2026-12-10T18:45:43.831647Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T17:46:39Z",
-    "fetchedAt": "2026-12-10T18:30:43.374411Z",
+    "sourceAt": "2026-12-10T18:39:41Z",
+    "fetchedAt": "2026-12-10T18:45:43.831647Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,16 +29,32 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [C][E] trains are running with delays while we conduct track maintenance at 34 St-Penn Station.",
-        "description": "Some downtown [E] trains will run express from 34 St-Penn Station to Canal St.\nListen to annoucements to hear how your train will operate.",
+        "header": "Downtown [C] trains are running with delays after we conducted track maintenance earlier at 34 St-Penn Station.",
+        "description": "",
         "periods": [
           {
             "start": 1796924616,
-            "end": null
+            "end": 1796928600
           }
         ],
         "createdAt": 1796924616,
-        "updatedAt": 1796924616
+        "updatedAt": 1796927696
+      },
+      {
+        "id": "lmm:alert:279972:25",
+        "type": "Express to Local",
+        "planned": false,
+        "priority": 25,
+        "header": "Jamaica-bound [E][F] trains are running local from Queens Plaza to Jackson Heights-Roosevelt Av.",
+        "description": "What's happening?\nWe are requesting EMS assistance for someone at Jackson Heights-Roosevelt Av. \nExpect a longer wait for Forest Hills-71 Av-bound [M][R] while trains share tracks.",
+        "periods": [
+          {
+            "start": 1796927780,
+            "end": null
+          }
+        ],
+        "createdAt": 1796927780,
+        "updatedAt": 1796927800
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812476799
+            "end": 1812479980
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "d0c9ba40a994cb43a3df8816b7c70f4879d46d911b0ac89ccbf9ec4cddab357b"
+    "sha256": "5307ba6190cf2914d63e8e44c358438df4a6d2ac3dbf58de500669407db606aa"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T18:30:43.374411Z",
+    "fetchedAt": "2026-12-10T18:45:43.831647Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

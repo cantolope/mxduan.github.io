@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T01:27:59.014739Z",
+  "generatedAt": "2026-12-10T01:42:52.837553Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T01:21:26Z",
-    "fetchedAt": "2026-12-10T01:27:59.014739Z",
+    "sourceAt": "2026-12-10T01:34:34Z",
+    "fetchedAt": "2026-12-10T01:42:52.837553Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279892:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [C][E] trains are running with delays after we removed a train from service at 14 St.",
-        "description": "Uptown [C][E] trains have resumed making scheduled stops from Canal St to 34 St-Penn Station.",
-        "periods": [
-          {
-            "start": 1796864804,
-            "end": 1796866800
-          }
-        ],
-        "createdAt": 1796864804,
-        "updatedAt": 1796865070
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812417686
+            "end": 1812418473
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c2ea0b6308cc7f5946cc612d61319e65b433e36caaf1825b1aa999558aeaa5c0"
+    "sha256": "65d5f3f64c9d3a56d303bbb52325144e2de358ebc3cd82b150ab69d1af37272b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T01:27:59.014739Z",
+    "fetchedAt": "2026-12-10T01:42:52.837553Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -73,7 +57,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-10T01:21:22Z",
-            "toDate": "2026-12-10T04:26:22Z",
+            "toDate": "2026-12-10T04:41:22Z",
             "isNow": true
           }
         ]

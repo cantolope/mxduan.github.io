@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T01:12:49.587711Z",
+  "generatedAt": "2026-12-10T01:27:59.014739Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T01:11:11Z",
-    "fetchedAt": "2026-12-10T01:12:49.587711Z",
+    "sourceAt": "2026-12-10T01:21:26Z",
+    "fetchedAt": "2026-12-10T01:27:59.014739Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:279890:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E] trains are delayed entering and leaving World Trade Center while EMS responds to a person in need on a train at that station.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796864137,
-            "end": null
-          }
-        ],
-        "createdAt": 1796864137,
-        "updatedAt": 1796864137
-      },
       {
         "id": "lmm:alert:279892:26",
         "type": "Delays",
@@ -66,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812417068
+            "end": 1812417686
           }
         ],
         "createdAt": 1784303199,
@@ -74,18 +58,25 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "8d74fd86dcce1e633db19ff08e28c86de17629d7de7d8e11141c7fa7fea22756"
+    "sha256": "c2ea0b6308cc7f5946cc612d61319e65b433e36caaf1825b1aa999558aeaa5c0"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T01:12:49.587711Z",
+    "fetchedAt": "2026-12-10T01:27:59.014739Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Service Closed",
+        "reason": "Victoria Line: Service will resume later this morning.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-10T01:21:22Z",
+            "toDate": "2026-12-10T04:26:22Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T13:29:51.333559Z",
+  "generatedAt": "2026-12-10T13:45:00.251340Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-10T13:28:20Z",
-    "fetchedAt": "2026-12-10T13:29:51.333559Z",
+    "sourceAt": "2026-12-10T13:43:57Z",
+    "fetchedAt": "2026-12-10T13:45:00.251340Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:279945:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Uptown [E][F]  trains are running with delays after we addressed a door problem on a train at Lexington Av/53 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1796910027,
+            "end": null
+          }
+        ],
+        "createdAt": 1796910027,
+        "updatedAt": 1796910027
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812461298
+            "end": 1812462236
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "292e88c5e9bf2b16c64dfeb5146ed38cd95eea67459193c2fd935ace6b504022"
+    "sha256": "4252ab4203e378595905b68f8af8457c9d620d4066b27b3636f0aa9cd69cea9c"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-10T13:29:51.333559Z",
+    "fetchedAt": "2026-12-10T13:45:00.251340Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

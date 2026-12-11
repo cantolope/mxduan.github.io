@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T23:34:36.160712Z",
+  "generatedAt": "2026-12-11T23:49:41.950496Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T23:21:41Z",
-    "fetchedAt": "2026-12-11T23:34:36.160712Z",
+    "sourceAt": "2026-12-11T23:48:29Z",
+    "fetchedAt": "2026-12-11T23:49:41.950496Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "[A][C][E] running with delays in both directions.\nSome downtown [C][E] express from 59th St/42nd St to Canal St.\nSome downtown [E] via [F] from 5 Av/53 St to W 4 St-Wash Sq.",
-        "description": "What's Happening?\nWe're addressing a signal problem at 42 St-Port Authority Bus Terminal.\n\nListen to announcements for how your train will operate.\n\nAlternative:\nConsider nearby [1] trains.",
+        "header": "[A][C][E] running with delays in both directions.\n\nDowntown [C] trains express from 145 St to Canal St.",
+        "description": "What's Happening?\nWe're addressing a signal problem at 42 St-Port Authority Bus Terminal.\n\nListen to announcements for how your train will operate.\n\nFor service to/from bypassed stations, take an uptown [C] or [E] train.\n\nAlternative:\nConsider nearby [1] trains.\n\nBoarding Change:\n\nFor [C] train service at 34 St-Penn Station, board on the [A] train express platform.",
         "periods": [
           {
             "start": 1797021248,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797021248,
-        "updatedAt": 1797031301
+        "updatedAt": 1797032908
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812583300
+            "end": 1812584909
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "8f470dbd383050bec9320eb3d23b51fa8daf1713cccd1c30288b7b8909df567f"
+    "sha256": "76d9002ecf45942689b7fb145077e7b7f0834121a8e28ab02da01e42a5d760c4"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T23:34:36.160712Z",
+    "fetchedAt": "2026-12-11T23:49:41.950496Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

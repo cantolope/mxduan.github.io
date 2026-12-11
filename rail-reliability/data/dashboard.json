@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T19:48:59.207677Z",
+  "generatedAt": "2026-12-11T20:03:58.481436Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T19:48:07Z",
-    "fetchedAt": "2026-12-11T19:48:59.207677Z",
+    "sourceAt": "2026-12-11T20:03:41Z",
+    "fetchedAt": "2026-12-11T20:03:58.481436Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:planned_work:36385",
-        "type": "Planned - Express to Local",
-        "planned": true,
-        "priority": 14,
-        "header": "In Queens, Jamaica Center-bound [E] stops at 75 Av and Briarwood",
-        "description": "Note: Service runs as scheduled at these stations all other times.\n\nWhat's happening?\nSignal maintenance",
-        "periods": [
-          {
-            "start": 1797001200,
-            "end": 1797019200
-          }
-        ],
-        "createdAt": 1793902587,
-        "updatedAt": 1794489683
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812570485
+            "end": 1812571420
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e719e2418cf1699b169221264ec76443198b7eed4951be7627b77840a64ffc61"
+    "sha256": "5c88a9311702d52cda33a5f4d140beb9016d2a44d7f5c9cb3b3a2033989ed34b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T19:48:59.207677Z",
+    "fetchedAt": "2026-12-11T20:03:58.481436Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

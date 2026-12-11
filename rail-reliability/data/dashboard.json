@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T09:48:32.326942Z",
+  "generatedAt": "2026-12-11T10:03:24.763952Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,37 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-11T09:33:23Z",
-    "fetchedAt": "2026-12-11T09:48:32.326942Z",
+    "fetchedAt": "2026-12-11T10:03:24.763952Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:planned_work:36388",
-        "type": "Planned - Stops Skipped",
-        "planned": true,
-        "priority": 16,
-        "header": "In Queens, Manhattan-bound [E] skips Briarwood and 75 Av",
-        "description": "For service to these stations, take the [E] to Kew Gardens-Union Tpke or Forest Hills-71 Av and transfer to a Jamaica Center-bound [E] or Jamaica-bound [F].\n\nFor service from Briarwood, take the [E] to Jamaica-Van Wyck, and transfer to a Manhattan-bound [E].\n\nFor service from 75 Av, take the [E] or [F] to Kew Gardens-Union Tpke and transfer to a Manhattan-bound [E].\n\nNote: Manhattan-bound [E] trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
-        "periods": [
-          {
-            "start": 1796705100,
-            "end": 1796724000
-          },
-          {
-            "start": 1796791500,
-            "end": 1796810400
-          },
-          {
-            "start": 1796877900,
-            "end": 1796896800
-          },
-          {
-            "start": 1796964300,
-            "end": 1796983200
-          }
-        ],
-        "createdAt": 1793905459,
-        "updatedAt": 1794489975
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -74,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T09:48:32.326942Z",
+    "fetchedAt": "2026-12-11T10:03:24.763952Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

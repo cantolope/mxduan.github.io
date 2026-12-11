@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T13:48:39.557154Z",
+  "generatedAt": "2026-12-11T14:03:35.539445Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T13:47:58Z",
-    "fetchedAt": "2026-12-11T13:48:39.557154Z",
+    "sourceAt": "2026-12-11T14:01:54Z",
+    "fetchedAt": "2026-12-11T14:03:35.539445Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280088:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E][F] trains are running with delays after we moved a train that had its brakes activated at Court Sq-23 St.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1796993336,
-            "end": 1796997300
-          }
-        ],
-        "createdAt": 1796993336,
-        "updatedAt": 1796996876
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812548878
+            "end": 1812549714
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "2ff15d435b1faf82d035315194fd4e1b52b3c33daeed6f3d9ea1171b37e3d664"
+    "sha256": "0fef9aba74d3b14e3a6779d19e5f631cf9d294ed0a5896ddbc88988c8e7b39b7"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T13:48:39.557154Z",
+    "fetchedAt": "2026-12-11T14:03:35.539445Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

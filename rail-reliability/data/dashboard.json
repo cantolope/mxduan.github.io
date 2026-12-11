@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T17:18:39.187260Z",
+  "generatedAt": "2026-12-11T17:33:39.944446Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T17:18:18Z",
-    "fetchedAt": "2026-12-11T17:18:39.187260Z",
+    "sourceAt": "2026-12-11T17:32:19Z",
+    "fetchedAt": "2026-12-11T17:33:39.944446Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280111:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E] trains are running with delays after we requested NYPD for a person being disruptive on a train at Kew Gardens-Union Tpke.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797010050,
+            "end": 1797010800
+          }
+        ],
+        "createdAt": 1797010050,
+        "updatedAt": 1797010162
+      },
       {
         "id": "lmm:planned_work:36385",
         "type": "Planned - Express to Local",
@@ -50,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812561497
+            "end": 1812562338
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "2c0a0941c8ce76215dae9b4511e4e7c002a6c0c7389fa8a389d8bbffd4a348cd"
+    "sha256": "1e6d73b1498af604c68deb6fdc335ab0c671ee58e513662391e6fa30a60ef6ee"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T17:18:39.187260Z",
+    "fetchedAt": "2026-12-11T17:33:39.944446Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

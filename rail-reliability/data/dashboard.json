@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T21:04:14.388087Z",
+  "generatedAt": "2026-12-11T21:19:17.391328Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T21:01:28Z",
-    "fetchedAt": "2026-12-11T21:04:14.388087Z",
+    "sourceAt": "2026-12-11T21:16:13Z",
+    "fetchedAt": "2026-12-11T21:19:17.391328Z",
     "state": "ok",
     "alerts": [
       {
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812574888
+            "end": 1812575773
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "edb33eb2e459b476d59be674a01d8a276e94c88951c0913661f2312895af6167"
+    "sha256": "42812254fee590b1e0f2ef8b67cab810426d93be14b6db43d438f968c6cc5de5"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T21:04:14.388087Z",
+    "fetchedAt": "2026-12-11T21:19:17.391328Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -1190,6 +1190,13 @@
   "performance": {
     "months": [
       {
+        "month": "2026-11-01T00:00:00.000",
+        "passengers": 8265192.4072265625,
+        "journeyOnTime": 0.8687972120090961,
+        "extraWait": 1.1432504166887207,
+        "extraRide": 0.5624681965094044
+      },
+      {
         "month": "2026-10-01T00:00:00.000",
         "passengers": 7941027.849121094,
         "journeyOnTime": 0.8414630592401748,
@@ -1265,17 +1272,10 @@
         "journeyOnTime": 0.8535447569479697,
         "extraWait": 1.1528376238835187,
         "extraRide": 0.6044612103537822
-      },
-      {
-        "month": "2025-11-01T00:00:00.000",
-        "passengers": 8806032.243164062,
-        "journeyOnTime": 0.8560693881113455,
-        "extraWait": 1.2260718505122696,
-        "extraRide": 0.5557117468481543
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-10T21:16:13.250849Z",
+    "fetchedAt": "2026-12-11T21:19:17.391328Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

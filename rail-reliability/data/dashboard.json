@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T07:02:51.069688Z",
+  "generatedAt": "2026-12-11T07:17:52.625693Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T06:51:43Z",
-    "fetchedAt": "2026-12-11T07:02:51.069688Z",
+    "sourceAt": "2026-12-11T07:09:51Z",
+    "fetchedAt": "2026-12-11T07:17:52.625693Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280043:29",
+        "type": "Stops Skipped",
+        "planned": false,
+        "priority": 29,
+        "header": "Downtown [A] and World Trade Center-bound [E] trains are running express from 34 St-Penn Station to Canal St.",
+        "description": "What's happening?\nWe are investigating why a train's brakes activated at 14 St.\nIf your stop is skipped, take an uptown [A][E] train.",
+        "periods": [
+          {
+            "start": 1796972991,
+            "end": null
+          }
+        ],
+        "createdAt": 1796972991,
+        "updatedAt": 1796972991
+      },
       {
         "id": "lmm:planned_work:36388",
         "type": "Planned - Stops Skipped",
@@ -62,7 +78,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812523903
+            "end": 1812524991
           }
         ],
         "createdAt": 1784303199,
@@ -70,11 +86,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e39adaa9eeaaaf8a2a8769755cb8116ae4d45f0bafc83c8de26e13b146049f3b"
+    "sha256": "02304c66f57f00dfc2fec9797e0822ff81850a7bccc50f01706891a323423506"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T07:02:51.069688Z",
+    "fetchedAt": "2026-12-11T07:17:52.625693Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

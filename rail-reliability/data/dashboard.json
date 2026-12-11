@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T07:32:55.971390Z",
+  "generatedAt": "2026-12-11T07:48:00.165164Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T07:32:55Z",
-    "fetchedAt": "2026-12-11T07:32:55.971390Z",
+    "sourceAt": "2026-12-11T07:46:55Z",
+    "fetchedAt": "2026-12-11T07:48:00.165164Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280043:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [A][E] trains are running with delays after we moved a train that had its brakes activated at 14 St.",
-        "description": "Downtown [A][E] trains have resumed making local stops from 34 St-Penn Station to Canal St.",
-        "periods": [
-          {
-            "start": 1796972991,
-            "end": 1796975100
-          }
-        ],
-        "createdAt": 1796972991,
-        "updatedAt": 1796973890
-      },
       {
         "id": "lmm:planned_work:36388",
         "type": "Planned - Stops Skipped",
@@ -78,7 +62,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812526375
+            "end": 1812527212
           }
         ],
         "createdAt": 1784303199,
@@ -86,11 +70,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e08d67c561eb84ac27d1d644c609f516edbd3fd2b6b5dd1de296ed262a01ec3a"
+    "sha256": "ff08aba8904215f2ec6e4ded3fcbb5d966d5be3a60e487a0839ae1942a14890a"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T07:32:55.971390Z",
+    "fetchedAt": "2026-12-11T07:48:00.165164Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -104,17 +88,10 @@
   },
   "history": {
     "coverageEnd": "2026-08-11T23:51:00.000",
-    "fetchedAt": "2026-12-10T07:44:02.643175Z",
+    "fetchedAt": "2026-12-11T07:48:00.165164Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-13",
-          "end": "2026-08-14",
-          "coverage": "unavailable",
-          "count": null,
-          "days": null
-        },
         {
           "start": "2026-08-14",
           "end": "2026-08-15",
@@ -944,6 +921,13 @@
         {
           "start": "2026-12-10",
           "end": "2026-12-11",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
+        },
+        {
+          "start": "2026-12-11",
+          "end": "2026-12-12",
           "coverage": "unavailable",
           "count": null,
           "days": null

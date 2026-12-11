@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T12:48:35.173043Z",
+  "generatedAt": "2026-12-11T13:03:38.051787Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T12:42:37Z",
-    "fetchedAt": "2026-12-11T12:48:35.173043Z",
+    "sourceAt": "2026-12-11T13:00:19Z",
+    "fetchedAt": "2026-12-11T13:03:38.051787Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280088:32",
+        "type": "Reroute",
+        "planned": false,
+        "priority": 32,
+        "header": "Uptown [E][F] trains are running via Roosevelt Island from Manhattan to Queens.",
+        "description": "What's Happening?\n\nWe are investigating what caused a train's brakes to activate at Court Sq-23 St.\n\nUptown [E] trains are rerouted via the [F] line from W 4 St-Wash Sq to 47-50 Sts-Rockefeller Ctr and then via Roosevelt Island to Jackson Heights-Roosevelt Av.\n\nUptown [F] trains are rerouted via Roosevelt Island from 47-50 Sts-Rockefeller Ctr to Jackson Heights-Roosevelt Av.\n\nSome uptown [F] trains are running via the [G] line from Bergen St to Court Sq.\n\nListen to announcements on your train to hear how it will run. \n\nAs an alternative for service from Manhattan to Queens, consider taking [7][N][R][M] trains",
+        "periods": [
+          {
+            "start": 1796993336,
+            "end": null
+          }
+        ],
+        "createdAt": 1796993336,
+        "updatedAt": 1796993670
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812544956
+            "end": 1812546020
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "7772c8ed3908039738d211d62238072941bb3e65cbd521faae2d5bd060cb4098"
+    "sha256": "076ab4daa00fcd3736a1612e2bf103a2f094080c3b2dc11ec210605300d4350b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T12:48:35.173043Z",
+    "fetchedAt": "2026-12-11T13:03:38.051787Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

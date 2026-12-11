@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T04:32:23.927766Z",
+  "generatedAt": "2026-12-11T04:47:27.146798Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,38 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-11T04:31:53Z",
-    "fetchedAt": "2026-12-11T04:32:23.927766Z",
+    "sourceAt": "2026-12-11T04:38:20Z",
+    "fetchedAt": "2026-12-11T04:47:27.146798Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:planned_work:36388",
+        "type": "Planned - Stops Skipped",
+        "planned": true,
+        "priority": 16,
+        "header": "In Queens, Manhattan-bound [E] skips Briarwood and 75 Av",
+        "description": "For service to these stations, take the [E] to Kew Gardens-Union Tpke or Forest Hills-71 Av and transfer to a Jamaica Center-bound [E] or Jamaica-bound [F].\n\nFor service from Briarwood, take the [E] to Jamaica-Van Wyck, and transfer to a Manhattan-bound [E].\n\nFor service from 75 Av, take the [E] or [F] to Kew Gardens-Union Tpke and transfer to a Manhattan-bound [E].\n\nNote: Manhattan-bound [E] trains at Forest Hills-71 Av board from the express track during this time.\n\nWhat's happening?\nTrack maintenance",
+        "periods": [
+          {
+            "start": 1796705100,
+            "end": 1796724000
+          },
+          {
+            "start": 1796791500,
+            "end": 1796810400
+          },
+          {
+            "start": 1796877900,
+            "end": 1796896800
+          },
+          {
+            "start": 1796964300,
+            "end": 1796983200
+          }
+        ],
+        "createdAt": 1793905459,
+        "updatedAt": 1794489975
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +62,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812515512
+            "end": 1812515898
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +70,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "ed80f5a466e75276f58629a8467313d0ad64409afa3ba8f0909df3276f3637b4"
+    "sha256": "599985fd7a09b605bb77633cedd1b89b6084a1f1ff49c34e3ac642b3f8393bce"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-11T04:32:23.927766Z",
+    "fetchedAt": "2026-12-11T04:47:27.146798Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

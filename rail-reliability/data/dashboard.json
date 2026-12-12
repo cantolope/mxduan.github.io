@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T13:21:25.460797Z",
+  "generatedAt": "2026-12-12T13:36:30.459144Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-12T13:07:31Z",
-    "fetchedAt": "2026-12-12T13:21:25.460797Z",
+    "sourceAt": "2026-12-12T13:31:57Z",
+    "fetchedAt": "2026-12-12T13:36:30.459144Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280209:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E] trains are running with delays while we conduct planned track maintenance from Queens to Manhattan.",
+        "description": "Planned Service Reminder\n\nIn Manhattan, there is no [E] service between W 4 St-Wash Sq and World Trade Center. \n\nManhattan-bound [E] trains are running from Jamaica Center-York College to W 4 St-Wash Sq, and then via the [F] to/from 2 Av, the last stop.",
+        "periods": [
+          {
+            "start": 1797082316,
+            "end": null
+          }
+        ],
+        "createdAt": 1797082316,
+        "updatedAt": 1797082316
+      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -74,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812632850
+            "end": 1812634313
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b47334635b0f085ea1326c00c4484ff73e603a969ae359595874736ca376a4c7"
+    "sha256": "fc84bf0522a667208370b1d2590c39162d852f3274817068f9337b7a4ac13966"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T13:21:25.460797Z",
+    "fetchedAt": "2026-12-12T13:36:30.459144Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

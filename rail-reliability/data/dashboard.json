@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T20:22:40.948509Z",
+  "generatedAt": "2026-12-12T20:37:42.611450Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-12T20:12:58Z",
-    "fetchedAt": "2026-12-12T20:22:40.948509Z",
+    "sourceAt": "2026-12-12T20:36:27Z",
+    "fetchedAt": "2026-12-12T20:37:42.611450Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280262:25",
+        "type": "Express to Local",
+        "planned": false,
+        "priority": 25,
+        "header": "Jamaica-bound [E][F] trains are running on the local track from Jackson Heights-Roosevelt Av to Forest Hills-71 Av.",
+        "description": "What's Happening?\nWe're removing a train from service, and NYPD is assisting us with a person being disruptive at Forest Hills-71 Av.",
+        "periods": [
+          {
+            "start": 1797107521,
+            "end": null
+          }
+        ],
+        "createdAt": 1797107521,
+        "updatedAt": 1797107787
+      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -74,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812658378
+            "end": 1812659787
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "16604d564a2b841ff4d73c6347f91331e03e40f01cabeff97f499f812be903de"
+    "sha256": "3c41423e0218f23ecb8ef245c273abe4c46fa8878c75f94051831bfedf78d1c1"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T20:22:40.948509Z",
+    "fetchedAt": "2026-12-12T20:37:42.611450Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T20:37:42.611450Z",
+  "generatedAt": "2026-12-12T20:52:44.143875Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-12T20:36:27Z",
-    "fetchedAt": "2026-12-12T20:37:42.611450Z",
+    "sourceAt": "2026-12-12T20:48:08Z",
+    "fetchedAt": "2026-12-12T20:52:44.143875Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:280262:25",
-        "type": "Express to Local",
+        "id": "lmm:alert:280262:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 25,
-        "header": "Jamaica-bound [E][F] trains are running on the local track from Jackson Heights-Roosevelt Av to Forest Hills-71 Av.",
-        "description": "What's Happening?\nWe're removing a train from service, and NYPD is assisting us with a person being disruptive at Forest Hills-71 Av.",
+        "priority": 26,
+        "header": "Jamaica-bound [E][F] trains are running with delays after we removed a train from service and NYPD assisted us with a person being disruptive at Forest Hills-71 Av",
+        "description": "Jamaica-bound [E][F] trains have resumed making express stops from Jackson Heights-Roosevelt Av to Forest Hills-71 Av.",
         "periods": [
           {
             "start": 1797107521,
-            "end": null
+            "end": 1797110700
           }
         ],
         "createdAt": 1797107521,
-        "updatedAt": 1797107787
+        "updatedAt": 1797108457
       },
       {
         "id": "lmm:planned_work:36417",
@@ -90,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812659787
+            "end": 1812660488
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "3c41423e0218f23ecb8ef245c273abe4c46fa8878c75f94051831bfedf78d1c1"
+    "sha256": "303f978de2d8b2a5a8204cd5018e14231c7c9b087ecc838d3b6995f1973f82ea"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T20:37:42.611450Z",
+    "fetchedAt": "2026-12-12T20:52:44.143875Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

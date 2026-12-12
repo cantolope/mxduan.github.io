@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T21:22:47.370538Z",
+  "generatedAt": "2026-12-12T21:37:52.049261Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-12T21:20:27Z",
-    "fetchedAt": "2026-12-12T21:22:47.370538Z",
+    "sourceAt": "2026-12-12T21:30:42Z",
+    "fetchedAt": "2026-12-12T21:37:52.049261Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280262:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] trains are running with delays after we removed a train from service and NYPD assisted us with a person being disruptive at Forest Hills-71 Av",
-        "description": "Jamaica-bound [E][F] trains have resumed making express stops from Jackson Heights-Roosevelt Av to Forest Hills-71 Av.",
-        "periods": [
-          {
-            "start": 1797107521,
-            "end": 1797110700
-          }
-        ],
-        "createdAt": 1797107521,
-        "updatedAt": 1797108457
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -90,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812662427
+            "end": 1812663041
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "42cc677e687d9b08301db7698778c05986b7d6e88d8272af30c71787d28e1069"
+    "sha256": "17237f695765c31c65ad74c06fa9bb1cb9743b4fdb71cc257d54a0f332c21401"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T21:22:47.370538Z",
+    "fetchedAt": "2026-12-12T21:37:52.049261Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

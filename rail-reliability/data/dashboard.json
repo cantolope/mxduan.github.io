@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T23:38:26.809904Z",
+  "generatedAt": "2026-12-12T23:53:20.414271Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-12T23:36:29Z",
-    "fetchedAt": "2026-12-12T23:38:26.809904Z",
+    "sourceAt": "2026-12-12T23:49:10Z",
+    "fetchedAt": "2026-12-12T23:53:20.414271Z",
     "state": "ok",
     "alerts": [
       {
@@ -30,7 +30,7 @@
         "planned": false,
         "priority": 32,
         "header": "[E] trains are rerouted via Roosevelt Island in both directions between Manhattan and Queens.",
-        "description": "[E] trains are rerouted via the [F] line between W 4 St-Wash Sq and 47-50 Sts Rockefeller Ctr and via Roosevelt Island to/from Jackson Hts-Roosevelt Av.\nWhat\u2019s happening?\nEMS is responding to a person in need on a train at Court Sq-23 St.",
+        "description": "[E] trains are rerouted via the [F] line between W 4 St-Wash Sq and 47-50 Sts Rockefeller Ctr and via Roosevelt Island to/from Jackson Hts-Roosevelt Av.\nWhat\u2019s happening?\nEMS is responding to a person in need on a train at Court Sq-23 St.\nPlanned work reminder: \nIn Manhattan, no [E] between W 4 St-Wash Sq and World Trade Center.\n\nManhattan-bound [E] runs via the [F] from W 4 St-Wash Sq to/from 2 Av, the last stop.",
         "periods": [
           {
             "start": 1797118357,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797118357,
-        "updatedAt": 1797118589
+        "updatedAt": 1797118995
       },
       {
         "id": "lmm:planned_work:36417",
@@ -90,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812670589
+            "end": 1812671350
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "035903629f9138dd0bd8a00699b6bf2b723e734f54b57f4324ea2601ef992981"
+    "sha256": "b671ac5437c2cee0ca4ae674fc168d204dff8ef066606ec7527f51127a9a01ed"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T23:38:26.809904Z",
+    "fetchedAt": "2026-12-12T23:53:20.414271Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T14:21:37.417682Z",
+  "generatedAt": "2026-12-12T14:36:40.928526Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-12T14:18:34Z",
-    "fetchedAt": "2026-12-12T14:21:37.417682Z",
+    "sourceAt": "2026-12-12T14:27:17Z",
+    "fetchedAt": "2026-12-12T14:36:40.928526Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280210:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E]  trains are running with delays after we requested NYPD assistance for someone being disruptive and we removed a train from service at 2 Av.",
-        "description": "Planned Service Reminder\n\nJamaica-bound [E] trains are running via the Roosevelt Island [F] from W 4 St-Wash Sq to 21 St-Queensbridge.",
-        "periods": [
-          {
-            "start": 1797082781,
-            "end": 1797086100
-          }
-        ],
-        "createdAt": 1797082781,
-        "updatedAt": 1797085089
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -90,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812637110
+            "end": 1812637634
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "a2c3eae1099e2d35853cda5ef51ca2732640209af81bb778a91c1fd81f74e1d0"
+    "sha256": "0e3beee0ca48bc1e853b6589131532538c30337a00d3a74cf94b739746e6838f"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T14:21:37.417682Z",
+    "fetchedAt": "2026-12-12T14:36:40.928526Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

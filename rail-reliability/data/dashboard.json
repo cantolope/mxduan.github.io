@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T02:04:56.998557Z",
+  "generatedAt": "2026-12-12T02:19:53.899128Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,25 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-12T01:50:29Z",
-    "fetchedAt": "2026-12-12T02:04:56.998557Z",
+    "fetchedAt": "2026-12-12T02:19:53.899128Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280130:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[A][C][E] trains are running with delays in both directions after we addressed a signal problem at 42 St-Port Authority Bus Terminal.",
-        "description": "Downtown [C] trains have resumed making local stops from 145 St to Canal St.",
-        "periods": [
-          {
-            "start": 1797021248,
-            "end": 1797041700
-          }
-        ],
-        "createdAt": 1797021248,
-        "updatedAt": 1797040229
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -62,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T02:04:56.998557Z",
+    "fetchedAt": "2026-12-12T02:19:53.899128Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

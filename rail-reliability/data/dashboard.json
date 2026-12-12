@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T13:51:30.700715Z",
+  "generatedAt": "2026-12-12T14:06:32.053582Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-12T13:39:42Z",
-    "fetchedAt": "2026-12-12T13:51:30.700715Z",
+    "sourceAt": "2026-12-12T13:55:11Z",
+    "fetchedAt": "2026-12-12T14:06:32.053582Z",
     "state": "ok",
     "alerts": [
       {
@@ -45,7 +45,7 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [E]  trains are delayed while we request NYPD assistance for someone being disruptive and remove a train car from service at 2 Av.",
+        "header": "Uptown [E]  trains are running with delays while we request NYPD assistance for someone being disruptive and we removed a train from service at 2 Av.",
         "description": "Planned Service Reminder\n\nJamaica-bound [E] trains are running via the Roosevelt Island [F] from W 4 St-Wash Sq to 21 St-Queensbridge.",
         "periods": [
           {
@@ -54,7 +54,7 @@
           }
         ],
         "createdAt": 1797082781,
-        "updatedAt": 1797082781
+        "updatedAt": 1797083576
       },
       {
         "id": "lmm:planned_work:36417",
@@ -106,7 +106,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812634782
+            "end": 1812635709
           }
         ],
         "createdAt": 1784303199,
@@ -114,11 +114,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "9ea6e4f0e6620e2c6202f25ddf2974d1fa733078eefaced9f7f1d9831fe6bc37"
+    "sha256": "d99e9312112957eb56cc70773be3831c69875d6937eb7b6ae6bf1e1f2f4e6ba0"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-12T13:51:30.700715Z",
+    "fetchedAt": "2026-12-12T14:06:32.053582Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

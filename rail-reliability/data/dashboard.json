@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T19:40:20.959807Z",
+  "generatedAt": "2026-12-13T19:55:21.306041Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-13T19:32:25Z",
-    "fetchedAt": "2026-12-13T19:40:20.959807Z",
+    "sourceAt": "2026-12-13T19:54:28Z",
+    "fetchedAt": "2026-12-13T19:55:21.306041Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,7 +29,7 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [D] and Queens-bound [E][F] trains are running with delays after they shared tracks with rerouted trains in Manhattan.",
+        "header": "Queens-bound [E][F] trains are running with delays after they shared tracks with rerouted trains in Manhattan.",
         "description": "What's Happened?\nUptown [A][C] trains were rerouted in Manhattan and shared tracks with [D][E][F] trains while EMS responded to someone in need on a train at 42 St-Port Authority Bus Terminal.",
         "periods": [
           {
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797188444,
-        "updatedAt": 1797189552
+        "updatedAt": 1797191596
       },
       {
         "id": "lmm:planned_work:36417",
@@ -90,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812742344
+            "end": 1812743666
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "82612e65cc50951cf8a12dc38f7cc1431ccb52dc657be69197e485bceafdca15"
+    "sha256": "c1f3e06ddef05b964230bf8fe3aec44be9676a86af20bafcc4cf690abb04e3b7"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-13T19:40:20.959807Z",
+    "fetchedAt": "2026-12-13T19:55:21.306041Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

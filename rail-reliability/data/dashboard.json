@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T15:10:20.756669Z",
+  "generatedAt": "2026-12-13T15:25:20.878186Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-13T14:58:54Z",
-    "fetchedAt": "2026-12-13T15:10:20.756669Z",
+    "sourceAt": "2026-12-13T15:24:40Z",
+    "fetchedAt": "2026-12-13T15:25:20.878186Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280335:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we removed debris from the track at  Broadway-Lafayette St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797175317,
+            "end": 1797176700
+          }
+        ],
+        "createdAt": 1797175317,
+        "updatedAt": 1797175479
+      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -74,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812725933
+            "end": 1812727479
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "50ee1b983e4505ad5e052013b9d810beee21a0fb979f871d37b0ebd7d2d8b104"
+    "sha256": "3ca18bf3ff5bef670be4d41a38d8a59ed4c4bf1515eed006953fa680a39fd4e0"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-13T15:10:20.756669Z",
+    "fetchedAt": "2026-12-13T15:25:20.878186Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

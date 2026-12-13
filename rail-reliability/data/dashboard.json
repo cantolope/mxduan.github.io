@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T06:39:05.373975Z",
+  "generatedAt": "2026-12-13T06:54:14.665522Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-13T05:51:07Z",
-    "fetchedAt": "2026-12-13T06:39:05.373975Z",
+    "sourceAt": "2026-12-13T06:47:33Z",
+    "fetchedAt": "2026-12-13T06:54:14.665522Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280308:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "2 Av-bound [E] trains are running with delays while we perform track maintenance in Queens.",
+        "description": "Planned Work Reminder:\nNo [E] between W 4 St-Wash Sq and World Trade Center.\nDowntown [E] runs between Jamaica Center-York College and W 4 St-Wash Sq and via [F] to/from 2 Av, the last stop.",
+        "periods": [
+          {
+            "start": 1797144300,
+            "end": null
+          }
+        ],
+        "createdAt": 1797144300,
+        "updatedAt": 1797144300
+      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -74,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812693066
+            "end": 1812696450
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "77ba5832ac79be888b22170d5ecfb301ad6653325819b07577e3f324f77be48e"
+    "sha256": "e4c9d4ac66aa8f070dbdfd43b60e90d0eaef3fa008b61d874bc05cbdc4a4c4ef"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-13T06:39:05.373975Z",
+    "fetchedAt": "2026-12-13T06:54:14.665522Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T20:40:32.752838Z",
+  "generatedAt": "2026-12-13T20:55:23.445883Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-13T20:37:17Z",
-    "fetchedAt": "2026-12-13T20:40:32.752838Z",
+    "sourceAt": "2026-12-13T20:52:43Z",
+    "fetchedAt": "2026-12-13T20:55:23.445883Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280347:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Queens-bound [E][F] trains are running with delays after they shared tracks with rerouted trains in Manhattan.",
-        "description": "What's Happened?\nUptown [A][C] trains were rerouted in Manhattan and shared tracks with [D][E][F] trains while EMS responded to someone in need on a train at 42 St-Port Authority Bus Terminal.",
-        "periods": [
-          {
-            "start": 1797188444,
-            "end": 1797194700
-          }
-        ],
-        "createdAt": 1797188444,
-        "updatedAt": 1797192097
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -90,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812746236
+            "end": 1812747162
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "d8099248a14798f2776f64b07a4476ce4c712a8e478a95bc6c0842aab26d6de9"
+    "sha256": "d51a106c1506e51b3aad459c31ca7a9bc1de24c0bd4b63186004dc738bc5d4c9"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-13T20:40:32.752838Z",
+    "fetchedAt": "2026-12-13T20:55:23.445883Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

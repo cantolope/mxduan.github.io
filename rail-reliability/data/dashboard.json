@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T00:53:35.379835Z",
+  "generatedAt": "2026-12-13T01:08:32.609695Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-13T00:52:36Z",
-    "fetchedAt": "2026-12-13T00:53:35.379835Z",
+    "sourceAt": "2026-12-13T00:56:41Z",
+    "fetchedAt": "2026-12-13T01:08:32.609695Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280277:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E] trains are running with delays in both directions after EMS responded to someone in need on a train at Court Sq-23 St.",
-        "description": "[E] trains have resumed making scheduled stops in both directions between Manhattan and Queens.",
-        "periods": [
-          {
-            "start": 1797118357,
-            "end": 1797123300
-          }
-        ],
-        "createdAt": 1797118357,
-        "updatedAt": 1797121246
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -90,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812675155
+            "end": 1812675400
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "7689f0601c4cb7dcaf2cde66feea9c47a94b763fc49bd639688f645faf0a2e6f"
+    "sha256": "f05bdaf682b185fd1715a79995a2a41136321517f07f9cc8afea91590680da67"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-13T00:53:35.379835Z",
+    "fetchedAt": "2026-12-13T01:08:32.609695Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

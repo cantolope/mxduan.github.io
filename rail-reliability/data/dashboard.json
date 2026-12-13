@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T19:10:24.239083Z",
+  "generatedAt": "2026-12-13T19:25:24.429609Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-13T19:01:52Z",
-    "fetchedAt": "2026-12-13T19:10:24.239083Z",
+    "sourceAt": "2026-12-13T19:20:14Z",
+    "fetchedAt": "2026-12-13T19:25:24.429609Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [D] and Queens-bound [E][F] trains are running with delays while they share tracks with rerouted trains in Manhattan.",
-        "description": "What's Happening?\nUptown [A][C] trains are rerouted in Manhattan and share tracks with [D][E][F] trains while EMS responds to someone in need on a train at 42 St-Port Authority Bus Terminal.",
+        "header": "Uptown [D] and Queens-bound [E][F] trains are running with delays after they shared tracks with rerouted trains in Manhattan.",
+        "description": "What's Happened?\nUptown [A][C] trains were rerouted in Manhattan and shared tracks with [D][E][F] trains while EMS responded to someone in need on a train at 42 St-Port Authority Bus Terminal.",
         "periods": [
           {
             "start": 1797188444,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797188444,
-        "updatedAt": 1797188444
+        "updatedAt": 1797189552
       },
       {
         "id": "lmm:planned_work:36417",
@@ -90,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812740511
+            "end": 1812741614
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "747918f6a1b55a2f9d8102b642b5353f47ec1d8f00c83983049ea9359aaa517c"
+    "sha256": "67a6d9f6ee376549e151bbbd17236099b293df886c9a2c30079438595c63a5cd"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-13T19:10:24.239083Z",
+    "fetchedAt": "2026-12-13T19:25:24.429609Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T18:55:21.527257Z",
+  "generatedAt": "2026-12-13T19:10:24.239083Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-13T18:44:29Z",
-    "fetchedAt": "2026-12-13T18:55:21.527257Z",
+    "sourceAt": "2026-12-13T19:01:52Z",
+    "fetchedAt": "2026-12-13T19:10:24.239083Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280347:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Uptown [D] and Queens-bound [E][F] trains are running with delays while they share tracks with rerouted trains in Manhattan.",
+        "description": "What's Happening?\nUptown [A][C] trains are rerouted in Manhattan and share tracks with [D][E][F] trains while EMS responds to someone in need on a train at 42 St-Port Authority Bus Terminal.",
+        "periods": [
+          {
+            "start": 1797188444,
+            "end": null
+          }
+        ],
+        "createdAt": 1797188444,
+        "updatedAt": 1797188444
+      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -74,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812739469
+            "end": 1812740511
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "cc5582627b7d92f8215df4b368713ca4f711302f0e64bfb3ad71f6fb0aa34af6"
+    "sha256": "747918f6a1b55a2f9d8102b642b5353f47ec1d8f00c83983049ea9359aaa517c"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-13T18:55:21.527257Z",
+    "fetchedAt": "2026-12-13T19:10:24.239083Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

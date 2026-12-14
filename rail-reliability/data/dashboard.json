@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T09:26:42.106734Z",
+  "generatedAt": "2026-12-14T09:41:41.798165Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T09:22:54Z",
-    "fetchedAt": "2026-12-14T09:26:42.106734Z",
+    "sourceAt": "2026-12-14T09:40:57Z",
+    "fetchedAt": "2026-12-14T09:41:41.798165Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280394:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [F] trains are running via the [A] line from Jay St-MetroTech to W 4 St-Wash Sq, then via the [E] to Jamaica Center-York College.",
-        "description": "What's Happening?\nWe are investigating what activated a train's brakes at East Broadway\n.\nExpect uptown [E] train delays as they share tracks with rerouted trains.",
-        "periods": [
-          {
-            "start": 1797239075,
-            "end": null
-          }
-        ],
-        "createdAt": 1797239075,
-        "updatedAt": 1797240174
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -90,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812792173
+            "end": 1812793254
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e1c685e37de7ed778911cddd4edb56e9a364902f81e7caffcc210b7cedb9da17"
+    "sha256": "9b385ea1bcdda92304f2866aa520bdf5f64edd08e52e2660d0d4314856659c7f"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T09:26:42.106734Z",
+    "fetchedAt": "2026-12-14T09:41:41.798165Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

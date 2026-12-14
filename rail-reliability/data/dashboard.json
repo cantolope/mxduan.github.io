@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T21:13:05.683292Z",
+  "generatedAt": "2026-12-14T21:28:02.441545Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T21:09:24Z",
-    "fetchedAt": "2026-12-14T21:13:05.683292Z",
+    "sourceAt": "2026-12-14T21:22:41Z",
+    "fetchedAt": "2026-12-14T21:28:02.441545Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280490:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated near Queens Plaza.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797283326,
+            "end": 1797285300
+          }
+        ],
+        "createdAt": 1797283326,
+        "updatedAt": 1797283360
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812834561
+            "end": 1812835360
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "30e7caf6dd66716d7c6ee932c384b3be0c85da13f67199115b3597a36de68fdd"
+    "sha256": "3c8ecb56c94656d5b2d56450649636b4a3a5bae60a450b1686d6ca23c541c294"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T21:13:05.683292Z",
+    "fetchedAt": "2026-12-14T21:28:02.441545Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -1252,7 +1268,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-13T21:25:33.392110Z",
+    "fetchedAt": "2026-12-14T21:28:02.441545Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

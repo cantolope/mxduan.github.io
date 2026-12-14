@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T21:43:01.527139Z",
+  "generatedAt": "2026-12-14T21:58:03.541235Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T21:42:24Z",
-    "fetchedAt": "2026-12-14T21:43:01.527139Z",
+    "sourceAt": "2026-12-14T21:54:03Z",
+    "fetchedAt": "2026-12-14T21:58:03.541235Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280490:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated near Queens Plaza.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1797283326,
-            "end": 1797285300
-          }
-        ],
-        "createdAt": 1797283326,
-        "updatedAt": 1797283360
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812836543
+            "end": 1812837242
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "24f6ba2c54043edd893cf86fe5a35680001bacaff67510658ec4b193c7ec3836"
+    "sha256": "d05bdb569630b172cecbfea9e0c7feffa889d7558e3ec7513be4ebac9a25d878"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T21:43:01.527139Z",
+    "fetchedAt": "2026-12-14T21:58:03.541235Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

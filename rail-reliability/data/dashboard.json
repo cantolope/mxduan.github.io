@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T22:28:07.825934Z",
+  "generatedAt": "2026-12-14T22:43:03.470694Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T22:28:04Z",
-    "fetchedAt": "2026-12-14T22:28:07.825934Z",
+    "sourceAt": "2026-12-14T22:37:08Z",
+    "fetchedAt": "2026-12-14T22:43:03.470694Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280503:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E] trains are running with delays in both directions while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797287589,
+            "end": null
+          }
+        ],
+        "createdAt": 1797287589,
+        "updatedAt": 1797287827
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812839281
+            "end": 1812839827
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "642e7b88e959495e8703ec887fec34f9fd503c443ea409f23d459c8969d2c7b4"
+    "sha256": "5ef35ea45464fc91eb60993f20182817999bca11baff25a4af9613423e642965"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T22:28:07.825934Z",
+    "fetchedAt": "2026-12-14T22:43:03.470694Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T11:41:44.172480Z",
+  "generatedAt": "2026-12-14T11:56:45.226761Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T11:30:53Z",
-    "fetchedAt": "2026-12-14T11:41:44.172480Z",
+    "sourceAt": "2026-12-14T11:47:26Z",
+    "fetchedAt": "2026-12-14T11:56:45.226761Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Jamaica-bound [E] and Jamaica-179 St-bound [F] trains are delayed while we investigate why a train\u2019s brakes activated near Jackson Heights-Roosevelt Av.",
-        "description": "",
+        "header": "Forest Hills-71 Av-bound [M][R] trains are running express from Queens Plaza or 21 St-Queensbridge to Jackson Heights-Roosevelt Av.",
+        "description": "What's Happening:\nWe're investigating why a train\u2019s brakes activated near Jackson Heights-Roosevelt Av.\nIf your stop is skipped, use a downtown train.\nExpect delays on [E][F][M][R] trains in both directions.",
         "periods": [
           {
             "start": 1797247853,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797247853,
-        "updatedAt": 1797247853
+        "updatedAt": 1797248845
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812799852
+            "end": 1812800846
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e53a38c8e456f2629891a11ea00f9ccb9413e2cada68976e74a7003cb815b8b8"
+    "sha256": "701b480fcce2e6e93577e8707085a99e0fbe35991ee4d99ce339fb0419775489"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T11:41:44.172480Z",
+    "fetchedAt": "2026-12-14T11:56:45.226761Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

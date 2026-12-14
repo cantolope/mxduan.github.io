@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T11:26:43.998379Z",
+  "generatedAt": "2026-12-14T11:41:44.172480Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T10:42:44Z",
-    "fetchedAt": "2026-12-14T11:26:43.998379Z",
+    "sourceAt": "2026-12-14T11:30:53Z",
+    "fetchedAt": "2026-12-14T11:41:44.172480Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280409:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E] and Jamaica-179 St-bound [F] trains are delayed while we investigate why a train\u2019s brakes activated near Jackson Heights-Roosevelt Av.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797247853,
+            "end": null
+          }
+        ],
+        "createdAt": 1797247853,
+        "updatedAt": 1797247853
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812796963
+            "end": 1812799852
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c8b4abbf4af23673c5b88bbb9d39095852ad89ccc0e7dbf3958d94fa4ff9a768"
+    "sha256": "e53a38c8e456f2629891a11ea00f9ccb9413e2cada68976e74a7003cb815b8b8"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T11:26:43.998379Z",
+    "fetchedAt": "2026-12-14T11:41:44.172480Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

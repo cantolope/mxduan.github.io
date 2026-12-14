@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T12:26:44.585451Z",
+  "generatedAt": "2026-12-14T12:41:44.643019Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T12:11:28Z",
-    "fetchedAt": "2026-12-14T12:26:44.585451Z",
+    "sourceAt": "2026-12-14T12:39:49Z",
+    "fetchedAt": "2026-12-14T12:41:44.643019Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280409:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] and Forest Hills-bound [M][R] trains are running with delays after we moved a train that had its brakes activated at Jackson Heights-Roosevelt Av.",
-        "description": "Forest Hills-71 Av-bound [M][R] trains have resumed local stops in Queens.",
-        "periods": [
-          {
-            "start": 1797247853,
-            "end": 1797251700
-          }
-        ],
-        "createdAt": 1797247853,
-        "updatedAt": 1797249731
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812802287
+            "end": 1812803988
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1ad8a099cda3cfbd42fcb325914ef3f1c4c4e65da0a428f6ab5194f12b599414"
+    "sha256": "d58737316801fcd3ae3782074bf94f112f52f3286e53ca2c2e6da74dbabaf700"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T12:26:44.585451Z",
+    "fetchedAt": "2026-12-14T12:41:44.643019Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

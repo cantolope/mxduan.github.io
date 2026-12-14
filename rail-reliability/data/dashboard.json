@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T04:10:43.604408Z",
+  "generatedAt": "2026-12-14T04:25:45.996929Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T04:05:51Z",
-    "fetchedAt": "2026-12-14T04:10:43.604408Z",
+    "sourceAt": "2026-12-14T04:11:17Z",
+    "fetchedAt": "2026-12-14T04:25:45.996929Z",
     "state": "ok",
     "alerts": [
       {
@@ -74,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812773151
+            "end": 1812773477
           }
         ],
         "createdAt": 1784303199,
@@ -82,25 +82,18 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "61e1ef36e1697e5b98816c90ed188d363b3a32134c165f6a9854c5b757bfef7f"
+    "sha256": "b4a8c081bb0f396072a4152a7c5930407fe788005e8a6f4ca6a92391b6031a1a"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T04:10:43.604408Z",
+    "fetchedAt": "2026-12-14T04:25:45.996929Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Service Closed",
-        "reason": "Victoria Line: Service will resume later this morning.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-14T00:48:04Z",
-            "toDate": "2026-12-14T07:10:05Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

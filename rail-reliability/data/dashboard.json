@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T06:11:06.575076Z",
+  "generatedAt": "2026-12-14T06:26:08.276639Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T05:49:52Z",
-    "fetchedAt": "2026-12-14T06:11:06.575076Z",
+    "sourceAt": "2026-12-14T06:23:27Z",
+    "fetchedAt": "2026-12-14T06:26:08.276639Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280382:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after NYPD responded  to people being disruptive at 63 Dr-Rego Park.",
-        "description": "Downtown [E][F] trains have resumed regular service from Forest Hills-71 Av to Jackson Heights-Roosevelt Av.",
-        "periods": [
-          {
-            "start": 1797226070,
-            "end": 1797228720
-          }
-        ],
-        "createdAt": 1797226070,
-        "updatedAt": 1797227325
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -90,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812779392
+            "end": 1812781407
           }
         ],
         "createdAt": 1784303199,
@@ -98,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "09b349757d54814f4aeb143c10631d43cb5721e77d412fc13c0d9f1cbb3578ca"
+    "sha256": "66bc52611f90d486ecbd4abea36595d39b8f228b3fffb728c0b767db27ae4a42"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T06:11:06.575076Z",
+    "fetchedAt": "2026-12-14T06:26:08.276639Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

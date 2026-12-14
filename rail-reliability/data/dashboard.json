@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T05:25:57.428179Z",
+  "generatedAt": "2026-12-14T05:41:00.751875Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-14T05:22:28Z",
-    "fetchedAt": "2026-12-14T05:25:57.428179Z",
+    "sourceAt": "2026-12-14T05:36:31Z",
+    "fetchedAt": "2026-12-14T05:41:00.751875Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280382:29",
+        "type": "Stops Skipped",
+        "planned": false,
+        "priority": 29,
+        "header": "Downtown [E][F] trains are running express from Forest Hills-71 Av to Jackson Heights-Roosevelt Av.",
+        "description": "What's Happening?\nNYPD are responding to people being disruptive at 63 Dr-Rego Park.\n\nFor service to/from bypassed stations, take a Jamaica-bound [E][F] train.",
+        "periods": [
+          {
+            "start": 1797226070,
+            "end": null
+          }
+        ],
+        "createdAt": 1797226070,
+        "updatedAt": 1797226590
+      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -74,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812777748
+            "end": 1812778590
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +98,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "d3b4a2819c11607ae0aa153746417bc39a75af104b1dc06f337b8d1c1691a893"
+    "sha256": "a8fa5a544404984ad3fb5cf8320c3948d805c2a5c9c879de0f470c49f81d191d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-14T05:25:57.428179Z",
+    "fetchedAt": "2026-12-14T05:41:00.751875Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

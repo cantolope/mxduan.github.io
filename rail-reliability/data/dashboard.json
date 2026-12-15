@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T07:14:29.689461Z",
+  "generatedAt": "2026-12-15T07:29:31.354787Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T06:56:57Z",
-    "fetchedAt": "2026-12-15T07:14:29.689461Z",
+    "sourceAt": "2026-12-15T07:28:21Z",
+    "fetchedAt": "2026-12-15T07:29:31.354787Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280564:29",
-        "type": "Stops Skipped",
-        "planned": false,
-        "priority": 29,
-        "header": "Downtown [E][F] trains are running on the express track from Forest Hills-71 Av to Jackson Heights-Roosevelt Av Forest Hills-71 Av  while we investigate why a train's brakes were activated\nat 63 Dr-Rego Park.",
-        "description": "For service to/from bypassed stations take a Jamaica Center-York College/Jamaica-179 St-bound train.",
-        "periods": [
-          {
-            "start": 1797317816,
-            "end": null
-          }
-        ],
-        "createdAt": 1797317816,
-        "updatedAt": 1797317816
-      },
       {
         "id": "lmm:alert:280556:26",
         "type": "Delays",
@@ -57,6 +41,22 @@
         "updatedAt": 1797310868
       },
       {
+        "id": "lmm:alert:280564:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated at 63 Dr-Rego Park.",
+        "description": "Downtown [E][F] trains have resumed making scheduled stops.",
+        "periods": [
+          {
+            "start": 1797317816,
+            "end": null
+          }
+        ],
+        "createdAt": 1797317816,
+        "updatedAt": 1797319390
+      },
+      {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
         "planned": true,
@@ -66,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812869816
+            "end": 1812871700
           }
         ],
         "createdAt": 1784303199,
@@ -74,18 +74,25 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "352680308798e4dd49f65f86b9e08cb318b76a6662f33d79f06802308986fed2"
+    "sha256": "8ecf936b78493d0c3671873863d33ea16847bade1246f82e74a922ab0af21210"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T07:14:29.689461Z",
+    "fetchedAt": "2026-12-15T07:29:31.354787Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Minor Delays",
+        "reason": "Victoria Line: Minor delays due to train cancellations.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-15T07:27:56Z",
+            "toDate": "2026-12-16T01:29:00Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

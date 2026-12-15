@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T02:13:50.686151Z",
+  "generatedAt": "2026-12-15T02:28:44.230094Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T02:13:13Z",
-    "fetchedAt": "2026-12-15T02:13:50.686151Z",
+    "sourceAt": "2026-12-15T02:28:02Z",
+    "fetchedAt": "2026-12-15T02:28:44.230094Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280530:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [E] trains are running with delays after we moved a train that had its brakes activated at 7 Av.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1797298603,
-            "end": 1797301200
-          }
-        ],
-        "createdAt": 1797298603,
-        "updatedAt": 1797300650
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812852792
+            "end": 1812853681
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "87c3cef87face9b0cf24c80468ae753d81b3adeb4956b94cb60540b2f982caaf"
+    "sha256": "1e494aa7919c8a4972830351ea11db96d630d3a2458973a89dbda9396f38459b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T02:13:50.686151Z",
+    "fetchedAt": "2026-12-15T02:28:44.230094Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -73,7 +57,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-15T01:14:53Z",
-            "toDate": "2026-12-15T05:12:51Z",
+            "toDate": "2026-12-15T05:27:51Z",
             "isNow": true
           }
         ]

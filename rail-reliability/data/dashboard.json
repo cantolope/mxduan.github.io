@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T07:44:33.912491Z",
+  "generatedAt": "2026-12-15T07:59:36.079263Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T07:41:41Z",
-    "fetchedAt": "2026-12-15T07:44:33.912491Z",
+    "sourceAt": "2026-12-15T07:57:58Z",
+    "fetchedAt": "2026-12-15T07:59:36.079263Z",
     "state": "ok",
     "alerts": [
       {
@@ -41,22 +41,6 @@
         "updatedAt": 1797310868
       },
       {
-        "id": "lmm:alert:280564:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated at 63 Dr-Rego Park.",
-        "description": "Downtown [E][F] trains have resumed making scheduled stops.",
-        "periods": [
-          {
-            "start": 1797317816,
-            "end": null
-          }
-        ],
-        "createdAt": 1797317816,
-        "updatedAt": 1797319390
-      },
-      {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
         "planned": true,
@@ -66,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812872500
+            "end": 1812873476
           }
         ],
         "createdAt": 1784303199,
@@ -74,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b44e6816674a5b0db55911de85bcf32a4a0241472bbd6386cf2299fe33a8cf29"
+    "sha256": "8c458666e20c77ada962f1afc78c3ce055e5f247b4630fff98973dc89cd2aacf"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T07:44:33.912491Z",
+    "fetchedAt": "2026-12-15T07:59:36.079263Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -99,17 +83,10 @@
   },
   "history": {
     "coverageEnd": "2026-08-11T23:51:00.000",
-    "fetchedAt": "2026-12-14T07:56:30.383373Z",
+    "fetchedAt": "2026-12-15T07:59:36.079263Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-17",
-          "end": "2026-08-18",
-          "coverage": "unavailable",
-          "count": null,
-          "days": null
-        },
         {
           "start": "2026-08-18",
           "end": "2026-08-19",
@@ -939,6 +916,13 @@
         {
           "start": "2026-12-14",
           "end": "2026-12-15",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
+        },
+        {
+          "start": "2026-12-15",
+          "end": "2026-12-16",
           "coverage": "unavailable",
           "count": null,
           "days": null

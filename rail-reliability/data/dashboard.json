@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T21:31:56.940322Z",
+  "generatedAt": "2026-12-15T21:46:46.945808Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T21:31:24Z",
-    "fetchedAt": "2026-12-15T21:31:56.940322Z",
+    "sourceAt": "2026-12-15T21:42:14Z",
+    "fetchedAt": "2026-12-15T21:46:46.945808Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,7 +29,7 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [A][C][E] trains are delayed while we request NYPD assistance for an unauthorized person on the tracks near 42 St-Port Authority Bus Terminal.",
+        "header": "Uptown [A][C][E] trains are running with delays after we requested NYPD assistance for an unauthorized person on the tracks near 42 St-Port Authority Bus Terminal.",
         "description": "",
         "periods": [
           {
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797369721,
-        "updatedAt": 1797370284
+        "updatedAt": 1797370934
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812922283
+            "end": 1812922934
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4e916f7e546397b08a83deef5981036172db24eac6f43ad79427256e880696ce"
+    "sha256": "3a96fc17ed3c049bcbd63881569b1f4796110305b3283c3d47fa43838b1b5ad5"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T21:31:56.940322Z",
+    "fetchedAt": "2026-12-15T21:46:46.945808Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T04:14:06.825023Z",
+  "generatedAt": "2026-12-15T04:29:11.869723Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-12-15T04:13:56Z",
-    "fetchedAt": "2026-12-15T04:14:06.825023Z",
+    "fetchedAt": "2026-12-15T04:29:11.869723Z",
     "state": "ok",
     "alerts": [
       {
@@ -46,21 +46,14 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T04:14:06.825023Z",
+    "fetchedAt": "2026-12-15T04:29:11.869723Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Service Closed",
-        "reason": "Victoria Line: Service will resume later this morning.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-15T01:14:53Z",
-            "toDate": "2026-12-15T07:13:06Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

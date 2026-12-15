@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T06:44:25.579609Z",
+  "generatedAt": "2026-12-15T06:59:25.519242Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T05:42:45Z",
-    "fetchedAt": "2026-12-15T06:44:25.579609Z",
+    "sourceAt": "2026-12-15T06:56:57Z",
+    "fetchedAt": "2026-12-15T06:59:25.519242Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280564:29",
+        "type": "Stops Skipped",
+        "planned": false,
+        "priority": 29,
+        "header": "Downtown [E][F] trains are running on the express track from Forest Hills-71 Av to Jackson Heights-Roosevelt Av Forest Hills-71 Av  while we investigate why a train's brakes were activated\nat 63 Dr-Rego Park.",
+        "description": "For service to/from bypassed stations take a Jamaica Center-York College/Jamaica-179 St-bound train.",
+        "periods": [
+          {
+            "start": 1797317816,
+            "end": null
+          }
+        ],
+        "createdAt": 1797317816,
+        "updatedAt": 1797317816
+      },
       {
         "id": "lmm:alert:280556:26",
         "type": "Delays",
@@ -50,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812865365
+            "end": 1812869816
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "75280b30e2b88eeb6a3e78753785eb0e5a864d3baae0d4bbab2ce3ed8e6c8055"
+    "sha256": "352680308798e4dd49f65f86b9e08cb318b76a6662f33d79f06802308986fed2"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T06:44:25.579609Z",
+    "fetchedAt": "2026-12-15T06:59:25.519242Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

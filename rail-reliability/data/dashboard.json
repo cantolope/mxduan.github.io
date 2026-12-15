@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T04:59:10.921364Z",
+  "generatedAt": "2026-12-15T05:14:23.997772Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T04:58:43Z",
-    "fetchedAt": "2026-12-15T04:59:10.921364Z",
+    "sourceAt": "2026-12-15T05:01:08Z",
+    "fetchedAt": "2026-12-15T05:14:23.997772Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280556:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797310868,
+            "end": null
+          }
+        ],
+        "createdAt": 1797310868,
+        "updatedAt": 1797310868
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812862722
+            "end": 1812862865
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "648ff0cb8198b0c7914bc0f626ca1c41ae12754d44814fdd9850ab2bc30af0b5"
+    "sha256": "e04a27d73190abd6dc904cc4dad172bf5dde60049770c05fb3450d3f5a312bc8"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T04:59:10.921364Z",
+    "fetchedAt": "2026-12-15T05:14:23.997772Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T21:46:46.945808Z",
+  "generatedAt": "2026-12-15T22:01:52.997309Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T21:42:14Z",
-    "fetchedAt": "2026-12-15T21:46:46.945808Z",
+    "sourceAt": "2026-12-15T21:55:50Z",
+    "fetchedAt": "2026-12-15T22:01:52.997309Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [A][C][E] trains are running with delays after we requested NYPD assistance for an unauthorized person on the tracks near 42 St-Port Authority Bus Terminal.",
-        "description": "",
+        "header": "[A][E] trains are running with delays in both directions. \nUptown [C] trains are running with delays.",
+        "description": "What Happened? \nWe requested NYPD assistance for an unauthorized person on the tracks near 42 St-Port Authority Bus Terminal.",
         "periods": [
           {
             "start": 1797369721,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797369721,
-        "updatedAt": 1797370934
+        "updatedAt": 1797371749
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812922934
+            "end": 1812923750
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "3a96fc17ed3c049bcbd63881569b1f4796110305b3283c3d47fa43838b1b5ad5"
+    "sha256": "4c33a9778bbaddce0dc392f701cc7e254fafbc6d7216c9feb68dd76eb076764e"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T21:46:46.945808Z",
+    "fetchedAt": "2026-12-15T22:01:52.997309Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

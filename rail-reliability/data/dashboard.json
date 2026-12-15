@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T21:16:44.240782Z",
+  "generatedAt": "2026-12-15T21:31:56.940322Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-15T21:13:46Z",
-    "fetchedAt": "2026-12-15T21:16:44.240782Z",
+    "sourceAt": "2026-12-15T21:31:24Z",
+    "fetchedAt": "2026-12-15T21:31:56.940322Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280642:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Uptown [A][C][E] trains are delayed while we request NYPD assistance for an unauthorized person on the tracks near 42 St-Port Authority Bus Terminal.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797369721,
+            "end": null
+          }
+        ],
+        "createdAt": 1797369721,
+        "updatedAt": 1797370284
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812921224
+            "end": 1812922283
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c2453cc7bfb390cb28805148795e84cda8cc2c22b3dce6ba181844c553cb93be"
+    "sha256": "4e916f7e546397b08a83deef5981036172db24eac6f43ad79427256e880696ce"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-15T21:16:44.240782Z",
+    "fetchedAt": "2026-12-15T21:31:56.940322Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -1252,7 +1268,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-14T21:28:02.441545Z",
+    "fetchedAt": "2026-12-15T21:31:56.940322Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

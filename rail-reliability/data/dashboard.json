@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T21:19:20.287280Z",
+  "generatedAt": "2026-12-16T21:34:20.455333Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T21:18:32Z",
-    "fetchedAt": "2026-12-16T21:19:20.287280Z",
+    "sourceAt": "2026-12-16T21:34:18Z",
+    "fetchedAt": "2026-12-16T21:34:20.455333Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280786:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E][F] trains are delayed while NYPD responds to a person being disruptive on a train at Briarwood.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797456857,
+            "end": null
+          }
+        ],
+        "createdAt": 1797456857,
+        "updatedAt": 1797456857
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813007908
+            "end": 1813008858
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b9dbf9cefe77f147a49bde638bba9611280ab300b0f4606848475867a69683a3"
+    "sha256": "2c2da8ed3416f9f39b4aecb26ba705ad071fccf1daf31274ec2fb8217561a16b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T21:19:20.287280Z",
+    "fetchedAt": "2026-12-16T21:34:20.455333Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -1252,7 +1268,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-15T21:31:56.940322Z",
+    "fetchedAt": "2026-12-16T21:34:20.455333Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

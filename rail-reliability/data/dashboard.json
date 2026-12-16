@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T20:19:30.695754Z",
+  "generatedAt": "2026-12-16T20:34:21.381379Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T19:56:40Z",
-    "fetchedAt": "2026-12-16T20:19:30.695754Z",
+    "sourceAt": "2026-12-16T20:25:07Z",
+    "fetchedAt": "2026-12-16T20:34:21.381379Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,11 +34,11 @@
         "periods": [
           {
             "start": 1797447488,
-            "end": null
+            "end": 1797453780
           }
         ],
         "createdAt": 1797447488,
-        "updatedAt": 1797450999
+        "updatedAt": 1797452480
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813002999
+            "end": 1813004707
           }
         ],
         "createdAt": 1784303199,
@@ -58,25 +58,18 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "dfcaaf833f64587e9bf9f7b1de8bef2a640cf1c4869e53dae3a70f9f2d668cc4"
+    "sha256": "ab8aff2b85804de72f85b14267c9417595f03ab368c714693354404f8c6901bb"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T20:19:30.695754Z",
+    "fetchedAt": "2026-12-16T20:34:21.381379Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Minor Delays",
-        "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-16T15:46:37Z",
-            "toDate": "2026-12-17T01:29:00Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

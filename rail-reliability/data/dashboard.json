@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T17:04:17.106834Z",
+  "generatedAt": "2026-12-16T17:19:14.356761Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T17:04:14Z",
-    "fetchedAt": "2026-12-16T17:04:17.106834Z",
+    "sourceAt": "2026-12-16T17:18:13Z",
+    "fetchedAt": "2026-12-16T17:19:14.356761Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "[E] trains are delayed in both directions while we investigate what caused a train's brakes to be activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "description": "Service Changes:\n\nSome Jamaica Center-York College-bound [E] trains are running via the [F] line to Jamaica-179 St.\n\nListen for announcements to hear how your train will run. \n\nExpect delays with Jamaica-179 St-bound [F] trains.",
+        "header": "[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
+        "description": "Jamaica Center-York College-bound [E] trains have resumed making scheduled stops in Queens.",
         "periods": [
           {
             "start": 1797440191,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797440191,
-        "updatedAt": 1797440450
+        "updatedAt": 1797441298
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812992654
+            "end": 1812993491
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "94310c361de8071379e6fb3b275b765784176021ba7def48cec0b53bac802e53"
+    "sha256": "8d377906c9487ab7e34b39461f6c89aa12422be6deca35a85c48127d978b14a5"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T17:04:17.106834Z",
+    "fetchedAt": "2026-12-16T17:19:14.356761Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

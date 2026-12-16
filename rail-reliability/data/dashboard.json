@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T23:19:23.555137Z",
+  "generatedAt": "2026-12-16T23:34:23.702475Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T23:09:53Z",
-    "fetchedAt": "2026-12-16T23:19:23.555137Z",
+    "sourceAt": "2026-12-16T23:33:53Z",
+    "fetchedAt": "2026-12-16T23:34:23.702475Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280787:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E] trains are running with delays in both directions.\nDowntown [F] trains are running with delays.",
-        "description": "What Happened?\nWe addressed a signal problem near Briarwood\n.\nDowntown [E] trains have resumed regular service from Jamaica-Van Wyck to Kew Gardens-Union Tpke.",
-        "periods": [
-          {
-            "start": 1797457872,
-            "end": 1797463800
-          }
-        ],
-        "createdAt": 1797457872,
-        "updatedAt": 1797462268
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813014592
+            "end": 1813016032
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4c30c11b0d3b70683aea286d36f280135bbfcbe8eb4be1fadf4eace76398975f"
+    "sha256": "2cd10689209e976272c176eb10a780e8178fa6142bd0078ac4f1a16e425b9555"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T23:19:23.555137Z",
+    "fetchedAt": "2026-12-16T23:34:23.702475Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

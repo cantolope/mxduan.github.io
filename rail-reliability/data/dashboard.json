@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T01:32:18.528197Z",
+  "generatedAt": "2026-12-16T01:47:18.721914Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T01:24:12Z",
-    "fetchedAt": "2026-12-16T01:32:18.528197Z",
+    "sourceAt": "2026-12-16T01:41:53Z",
+    "fetchedAt": "2026-12-16T01:47:18.721914Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280676:25",
+        "type": "Express to Local",
+        "planned": false,
+        "priority": 25,
+        "header": "Manhattan-bound [E] trains are running local from Forest Hills-71 Av to Queens Plaza\n.\n[M][R] trains are delayed in both directions.",
+        "description": "What's Happening?\nWe are investigating what activated a train's brakes at Forest Hills-71 Av.",
+        "periods": [
+          {
+            "start": 1797384812,
+            "end": null
+          }
+        ],
+        "createdAt": 1797384812,
+        "updatedAt": 1797385312
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812936252
+            "end": 1812937313
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4a80909c6966eac703848242f05a14d6c7c5346c506605a693c795ded811786b"
+    "sha256": "4e81b5faec3702e04379e1318f00e1bd2d326df31108e8dfa2b1b8ee00969756"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T01:32:18.528197Z",
+    "fetchedAt": "2026-12-16T01:47:18.721914Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -57,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-16T01:18:16Z",
-            "toDate": "2026-12-16T04:31:27Z",
+            "toDate": "2026-12-16T04:46:27Z",
             "isNow": true
           }
         ]

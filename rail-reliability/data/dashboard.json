@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T06:32:21.949533Z",
+  "generatedAt": "2026-12-16T06:47:24.432235Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T05:38:01Z",
-    "fetchedAt": "2026-12-16T06:32:21.949533Z",
+    "sourceAt": "2026-12-16T06:45:33Z",
+    "fetchedAt": "2026-12-16T06:47:24.432235Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812951481
+            "end": 1812955532
           }
         ],
         "createdAt": 1784303199,
@@ -42,21 +42,21 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "2767da0157351ba5394b17ee4d5dd24438059c149eb361a6cb20eaeb8df8ae39"
+    "sha256": "d3ea7d51a883f52315140776ca5ba5d0650f9fe914512d0621d92606ff992ca4"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T06:32:21.949533Z",
+    "fetchedAt": "2026-12-16T06:47:24.432235Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Severe Delays",
-        "reason": "Victoria Line: Severe delays while we fix a points failure at Brixton.",
+        "label": "Minor Delays",
+        "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton.",
         "validity": [
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-16T06:25:44Z",
+            "fromDate": "2026-12-16T06:39:12Z",
             "toDate": "2026-12-17T01:29:00Z",
             "isNow": true
           }

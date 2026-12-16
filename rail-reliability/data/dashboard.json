@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T22:04:29.060307Z",
+  "generatedAt": "2026-12-16T22:19:23.606869Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T22:00:14Z",
-    "fetchedAt": "2026-12-16T22:04:29.060307Z",
+    "sourceAt": "2026-12-16T22:08:17Z",
+    "fetchedAt": "2026-12-16T22:19:23.606869Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:280787:34",
-        "type": "Part Suspended",
+        "id": "lmm:alert:280787:25",
+        "type": "Express to Local",
         "planned": false,
-        "priority": 34,
-        "header": "No [E] between Kew Gardens-Union Tpke and Jamaica Ctr.\n[E] via [F] between Kew Gardens-Union Tpke and Jamaica-179 St\n.\n[E][F] running with delays in both directions.",
-        "description": "What's Happening?\nWe are investigating what activated a train\u2019s brakes at Briarwood.\nTravel Alternatives:\nFor service to/from Sutphin Blvd/Archer Av-JFK Airport and Jamaica Center-York College, use the [J] train.\nFor service between Kew Gardens-Union Tpke and Jamaica Center-York College, consider using local buses.",
+        "priority": 25,
+        "header": "Manhattan-bound [E] running local from Briarwood to Kew Gardens-Union Tpke\n.\nJamaica-bound [E] trains are running with delays.",
+        "description": "What's Happening?\nWe are investigating what activated a train\u2019s brakes at Briarwood .",
         "periods": [
           {
             "start": 1797457872,
@@ -38,23 +38,7 @@
           }
         ],
         "createdAt": 1797457872,
-        "updatedAt": 1797458405
-      },
-      {
-        "id": "lmm:alert:280786:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] trains are running with delays after NYPD responded to someone being disruptive on a train at Briarwood.",
-        "description": "Jamaica-bound [F] trains have resumed regular service from Kew Gardens-Union Tpke to Parsons Blvd.",
-        "periods": [
-          {
-            "start": 1797456857,
-            "end": 1797458700
-          }
-        ],
-        "createdAt": 1797456857,
-        "updatedAt": 1797457305
+        "updatedAt": 1797458897
       },
       {
         "id": "lmm:planned_work:33366",
@@ -66,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813010414
+            "end": 1813010897
           }
         ],
         "createdAt": 1784303199,
@@ -74,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "55c5c0832aaa1fc7b1a0533f446e467724650035779aa9fde413d1c8783809e7"
+    "sha256": "e2c9731fd134681f3228f205647d5d6e718fbd3134d195c2bcf01d35d5432c81"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T22:04:29.060307Z",
+    "fetchedAt": "2026-12-16T22:19:23.606869Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

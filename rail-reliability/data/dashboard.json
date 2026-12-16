@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T19:04:26.872582Z",
+  "generatedAt": "2026-12-16T19:19:22.828438Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T19:02:57Z",
-    "fetchedAt": "2026-12-16T19:04:26.872582Z",
+    "sourceAt": "2026-12-16T19:18:54Z",
+    "fetchedAt": "2026-12-16T19:19:22.828438Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:280762:26",
-        "type": "Delays",
+        "id": "lmm:alert:280762:34",
+        "type": "Part Suspended",
         "planned": false,
-        "priority": 26,
-        "header": "[E] trains are delayed in both directions while emergency teams respond to someone who was struck by a train at Sutphin Blvd/Archer Av-JFK Airport.",
-        "description": "Service Changes:\nSome Jamaica-bound [E] trains are running via the [F] line to Jamaica-179 St\n.\nListen for announcements on how your train will run.",
+        "priority": 34,
+        "header": "There is no [E] train service between Briarwood and Jamaica Center-York College\n.\n[F] trains are running with delays in both directions.",
+        "description": "What's Happening?\nEmergency teams are responding to someone who was struck by a train at Sutphin Blvd/Archer Av-JFK Airport\n.\nService Changes:\nSome [E] trains are running via the [F] line between Briarwood and Jamaica-179 St in both directions.\nListen for announcements on how your train will run.\nTravel Alternatives:\nFor service between Briarwood and Jamaica, take a nearby Q44-SBS bus.",
         "periods": [
           {
             "start": 1797447488,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797447488,
-        "updatedAt": 1797447777
+        "updatedAt": 1797448693
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812999777
+            "end": 1813000734
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "61821b11eb7bc2b086789fd89c36951662d1bf66f842e8380b553b6f01e7d4eb"
+    "sha256": "3dbe7591befae7a1259bddc4cf7fd6b21519d8910097cf1d3cc4d589702e7573"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T19:04:26.872582Z",
+    "fetchedAt": "2026-12-16T19:19:22.828438Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

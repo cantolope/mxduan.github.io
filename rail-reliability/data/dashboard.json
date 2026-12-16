@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T03:02:20.504816Z",
+  "generatedAt": "2026-12-16T03:17:20.462939Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T03:01:21Z",
-    "fetchedAt": "2026-12-16T03:02:20.504816Z",
+    "sourceAt": "2026-12-16T03:13:33Z",
+    "fetchedAt": "2026-12-16T03:17:20.462939Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280681:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F][M][R] trains are running with delays after we moved a train that had its brakes activated at 67 Av.",
-        "description": "Downtown [M][R] trains have resumed running local from Forest Hills-71 Av to Jackson Heights-Roosevelt Av.",
-        "periods": [
-          {
-            "start": 1797386969,
-            "end": null
-          }
-        ],
-        "createdAt": 1797386969,
-        "updatedAt": 1797388723
-      },
       {
         "id": "lmm:alert:280687:26",
         "type": "Delays",
@@ -66,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812942080
+            "end": 1812942813
           }
         ],
         "createdAt": 1784303199,
@@ -74,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "3dfc53395c933c25324adebbeef59153cb2a9ff4524cdc316827060990b1ba9e"
+    "sha256": "e1daec3f58d6009b071b48b31c0e2f2b4ba97922bcc8016859f8238537422825"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T03:02:20.504816Z",
+    "fetchedAt": "2026-12-16T03:17:20.462939Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -89,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-16T01:18:16Z",
-            "toDate": "2026-12-16T06:01:28Z",
+            "toDate": "2026-12-16T06:16:28Z",
             "isNow": true
           }
         ]

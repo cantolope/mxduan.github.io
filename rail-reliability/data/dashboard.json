@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T17:49:20.856630Z",
+  "generatedAt": "2026-12-16T18:04:17.927506Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,25 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-16T17:42:21Z",
-    "fetchedAt": "2026-12-16T17:49:20.856630Z",
+    "fetchedAt": "2026-12-16T18:04:17.927506Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280747:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "description": "Jamaica Center-York College-bound [E] trains have resumed making scheduled stops in Queens.",
-        "periods": [
-          {
-            "start": 1797440191,
-            "end": 1797444180
-          }
-        ],
-        "createdAt": 1797440191,
-        "updatedAt": 1797442940
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -62,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T17:49:20.856630Z",
+    "fetchedAt": "2026-12-16T18:04:17.927506Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

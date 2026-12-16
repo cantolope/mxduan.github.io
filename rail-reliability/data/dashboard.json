@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T21:34:20.455333Z",
+  "generatedAt": "2026-12-16T21:49:20.686414Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T21:34:18Z",
-    "fetchedAt": "2026-12-16T21:34:20.455333Z",
+    "sourceAt": "2026-12-16T21:48:13Z",
+    "fetchedAt": "2026-12-16T21:49:20.686414Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,16 +29,16 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Jamaica-bound [E][F] trains are delayed while NYPD responds to a person being disruptive on a train at Briarwood.",
-        "description": "",
+        "header": "Jamaica-bound [E][F] trains are running with delays after NYPD responded to someone being disruptive on a train at Briarwood.",
+        "description": "Jamaica-bound [F] trains have resumed regular service from Kew Gardens-Union Tpke to Parsons Blvd.",
         "periods": [
           {
             "start": 1797456857,
-            "end": null
+            "end": 1797458700
           }
         ],
         "createdAt": 1797456857,
-        "updatedAt": 1797456857
+        "updatedAt": 1797457305
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813008858
+            "end": 1813009693
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "2c2da8ed3416f9f39b4aecb26ba705ad071fccf1daf31274ec2fb8217561a16b"
+    "sha256": "dd03c951db15187aab35a1f6f462d43b3be68fb15f275f77d408d7dfe918279c"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T21:34:20.455333Z",
+    "fetchedAt": "2026-12-16T21:49:20.686414Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

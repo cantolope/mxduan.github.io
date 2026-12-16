@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T22:49:27.245667Z",
+  "generatedAt": "2026-12-16T23:04:24.424215Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T22:48:39Z",
-    "fetchedAt": "2026-12-16T22:49:27.245667Z",
+    "sourceAt": "2026-12-16T23:04:21Z",
+    "fetchedAt": "2026-12-16T23:04:24.424215Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:280787:25",
-        "type": "Express to Local",
+        "id": "lmm:alert:280787:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 25,
-        "header": "Downtown [E] local from Jamaica-Van Wyck to Kew Gardens-Union Tpke.\nDowntown [F] running with delays.\n\n[E] trains are running with delays in both directions.",
-        "description": "What's Happening?\nWe are addressing a signal problem near Briarwood.",
+        "priority": 26,
+        "header": "[E] trains are running with delays in both directions.\nDowntown [F] trains are running with delays.",
+        "description": "What Happened?\nWe addressed a signal problem near Briarwood\n.\nDowntown [E] trains have resumed regular service from Jamaica-Van Wyck to Kew Gardens-Union Tpke.",
         "periods": [
           {
             "start": 1797457872,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797457872,
-        "updatedAt": 1797461319
+        "updatedAt": 1797462260
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813013319
+            "end": 1813014261
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c5de03b1239524688af727e27170ca0435e963c6c3af4071cd7bc345b47eac10"
+    "sha256": "3fcf3e64de352cfaade68afa8e6364b95478e1e2e22e8480d85375a0e2ea68ef"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T22:49:27.245667Z",
+    "fetchedAt": "2026-12-16T23:04:24.424215Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

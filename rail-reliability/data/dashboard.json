@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T15:34:19.120799Z",
+  "generatedAt": "2026-12-16T15:48:55.711545Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T15:34:00Z",
-    "fetchedAt": "2026-12-16T15:34:19.120799Z",
+    "sourceAt": "2026-12-16T15:48:06Z",
+    "fetchedAt": "2026-12-16T15:48:55.711545Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280736:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after we requested EMS assistance for someone in need on a train at 5 Av/53 St.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1797433904,
-            "end": 1797435660
-          }
-        ],
-        "createdAt": 1797433904,
-        "updatedAt": 1797434108
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812987240
+            "end": 1812988084
           }
         ],
         "createdAt": 1784303199,
@@ -58,21 +42,21 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "14e48431b55dc45918bcdbfb865e7145f986d447d80f675670f916a45c598caf"
+    "sha256": "b3ffce7e7e4ba442f440be495efa3d125d562b58ed78bdd9a492e87c0e1afe88"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T15:34:19.120799Z",
+    "fetchedAt": "2026-12-16T15:48:55.711545Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Severe Delays",
-        "reason": "Victoria Line: Severe delays due to an earlier points failure at Brixton. Tickets are being accepted on London Buses, Suffragette line, Weaver line, Greater Anglia, Great Northern, Thameslink, Southwestern Railway and Southeastern.",
+        "label": "Minor Delays",
+        "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton.",
         "validity": [
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-16T13:46:40Z",
+            "fromDate": "2026-12-16T15:46:37Z",
             "toDate": "2026-12-17T01:29:00Z",
             "isNow": true
           }

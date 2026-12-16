@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T15:03:54.993176Z",
+  "generatedAt": "2026-12-16T15:18:50.631599Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-16T15:02:51Z",
-    "fetchedAt": "2026-12-16T15:03:54.993176Z",
+    "sourceAt": "2026-12-16T15:15:09Z",
+    "fetchedAt": "2026-12-16T15:18:50.631599Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280736:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we requested EMS assistance for someone in need on a train at 5 Av/53 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797433904,
+            "end": 1797435660
+          }
+        ],
+        "createdAt": 1797433904,
+        "updatedAt": 1797434108
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1812985371
+            "end": 1812986107
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "0d5924be7f3e015cc07369fed1865f818fa85bf02345007c09d61113ad79f7cc"
+    "sha256": "23aaf7bcc7a726f3db5d49fa1c8babca2a354b1e150ca8b28db4dfa491002de9"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-16T15:03:54.993176Z",
+    "fetchedAt": "2026-12-16T15:18:50.631599Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

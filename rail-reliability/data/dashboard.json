@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T13:50:44.498841Z",
+  "generatedAt": "2026-12-17T14:05:53.855707Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-17T13:41:41Z",
-    "fetchedAt": "2026-12-17T13:50:44.498841Z",
+    "sourceAt": "2026-12-17T14:05:30Z",
+    "fetchedAt": "2026-12-17T14:05:53.855707Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280872:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [C][E] trains are running with delays after we assisted someone in need on a train at Canal St.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1797514449,
-            "end": 1797515520
-          }
-        ],
-        "createdAt": 1797514449,
-        "updatedAt": 1797514840
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813066900
+            "end": 1813068330
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4e188ae5828611e3a08e6f446a910a33a47a89c627b8f25559637586c0603e44"
+    "sha256": "477e86e421dc3b09a9e431f17bcc0a6c56da1b925eea8119ad5f48ff58e5b798"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-17T13:50:44.498841Z",
+    "fetchedAt": "2026-12-17T14:05:53.855707Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

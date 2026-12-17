@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T23:36:46.875535Z",
+  "generatedAt": "2026-12-17T23:51:51.599434Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-17T23:35:17Z",
-    "fetchedAt": "2026-12-17T23:36:46.875535Z",
+    "sourceAt": "2026-12-17T23:51:04Z",
+    "fetchedAt": "2026-12-17T23:51:51.599434Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,11 +34,27 @@
         "periods": [
           {
             "start": 1797550229,
-            "end": null
+            "end": 1797551880
           }
         ],
         "createdAt": 1797550229,
-        "updatedAt": 1797550516
+        "updatedAt": 1797550649
+      },
+      {
+        "id": "lmm:alert:280940:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E] trains are running with delays in both directions while we request EMS/NYPD assistance for someone in need on a train at Jamaica Center-York College.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797551464,
+            "end": null
+          }
+        ],
+        "createdAt": 1797551464,
+        "updatedAt": 1797551464
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813102516
+            "end": 1813103461
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4c3605289f1cde11a015e636b69b975de9b1a3304a01ae4b8d8424b0ab2d9717"
+    "sha256": "b434d79ed9b4845f543730b4699601fe496b546efbb322ed9aaec24ca5f7eb86"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-17T23:36:46.875535Z",
+    "fetchedAt": "2026-12-17T23:51:51.599434Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

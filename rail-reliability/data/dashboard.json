@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T05:35:00.789843Z",
+  "generatedAt": "2026-12-17T05:50:03.755739Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-17T05:29:39Z",
-    "fetchedAt": "2026-12-17T05:35:00.789843Z",
+    "sourceAt": "2026-12-17T05:47:17Z",
+    "fetchedAt": "2026-12-17T05:50:03.755739Z",
     "state": "ok",
     "alerts": [
       {
@@ -34,35 +34,19 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813037379
+            "end": 1813038437
           }
         ],
         "createdAt": 1784303199,
         "updatedAt": 1795100404
-      },
-      {
-        "id": "lmm:alert:280841:2",
-        "type": "Information Outage",
-        "planned": false,
-        "priority": 2,
-        "header": "Train arrival information is unavailable for [A][E][D][F][M][N][Q][R][G][J][L][FS]  trains.\n\nWe will continue to provide real-time alerts here.",
-        "description": "Our tech team is working to address a problem with our train arrival data.\nWe will restore train arrivals as soon as possible on mta.info, the MTA app, and in-station countdown clocks.\n\nYou can use the Chat With Us feature on the MTA app for real-time arrival inquiries.\n\nPlease note that due to ongoing signal improvements, [H] trains are not running this weekend.\nFree shuttle buses make stops between Beach 67 St and Rockaway Park-Beach 116 St.\nFor Broad Channel, take the [A].\nTransfer between [A] and shuttle buses at Beach 67 St.",
-        "periods": [
-          {
-            "start": 1797485379,
-            "end": null
-          }
-        ],
-        "createdAt": 1797485379,
-        "updatedAt": 1797485379
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "390e7065bf451cc27997d787eda0dec64ea906fc0508802f4bb95048a4e53701"
+    "sha256": "e88b9522b8c1b4bbd73d3ad11842655aee439678513abf793acf8687b40cb137"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-17T05:35:00.789843Z",
+    "fetchedAt": "2026-12-17T05:50:03.755739Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T05:50:03.755739Z",
+  "generatedAt": "2026-12-17T06:05:03.677790Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-17T05:47:17Z",
-    "fetchedAt": "2026-12-17T05:50:03.755739Z",
+    "sourceAt": "2026-12-17T05:51:02Z",
+    "fetchedAt": "2026-12-17T06:05:03.677790Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280840:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E][F] trains are running with delays in both directions after we removed debris from the track at 169 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797484768,
+            "end": 1797488400
+          }
+        ],
+        "createdAt": 1797484768,
+        "updatedAt": 1797486662
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813038437
+            "end": 1813038662
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e88b9522b8c1b4bbd73d3ad11842655aee439678513abf793acf8687b40cb137"
+    "sha256": "e6e2bd46643c4a23ace385a42c2837014c5c73872d7996cb601d7ec232f499c5"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-17T05:50:03.755739Z",
+    "fetchedAt": "2026-12-17T06:05:03.677790Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

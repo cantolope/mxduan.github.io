@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T23:21:47.929777Z",
+  "generatedAt": "2026-12-17T23:36:46.875535Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-17T23:19:49Z",
-    "fetchedAt": "2026-12-17T23:21:47.929777Z",
+    "sourceAt": "2026-12-17T23:35:17Z",
+    "fetchedAt": "2026-12-17T23:36:46.875535Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:280937:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we requested NYPD assistance for people being disruptive on a train at Jackson Heights-Roosevelt Av.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797550229,
+            "end": null
+          }
+        ],
+        "createdAt": 1797550229,
+        "updatedAt": 1797550516
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813101588
+            "end": 1813102516
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "4c3db8de101b7f863963c1147a999e64af28b7d7cfbbc38c876efa433c6d7c60"
+    "sha256": "4c3605289f1cde11a015e636b69b975de9b1a3304a01ae4b8d8424b0ab2d9717"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-17T23:21:47.929777Z",
+    "fetchedAt": "2026-12-17T23:36:46.875535Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

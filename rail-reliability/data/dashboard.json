@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T06:23:06.313221Z",
+  "generatedAt": "2026-12-18T06:37:50.795175Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-18T05:55:40Z",
-    "fetchedAt": "2026-12-18T06:23:06.313221Z",
+    "sourceAt": "2026-12-18T06:25:59Z",
+    "fetchedAt": "2026-12-18T06:37:50.795175Z",
     "state": "ok",
     "alerts": [
       {
@@ -30,7 +30,7 @@
         "planned": false,
         "priority": 34,
         "header": "No [E][F] trains in both directions while emergency teams respond to a person struck by a train at Kew Gardens-Union Tpke.",
-        "description": "Jamaica Center-York College-bound [E]/Jamaica-179 St-bound [F] trains will end at Forest Hills-71 Av\n.\n[E][F] trains are delayed in both directions.\nTravel Alternatives:\n\nFor service between Forest Hills-71 Av and  Jamaica Center-York College, consider the Q43, Q56, Q60 buses.",
+        "description": "Jamaica Center-York College-bound [E]/Jamaica-179 St-bound [F] trains will end at Forest Hills-71 Av or Jackson Heights-Roosevelt Av\n.\nListen for announcements for details on how your train will operate.\n[E][F] trains are delayed in both directions.\nTravel Alternatives:\n\nFor service between Forest Hills-71 Av and Jamaica Center-York College, consider the Q43, Q56, Q60 buses.",
         "periods": [
           {
             "start": 1797572432,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797572432,
-        "updatedAt": 1797573339
+        "updatedAt": 1797575158
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813125339
+            "end": 1813127159
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1b9e5c7fdfed40878fea0d1be29539f07283e5285656c5667cdf8b9d43623a91"
+    "sha256": "ab2c69df19d704e5119f85d90a766f206979cfa230feccfef5671d27fb3efba6"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-18T06:23:06.313221Z",
+    "fetchedAt": "2026-12-18T06:37:50.795175Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

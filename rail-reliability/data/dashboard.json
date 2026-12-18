@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T10:38:30.522129Z",
+  "generatedAt": "2026-12-18T10:53:35.551522Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-18T07:39:16Z",
-    "fetchedAt": "2026-12-18T10:38:30.522129Z",
+    "sourceAt": "2026-12-18T10:44:42Z",
+    "fetchedAt": "2026-12-18T10:53:35.551522Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:280962:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions after emergency teams responded to a person struck by a train at Kew Gardens-Union Tpke.",
-        "description": "[E][F] trains have resumed making scheduled stops in both directions.",
-        "periods": [
-          {
-            "start": 1797572432,
-            "end": null
-          }
-        ],
-        "createdAt": 1797572432,
-        "updatedAt": 1797579555
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813131555
+            "end": 1813142680
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "61bebdd3e173eff228b8e1fc8f6995df9e8e1ae4abda688d6201467fcab2fc5c"
+    "sha256": "7c7a4ffde5eade8a30644e7c14722554085ba33770c5dac15d716e430d9b6820"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-18T10:38:30.522129Z",
+    "fetchedAt": "2026-12-18T10:53:35.551522Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

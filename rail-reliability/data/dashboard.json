@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T05:37:35.521718Z",
+  "generatedAt": "2026-12-18T05:52:41.631105Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-18T05:19:09Z",
-    "fetchedAt": "2026-12-18T05:37:35.521718Z",
+    "sourceAt": "2026-12-18T05:48:45Z",
+    "fetchedAt": "2026-12-18T05:52:41.631105Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:280960:26",
-        "type": "Delays",
+        "id": "lmm:alert:280962:34",
+        "type": "Part Suspended",
         "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.",
-        "description": "",
+        "priority": 34,
+        "header": "No [E][F] trains in both directions while emergency teams respond to a person struck by a train at Kew Gardens-Union Tpke.",
+        "description": "Jamaica Center-York College-bound [E]/Jamaica-179 St-bound [F] trains will end at Forest Hills-71 Av\n.\n[E][F] trains are delayed in both directions.",
         "periods": [
           {
-            "start": 1797571149,
+            "start": 1797572432,
             "end": null
           }
         ],
-        "createdAt": 1797571149,
-        "updatedAt": 1797571149
+        "createdAt": 1797572432,
+        "updatedAt": 1797572883
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813123146
+            "end": 1813124924
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "8b115a4454973aebc23ec2e4313ff0b63289d0088ccff94c7e66787db28d46fb"
+    "sha256": "afb5963d6ddb60ef42340af79a0e36e2be5aaf911a8c9aee6b3afe4369b5cc25"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-18T05:37:35.521718Z",
+    "fetchedAt": "2026-12-18T05:52:41.631105Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

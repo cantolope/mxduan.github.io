@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T04:25:23.003423Z",
+  "generatedAt": "2026-12-19T04:40:06.980451Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,25 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-19T04:07:11Z",
-    "fetchedAt": "2026-12-19T04:25:23.003423Z",
+    "fetchedAt": "2026-12-19T04:40:06.980451Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281084:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [A][E] trains are running with delays after we requested EMS for a person in need of assistance at 34 St-Penn Station.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1797653230,
-            "end": 1797654480
-          }
-        ],
-        "createdAt": 1797653230,
-        "updatedAt": 1797653230
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -94,7 +78,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-19T04:25:23.003423Z",
+    "fetchedAt": "2026-12-19T04:40:06.980451Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

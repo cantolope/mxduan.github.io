@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T17:57:05.719290Z",
+  "generatedAt": "2026-12-19T18:12:06.748252Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-19T17:32:02Z",
-    "fetchedAt": "2026-12-19T17:57:05.719290Z",
+    "sourceAt": "2026-12-19T18:04:39Z",
+    "fetchedAt": "2026-12-19T18:12:06.748252Z",
     "state": "ok",
     "alerts": [
       {
@@ -66,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813253521
+            "end": 1813255477
           }
         ],
         "createdAt": 1784303199,
@@ -74,21 +74,21 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "43751483d89832bf2b9e7b82ce603d52a90466c341b9476ed33081553e27e858"
+    "sha256": "34f25cd2d90efb18b504f8e5c66c000143042d805ec1dff981e92fd191e791fe"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-19T17:57:05.719290Z",
+    "fetchedAt": "2026-12-19T18:12:06.748252Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
         "label": "Severe Delays",
-        "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation.  Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
+        "reason": "Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
         "validity": [
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-19T15:47:34Z",
+            "fromDate": "2026-12-19T18:11:20Z",
             "toDate": "2026-12-20T01:29:00Z",
             "isNow": true
           }

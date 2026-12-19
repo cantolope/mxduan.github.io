@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T03:39:56.131942Z",
+  "generatedAt": "2026-12-19T03:55:02.499974Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-19T03:35:01Z",
-    "fetchedAt": "2026-12-19T03:39:56.131942Z",
+    "sourceAt": "2026-12-19T03:51:04Z",
+    "fetchedAt": "2026-12-19T03:55:02.499974Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281081:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] trains are running with delays after we moved a train that had its brakes activated near 21 St-Queensbridge.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1797651249,
-            "end": null
-          }
-        ],
-        "createdAt": 1797651249,
-        "updatedAt": 1797651249
-      },
       {
         "id": "lmm:planned_work:36417",
         "type": "Planned - Part Suspended",
@@ -82,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813203300
+            "end": 1813204263
           }
         ],
         "createdAt": 1784303199,
@@ -90,11 +74,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "435a3e658d46eee30c4acde8a3ce5b4d22f53cbec093e4bf33f4f088ea30778e"
+    "sha256": "dbd808263652a6c9df6b5ca6e6b51ddaa8c1d882410b9bdca4da92f37c1bfda5"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-19T03:39:56.131942Z",
+    "fetchedAt": "2026-12-19T03:55:02.499974Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

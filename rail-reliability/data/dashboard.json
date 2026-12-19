@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T15:41:53.438609Z",
+  "generatedAt": "2026-12-19T15:57:07.837757Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-19T15:27:48Z",
-    "fetchedAt": "2026-12-19T15:41:53.438609Z",
+    "sourceAt": "2026-12-19T15:56:44Z",
+    "fetchedAt": "2026-12-19T15:57:07.837757Z",
     "state": "ok",
     "alerts": [
       {
@@ -66,7 +66,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813246067
+            "end": 1813247804
           }
         ],
         "createdAt": 1784303199,
@@ -74,34 +74,22 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "81f60480fdc9a1103e31222a166952b9bc0432a12afcf54373d7d532083593e0"
+    "sha256": "e00fd7f054104a517a0415c09d2f0a8ac88466769e3839e1c45964a0e83e8a2f"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-19T15:41:53.438609Z",
+    "fetchedAt": "2026-12-19T15:57:07.837757Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
         "label": "Severe Delays",
-        "reason": "Victoria Line: No service between Walthamstow Central and King's Cross St. Pancras and SEVERE DELAYS on the rest of the line while police respond to an incident. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
+        "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation.  Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
         "validity": [
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-19T15:33:20Z",
+            "fromDate": "2026-12-19T15:47:34Z",
             "toDate": "2026-12-20T01:29:00Z",
-            "isNow": true
-          }
-        ]
-      },
-      {
-        "label": "Part Suspended",
-        "reason": "Victoria Line: No service between Walthamstow Central and King's Cross St. Pancras and SEVERE DELAYS on the rest of the line while police respond to an incident. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-19T15:33:20Z",
-            "toDate": "2026-12-19T18:40:38Z",
             "isNow": true
           }
         ]

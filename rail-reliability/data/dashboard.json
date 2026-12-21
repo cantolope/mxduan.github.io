@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T08:00:03.565010Z",
+  "generatedAt": "2026-12-21T08:15:17.349262Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,7 +21,7 @@
   },
   "current": {
     "sourceAt": "2026-12-21T07:27:03Z",
-    "fetchedAt": "2026-12-21T08:00:03.565010Z",
+    "fetchedAt": "2026-12-21T08:15:17.349262Z",
     "state": "ok",
     "alerts": [
       {
@@ -94,7 +94,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-21T08:00:03.565010Z",
+    "fetchedAt": "2026-12-21T08:15:17.349262Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -115,17 +115,10 @@
   },
   "history": {
     "coverageEnd": "2026-11-29T18:55:00.000",
-    "fetchedAt": "2026-12-20T08:12:25.928057Z",
+    "fetchedAt": "2026-12-21T08:15:17.349262Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-23",
-          "end": "2026-08-24",
-          "coverage": "archive-window",
-          "count": 4,
-          "days": 1
-        },
         {
           "start": "2026-08-24",
           "end": "2026-08-25",
@@ -958,6 +951,13 @@
           "coverage": "unavailable",
           "count": null,
           "days": null
+        },
+        {
+          "start": "2026-12-21",
+          "end": "2026-12-22",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
         }
       ],
       "month": [
@@ -1101,13 +1101,6 @@
     "coverageStart": "2020-04-28",
     "weeks": [
       {
-        "start": "2026-08-31",
-        "coverage": "archive-window",
-        "count": 29,
-        "days": 7,
-        "planned": 0
-      },
-      {
         "start": "2026-09-07",
         "coverage": "archive-window",
         "count": 23,
@@ -1207,6 +1200,13 @@
       },
       {
         "start": "2026-12-14",
+        "coverage": "unavailable",
+        "count": null,
+        "days": null,
+        "planned": null
+      },
+      {
+        "start": "2026-12-21",
         "coverage": "unavailable",
         "count": null,
         "days": null,
@@ -4374,268 +4374,6 @@
           "delays"
         ],
         "alertId": "545846"
-      },
-      {
-        "eventId": "266336",
-        "firstDelayAt": "2026-09-06T21:38:00.000",
-        "header": "Uptown C E trains are running with delays after we removed a train with a mechanical problem from service at 50 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545649"
-      },
-      {
-        "eventId": "266277",
-        "firstDelayAt": "2026-09-06T12:11:00.000",
-        "header": "Downtown E F trains are delayed while we request NYPD/EMS assistance for someone in need on a train at 75 Av.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545531"
-      },
-      {
-        "eventId": "266238",
-        "firstDelayAt": "2026-09-05T21:28:00.000",
-        "header": "Downtown E trains are delayed while we request NYPD for someone being disruptive on a train at Queens Plaza.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545456"
-      },
-      {
-        "eventId": "266161",
-        "firstDelayAt": "2026-09-05T00:29:00.000",
-        "header": "Downtown E trains are running on the express track from Jackson Heights-Roosevelt Av to Queens Plaza.Downtown F trains are running with delays.",
-        "labels": [
-          "delays",
-          "stops-skipped"
-        ],
-        "alertId": "545306"
-      },
-      {
-        "eventId": "266147",
-        "firstDelayAt": "2026-09-04T19:54:00.000",
-        "header": "Jamaica-bound E F trains are delayed while we request NYPD/EMS for a person in need on a train at Queens Plaza.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545266"
-      },
-      {
-        "eventId": "266132",
-        "firstDelayAt": "2026-09-04T18:06:00.000",
-        "header": "E trains are delayed in both directions while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545234"
-      },
-      {
-        "eventId": "266124",
-        "firstDelayAt": "2026-09-04T17:52:00.000",
-        "header": "Downtown E F M trains are running with delays after we removed a train with a mechanical problem from service at Woodhaven Blvd.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545226"
-      },
-      {
-        "eventId": "266044",
-        "firstDelayAt": "2026-09-04T08:52:00.000",
-        "header": "Downtown ACE trains are running with delays while we address a signal problem near Canal St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545050"
-      },
-      {
-        "eventId": "266040",
-        "firstDelayAt": "2026-09-04T08:25:00.000",
-        "header": "Uptown E F trains are delayed while we address a mechanical problem on a train at Lexington Av/53 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545036"
-      },
-      {
-        "eventId": "266039",
-        "firstDelayAt": "2026-09-04T08:24:00.000",
-        "header": "Uptown E trains are running with delays after we moved a train that had its brakes activated earlier at Court Sq-23 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545034"
-      },
-      {
-        "eventId": "266029",
-        "firstDelayAt": "2026-09-04T07:45:00.000",
-        "header": "Downtown E F trains are running with delays after we moved a train that had its brakes activated at Court Sq-23 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545017"
-      },
-      {
-        "eventId": "265987",
-        "firstDelayAt": "2026-09-03T23:25:00.000",
-        "header": "Uptown E R trains are delayed while we investigate why a train's brakes were activated at 5 Av/53 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544920"
-      },
-      {
-        "eventId": "265962",
-        "firstDelayAt": "2026-09-03T19:52:00.000",
-        "header": "Jamaica-bound E F trains are running with delays after we moved a train that had its brakes activated near Queens Plaza.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544879"
-      },
-      {
-        "eventId": "265961",
-        "firstDelayAt": "2026-09-03T19:46:00.000",
-        "header": "Uptown C E trains are running with delays after we addressed a door problem on a train at Spring St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544877"
-      },
-      {
-        "eventId": "265959",
-        "firstDelayAt": "2026-09-03T19:05:00.000",
-        "header": "Jamaica-bound E F trains are delayed while we investigate what caused a train's brakes to activate near Queens Plaza.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544862"
-      },
-      {
-        "eventId": "265912",
-        "firstDelayAt": "2026-09-03T12:22:00.000",
-        "header": "E trains are delayed in both directions while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544748"
-      },
-      {
-        "eventId": "265858",
-        "firstDelayAt": "2026-09-03T00:42:00.000",
-        "header": "E F trains are running with delays in both directions while we perform track maintenance in Queens.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544618"
-      },
-      {
-        "eventId": "265844",
-        "firstDelayAt": "2026-09-02T21:32:00.000",
-        "header": "Downtown E trains are delayed while we request EMS for a person in need on a train at Court Sq-23 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544592"
-      },
-      {
-        "eventId": "265809",
-        "firstDelayAt": "2026-09-02T17:47:00.000",
-        "header": "Uptown E trains are running with delays after we addressed a mechanical problem on a train at 50 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544530"
-      },
-      {
-        "eventId": "265781",
-        "firstDelayAt": "2026-09-02T14:33:00.000",
-        "header": "E trains are delayed in both directions while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544460"
-      },
-      {
-        "eventId": "265779",
-        "firstDelayAt": "2026-09-02T14:15:00.000",
-        "header": "Downtown E F trains are delayed while we perform track maintenance at Court Sq-23 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544454"
-      },
-      {
-        "eventId": "265718",
-        "firstDelayAt": "2026-09-02T01:56:00.000",
-        "header": "Uptown A E trains are delayed while we investigate why a train's brakes were activated at 34 St-Penn Station.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544317"
-      },
-      {
-        "eventId": "265693",
-        "firstDelayAt": "2026-09-01T20:34:00.000",
-        "header": "Downtown E trains are running with delays.Some downtown E trains are running express from 42 St-Port Authority Bus Terminal to Canal St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544267"
-      },
-      {
-        "eventId": "265678",
-        "firstDelayAt": "2026-09-01T18:41:00.000",
-        "header": "Downtown E F trains are delayed while we remove a train from service at Jackson Heights-Roosevelt Av.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544222"
-      },
-      {
-        "eventId": "265617",
-        "firstDelayAt": "2026-09-01T09:45:00.000",
-        "header": "Uptown E F M trains are running with delays while we conduct track maintenance near 5 Av/53 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "544051"
-      },
-      {
-        "eventId": "265586",
-        "firstDelayAt": "2026-09-01T06:25:00.000",
-        "header": "Downtown E trains are delayed while we investigate what caused a train's brakes to activate near World Trade Center.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "543998"
-      },
-      {
-        "eventId": "265573",
-        "firstDelayAt": "2026-09-01T01:11:00.000",
-        "header": "E F trains are running with delays in both directions while we perform track maintenance in Queens.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "543964"
-      },
-      {
-        "eventId": "265539",
-        "firstDelayAt": "2026-08-31T19:25:00.000",
-        "header": "Jamaica Center-Parsons/Archer-bound E trains are delayed while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "543899"
-      },
-      {
-        "eventId": "265464",
-        "firstDelayAt": "2026-08-31T08:59:00.000",
-        "header": "Uptown E F trains are delayed while we investigate what caused a train's brakes to activate at Sutphin Blvd.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "543741"
       }
     ],
     "state": "ok",

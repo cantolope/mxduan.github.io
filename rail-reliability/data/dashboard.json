@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T10:02:47.775601Z",
+  "generatedAt": "2026-12-22T10:16:46.520760Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,25 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-22T09:36:25Z",
-    "fetchedAt": "2026-12-22T10:02:47.775601Z",
+    "fetchedAt": "2026-12-22T10:16:46.520760Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281390:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Downtown [A][E] trains are running with delays after a rail replacement near 42 St-Port Authority Bus Terminal concluded.",
-        "description": "Downtown [A] trains have resumed running scheduled service from 59 St-Columbus Circle to W 4 St-Wash Sq. \nDowntown [E] trains have resumed running local from  34 St-Herald Sq to Canal St.",
-        "periods": [
-          {
-            "start": 1797928429,
-            "end": 1797933900
-          }
-        ],
-        "createdAt": 1797928429,
-        "updatedAt": 1797931859
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -62,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T10:02:47.775601Z",
+    "fetchedAt": "2026-12-22T10:16:46.520760Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

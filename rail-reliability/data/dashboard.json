@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T04:31:33.487171Z",
+  "generatedAt": "2026-12-22T04:46:42.665856Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,34 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T04:29:01Z",
-    "fetchedAt": "2026-12-22T04:31:33.487171Z",
+    "sourceAt": "2026-12-22T04:42:49Z",
+    "fetchedAt": "2026-12-22T04:46:42.665856Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:planned_work:36712",
+        "type": "Planned - Stops Skipped",
+        "planned": true,
+        "priority": 16,
+        "header": "In Queens, Jamaica Center-bound [E] skips Briarwood",
+        "description": "For service to this station, take the [E] to Jamaica-Van Wyck and transfer to a Manhattan-bound [E].\n\nFor service from this station, take the [E] or [F] to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound [E].\n\nWhat's happening?\nTrack maintenance",
+        "periods": [
+          {
+            "start": 1797914700,
+            "end": 1797933600
+          },
+          {
+            "start": 1798001100,
+            "end": 1798020000
+          },
+          {
+            "start": 1798087500,
+            "end": 1798106400
+          }
+        ],
+        "createdAt": 1795106524,
+        "updatedAt": 1796142324
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +58,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813465740
+            "end": 1813466569
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +66,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c5fd3660bef20da0913e4828ce35fa0e3580c0d923fcef1b4e8787b6c18b0c5c"
+    "sha256": "a39deec9be2f005e94651e1058eb851f6106e0918688ebba3f93565f8ace418b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T04:31:33.487171Z",
+    "fetchedAt": "2026-12-22T04:46:42.665856Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

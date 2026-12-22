@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T02:31:23.549123Z",
+  "generatedAt": "2026-12-22T02:46:29.686187Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T01:42:24Z",
-    "fetchedAt": "2026-12-22T02:31:23.549123Z",
+    "sourceAt": "2026-12-22T02:40:06Z",
+    "fetchedAt": "2026-12-22T02:46:29.686187Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:281369:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E][F] trains are running with delays after a work train moved through the area in Queens.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797906801,
+            "end": null
+          }
+        ],
+        "createdAt": 1797906801,
+        "updatedAt": 1797906801
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813455744
+            "end": 1813459205
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c74c4637ab7891356393b937547cd7e9a4ddcfc613a03e2b155333d743568c1d"
+    "sha256": "13a924541195d3d7691605cb346e2a574a7f72fd0e4da01232ef968bd9f43626"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T02:31:23.549123Z",
+    "fetchedAt": "2026-12-22T02:46:29.686187Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -57,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-22T01:17:39Z",
-            "toDate": "2026-12-22T05:29:32Z",
+            "toDate": "2026-12-22T05:45:32Z",
             "isNow": true
           }
         ]

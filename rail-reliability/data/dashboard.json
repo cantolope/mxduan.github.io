@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T20:02:54.482515Z",
+  "generatedAt": "2026-12-22T20:17:52.555745Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T20:00:46Z",
-    "fetchedAt": "2026-12-22T20:02:54.482515Z",
+    "sourceAt": "2026-12-22T20:17:10Z",
+    "fetchedAt": "2026-12-22T20:17:52.555745Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281439:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Uptown [C][E] trains are running with delays after we requested EMS assistance for someone in need at 14 St.",
-        "description": "Uptown [C][E] trains have resumed making local stops from Canal St to 59 St-Columbus Circle.",
-        "periods": [
-          {
-            "start": 1797963594,
-            "end": 1797969900
-          }
-        ],
-        "createdAt": 1797963594,
-        "updatedAt": 1797968926
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813521645
+            "end": 1813522629
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b993523e3231ee8971ab7f949a92dd33a75ab045578827956df6fb7f69106b53"
+    "sha256": "598ef4a53b332eb97a401f015c19a47fbac03110f18797cd36c3576cc1a93fdb"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T20:02:54.482515Z",
+    "fetchedAt": "2026-12-22T20:17:52.555745Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

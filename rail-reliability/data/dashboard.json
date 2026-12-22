@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T19:32:49.164506Z",
+  "generatedAt": "2026-12-22T19:48:04.539934Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T19:29:37Z",
-    "fetchedAt": "2026-12-22T19:32:49.164506Z",
+    "sourceAt": "2026-12-22T19:48:02Z",
+    "fetchedAt": "2026-12-22T19:48:04.539934Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:281439:29",
-        "type": "Stops Skipped",
+        "id": "lmm:alert:281439:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 29,
-        "header": "Uptown [C][E] trains express from Canal St to 42 St-Port Authority Bus Terminal or 59 St-Columbus Circle while we request help for someone on a train at 14 St.",
-        "description": "For skipped stops, use a downtown train.",
+        "priority": 26,
+        "header": "Uptown [C][E] trains are running with delays after we requested EMS assistance for someone in need at 14 St.",
+        "description": "Uptown [C][E] trains have resumed making local stops from Canal St to 59 St-Columbus Circle.",
         "periods": [
           {
             "start": 1797963594,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797963594,
-        "updatedAt": 1797967750
+        "updatedAt": 1797968542
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813519776
+            "end": 1813520881
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "d3110b4c40d805463961202830cb23e5027ed9c1128a6fc3a13d0b8bdf1fd0d8"
+    "sha256": "8ba16b110b95f6021d3882bcdb5cc2b01d0e545ab09bffe0139b4b8444c6ce3d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T19:32:49.164506Z",
+    "fetchedAt": "2026-12-22T19:48:04.539934Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

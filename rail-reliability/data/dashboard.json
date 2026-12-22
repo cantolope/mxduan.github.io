@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T11:32:02.437834Z",
+  "generatedAt": "2026-12-22T11:47:25.280371Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,25 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-22T11:26:11Z",
-    "fetchedAt": "2026-12-22T11:32:02.437834Z",
+    "fetchedAt": "2026-12-22T11:47:25.280371Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281397:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] and Forest Hills-71 Av-bound [M][R] trains are running with delays after we requested EMS assistance for someone in need at Elmhurst Av.",
-        "description": "Forest Hills-71 Av-bound [M][R] trains have resumed making local stops from Jackson Heights-Roosevelt Av to Forest Hills-71 Av.",
-        "periods": [
-          {
-            "start": 1797938430,
-            "end": 1797940020
-          }
-        ],
-        "createdAt": 1797938430,
-        "updatedAt": 1797938770
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -62,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T11:32:02.437834Z",
+    "fetchedAt": "2026-12-22T11:47:25.280371Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

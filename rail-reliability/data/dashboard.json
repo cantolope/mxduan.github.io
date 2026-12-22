@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T21:47:50.373472Z",
+  "generatedAt": "2026-12-22T22:03:12.645336Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T21:41:32Z",
-    "fetchedAt": "2026-12-22T21:47:50.373472Z",
+    "sourceAt": "2026-12-22T22:01:40Z",
+    "fetchedAt": "2026-12-22T22:03:12.645336Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:281474:26",
-        "type": "Delays",
+        "id": "lmm:alert:281474:32",
+        "type": "Reroute",
         "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] trains are delayed while we conduct an investigation on a train near Lexington Av/53 St.",
-        "description": "",
+        "priority": 32,
+        "header": "Jamaica-bound [E][F] trains are rerouted via Roosevelt Island from Manhattan to Queens.",
+        "description": "What's Happening?\nWe are investigating what caused a train's brakes to activate at Lexington Av/53 St.\nService Changes:\nJamaica-bound [F] trains are running via Roosevelt Island from 47-50 Sts-Rockefeller Ctr to 36 St.\nSome Jamaica-bound [E] trains are running via the [F] line from W 4 St-Wash Sq to 47-50 Sts-Rockefeller Ctr, then via Roosevelt Island to 36 St.\nSome Jamaica-bound [E] trains are running via the [C] line from 50 St to 168 St.\nListen to announcements to hear how your train will run.",
         "periods": [
           {
             "start": 1797975545,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797975545,
-        "updatedAt": 1797975545
+        "updatedAt": 1797976900
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813527692
+            "end": 1813528899
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "30d68551d610573e71475e52b8f24bb422bd399758a1f7b723730fb935b28eb2"
+    "sha256": "73893fa2e495da2f1f7530675171a4cc227934e21835ae9a86c8d4f718773577"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T21:47:50.373472Z",
+    "fetchedAt": "2026-12-22T22:03:12.645336Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

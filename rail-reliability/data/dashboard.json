@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T11:16:57.068604Z",
+  "generatedAt": "2026-12-22T11:32:02.437834Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T10:32:16Z",
-    "fetchedAt": "2026-12-22T11:16:57.068604Z",
+    "sourceAt": "2026-12-22T11:26:11Z",
+    "fetchedAt": "2026-12-22T11:32:02.437834Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:281397:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E][F] and Forest Hills-71 Av-bound [M][R] trains are running with delays after we requested EMS assistance for someone in need at Elmhurst Av.",
+        "description": "Forest Hills-71 Av-bound [M][R] trains have resumed making local stops from Jackson Heights-Roosevelt Av to Forest Hills-71 Av.",
+        "periods": [
+          {
+            "start": 1797938430,
+            "end": 1797940020
+          }
+        ],
+        "createdAt": 1797938430,
+        "updatedAt": 1797938770
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813487535
+            "end": 1813490770
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "a84145ed4c1adc064f60412a499789521e5fdc409b8685b35fd5adc20bfa650a"
+    "sha256": "f78845f79c19da2e604f63f02bb0e611ce3ad15422a7d1d194e86e24a2de3881"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T11:16:57.068604Z",
+    "fetchedAt": "2026-12-22T11:32:02.437834Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

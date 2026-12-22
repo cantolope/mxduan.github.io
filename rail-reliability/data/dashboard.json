@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T22:17:50.649477Z",
+  "generatedAt": "2026-12-22T22:25:41.549214Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T22:17:27Z",
-    "fetchedAt": "2026-12-22T22:17:50.649477Z",
+    "sourceAt": "2026-12-22T22:24:42Z",
+    "fetchedAt": "2026-12-22T22:25:41.549214Z",
     "state": "ok",
     "alerts": [
       {
@@ -30,7 +30,7 @@
         "planned": false,
         "priority": 32,
         "header": "Jamaica-bound [E][F] trains are rerouted via Roosevelt Island from Manhattan to Queens.",
-        "description": "What's Happening?\nWe are investigating what caused a train's brakes to activate at Lexington Av/53 St.\nService Changes:\nJamaica-bound [F] trains are running via Roosevelt Island from 47-50 Sts-Rockefeller Ctr to 36 St.\nSome Jamaica-bound [E] trains are running via the [F] line from W 4 St-Wash Sq to 47-50 Sts-Rockefeller Ctr, then via Roosevelt Island to 36 St.\nSome Jamaica-bound [E] trains are running via the [C] line from 50 St to 168 St.\nListen to announcements to hear how your train will run.",
+        "description": "What's Happening?\nWe are removing debris from the tracks that caused a train's brakes to activate near Lexington Av/53 St.\n\nService Changes:\nJamaica-bound [F] trains are running via Roosevelt Island from 47-50 Sts-Rockefeller Ctr to 36 St.\n\nSome Jamaica-bound [E] trains are running via the [F] line from W 4 St-Wash Sq to 47-50 Sts-Rockefeller Ctr, then via Roosevelt Island to 36 St.\nSome [E] trains are running via the [C] line between 50 St and 168 St.\nListen to announcements to hear how your train will run.\n\nBoarding Change:\nAt 50 St, board [E] trains that are rerouted via the [C] line on the upper level platform.\n\nAlternatives:\nTake nearby [R][W] or [1] trains for local service in Midtown.\n\nConsider nearby M50 or M57 buses for service between 50 St and Lexington Av/53 St.\nTake a [7] train from 42 St-Port Authority Bus Terminal/Times Sq-42 St to Grand Central-42 St for connecting service to the East Side.",
         "periods": [
           {
             "start": 1797975545,
@@ -38,7 +38,7 @@
           }
         ],
         "createdAt": 1797975545,
-        "updatedAt": 1797976900
+        "updatedAt": 1797978282
       },
       {
         "id": "lmm:planned_work:33366",
@@ -50,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813529846
+            "end": 1813530282
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "293e4556630d1589fe5a25b8757145cd422be4d56c5b77d0d583a4ef82e01984"
+    "sha256": "b7a013b314c45cdff1b370660d9d294085f7d1e56d4d81c68bdf2255698e1d70"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T22:17:50.649477Z",
+    "fetchedAt": "2026-12-22T22:25:41.549214Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

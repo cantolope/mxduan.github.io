@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T08:31:45.066262Z",
+  "generatedAt": "2026-12-22T08:46:36.626350Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T07:53:22Z",
-    "fetchedAt": "2026-12-22T08:31:45.066262Z",
+    "sourceAt": "2026-12-22T08:43:42Z",
+    "fetchedAt": "2026-12-22T08:46:36.626350Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:281390:29",
+        "type": "Stops Skipped",
+        "planned": false,
+        "priority": 29,
+        "header": "Downtown [A] trains are running on the [D] line from 59 St-Columbus Circle to W 4 St-Wash Sq. \nDowntown [E] trains are running express from  34 St-Herald Sq to Canal St.",
+        "description": "We are performing a rail replacement near 42 St-Port Authority Bus Terminal\n.\nFor service to/from bypassed stations, take an uptown train.\nExpect a longer wait for a downtown [D] train while they share the track with rerouted trains.",
+        "periods": [
+          {
+            "start": 1797928429,
+            "end": null
+          }
+        ],
+        "createdAt": 1797928429,
+        "updatedAt": 1797929021
+      },
       {
         "id": "lmm:alert:281383:26",
         "type": "Delays",
@@ -74,7 +90,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813478001
+            "end": 1813481021
           }
         ],
         "createdAt": 1784303199,
@@ -82,18 +98,25 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "b1d30b036f685eb648a0b141be91e2d6d101b83314857cff4093598aab76e796"
+    "sha256": "96ecfceeb898bbdc402c848ffd3cfc5e362af5a92848adfc8e9be7b3965d38b6"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T08:31:45.066262Z",
+    "fetchedAt": "2026-12-22T08:46:36.626350Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Minor Delays",
+        "reason": "Victoria Line: Minor delays due to train cancellations.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-22T08:35:07Z",
+            "toDate": "2026-12-23T01:29:00Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

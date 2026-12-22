@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T21:32:50.037989Z",
+  "generatedAt": "2026-12-22T21:47:50.373472Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-22T21:28:01Z",
-    "fetchedAt": "2026-12-22T21:32:50.037989Z",
+    "sourceAt": "2026-12-22T21:41:32Z",
+    "fetchedAt": "2026-12-22T21:47:50.373472Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:281474:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E][F] trains are delayed while we conduct an investigation on a train near Lexington Av/53 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1797975545,
+            "end": null
+          }
+        ],
+        "createdAt": 1797975545,
+        "updatedAt": 1797975545
+      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -34,7 +50,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813526880
+            "end": 1813527692
           }
         ],
         "createdAt": 1784303199,
@@ -42,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "d6862e3408e0c67fcae91723423afdb9012a83b583fc8f95bb41eafeaac16ab7"
+    "sha256": "30d68551d610573e71475e52b8f24bb422bd399758a1f7b723730fb935b28eb2"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-22T21:32:50.037989Z",
+    "fetchedAt": "2026-12-22T21:47:50.373472Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -4414,7 +4430,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-21T21:46:08.555329Z",
+    "fetchedAt": "2026-12-22T21:47:50.373472Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

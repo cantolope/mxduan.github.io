@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T01:03:13.047384Z",
+  "generatedAt": "2026-12-23T01:18:10.136583Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,26 +20,10 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T00:52:40Z",
-    "fetchedAt": "2026-12-23T01:03:13.047384Z",
+    "sourceAt": "2026-12-23T01:18:07Z",
+    "fetchedAt": "2026-12-23T01:18:10.136583Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281474:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions after we removed debris from the tracks that caused a train's brakes to activate near Lexington Av/53 St.",
-        "description": "Jamaica-bound [E][F] trains have resumed making scheduled stops.",
-        "periods": [
-          {
-            "start": 1797975545,
-            "end": 1797987900
-          }
-        ],
-        "createdAt": 1797975545,
-        "updatedAt": 1797987159
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -50,7 +34,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813539160
+            "end": 1813540687
           }
         ],
         "createdAt": 1784303199,
@@ -58,11 +42,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "ac8cfcecd9fc61d0d47b88032e79fb76a6f8e5ec4a818d1cc373288a0963610c"
+    "sha256": "2092bebc81bcd84782e0b20c54cf5145efd4eb74d001d61ed913c89494e6e264"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T01:03:13.047384Z",
+    "fetchedAt": "2026-12-23T01:18:10.136583Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T09:51:26.177808Z",
+  "generatedAt": "2026-12-23T10:03:47.659146Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -21,49 +21,9 @@
   },
   "current": {
     "sourceAt": "2026-12-23T09:40:36Z",
-    "fetchedAt": "2026-12-23T09:51:26.177808Z",
+    "fetchedAt": "2026-12-23T10:03:47.659146Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281514:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1798005147,
-            "end": 1798020000
-          }
-        ],
-        "createdAt": 1798005147,
-        "updatedAt": 1798008043
-      },
-      {
-        "id": "lmm:planned_work:36712",
-        "type": "Planned - Stops Skipped",
-        "planned": true,
-        "priority": 16,
-        "header": "In Queens, Jamaica Center-bound [E] skips Briarwood",
-        "description": "For service to this station, take the [E] to Jamaica-Van Wyck and transfer to a Manhattan-bound [E].\n\nFor service from this station, take the [E] or [F] to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound [E].\n\nWhat's happening?\nTrack maintenance",
-        "periods": [
-          {
-            "start": 1797914700,
-            "end": 1797933600
-          },
-          {
-            "start": 1798001100,
-            "end": 1798020000
-          },
-          {
-            "start": 1798087500,
-            "end": 1798106400
-          }
-        ],
-        "createdAt": 1795106524,
-        "updatedAt": 1796142324
-      },
       {
         "id": "lmm:planned_work:33366",
         "type": "Station Notice",
@@ -86,7 +46,7 @@
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T09:51:26.177808Z",
+    "fetchedAt": "2026-12-23T10:03:47.659146Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

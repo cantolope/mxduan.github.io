@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:03:35.644442Z",
+  "generatedAt": "2026-12-23T05:18:36.397718Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T04:58:54Z",
-    "fetchedAt": "2026-12-23T05:03:35.644442Z",
+    "sourceAt": "2026-12-23T05:14:17Z",
+    "fetchedAt": "2026-12-23T05:18:36.397718Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:281513:32",
+        "type": "Reroute",
+        "planned": false,
+        "priority": 32,
+        "header": "Downtown [E] trains are rerouted via Roosevelt Island from Queens to Manhattan.",
+        "description": "What's Happening?\n We are investigating why a train's brakes were activated at Queens Plaza\n.\nDowntown [E] trains are rerouted via Roosevelt Island from 36 St to 47-50 Sts-Rockefeller Ctr and then on the [F] line to W 4 St-Wash Sq.",
+        "periods": [
+          {
+            "start": 1798002368,
+            "end": null
+          }
+        ],
+        "createdAt": 1798002368,
+        "updatedAt": 1798002856
+      },
       {
         "id": "lmm:planned_work:36712",
         "type": "Planned - Stops Skipped",
@@ -58,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813553933
+            "end": 1813554856
           }
         ],
         "createdAt": 1784303199,
@@ -66,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c1d60f9e384a2a1ddda74cdb011250a12f029b166111cadd29c9217f73da5b14"
+    "sha256": "caca74dfb4b096d078ff6d9c31749047a0a6608c02e0b5f6368280dc3524f718"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T05:03:35.644442Z",
+    "fetchedAt": "2026-12-23T05:18:36.397718Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

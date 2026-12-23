@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:18:36.397718Z",
+  "generatedAt": "2026-12-23T05:33:36.705630Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T05:14:17Z",
-    "fetchedAt": "2026-12-23T05:18:36.397718Z",
+    "sourceAt": "2026-12-23T05:28:20Z",
+    "fetchedAt": "2026-12-23T05:33:36.705630Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:281513:32",
-        "type": "Reroute",
+        "id": "lmm:alert:281513:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 32,
-        "header": "Downtown [E] trains are rerouted via Roosevelt Island from Queens to Manhattan.",
-        "description": "What's Happening?\n We are investigating why a train's brakes were activated at Queens Plaza\n.\nDowntown [E] trains are rerouted via Roosevelt Island from 36 St to 47-50 Sts-Rockefeller Ctr and then on the [F] line to W 4 St-Wash Sq.",
+        "priority": 26,
+        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated at Queens Plaza.",
+        "description": "Downtown [E] trains have resumed running scheduled service from 36 St to W 4 St-Wash Sq.",
         "periods": [
           {
             "start": 1798002368,
-            "end": null
+            "end": 1798005600
           }
         ],
         "createdAt": 1798002368,
-        "updatedAt": 1798002856
+        "updatedAt": 1798003686
       },
       {
         "id": "lmm:planned_work:36712",
@@ -74,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813554856
+            "end": 1813555700
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "caca74dfb4b096d078ff6d9c31749047a0a6608c02e0b5f6368280dc3524f718"
+    "sha256": "6c352476d7f7a681022714daa023999fd6ca3777d175057fdd9a90b64ccdb529"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T05:18:36.397718Z",
+    "fetchedAt": "2026-12-23T05:33:36.705630Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

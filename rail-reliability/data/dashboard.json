@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T23:05:37.966783Z",
+  "generatedAt": "2026-12-23T23:20:36.124695Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T23:03:05Z",
-    "fetchedAt": "2026-12-23T23:05:37.966783Z",
+    "sourceAt": "2026-12-23T23:16:01Z",
+    "fetchedAt": "2026-12-23T23:20:36.124695Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [A][C][E] trains are running with delays while we address a signal problem at 34 St-Penn Station.",
-        "description": "Additional Service Changes:\nSome uptown [C] trains are running express from Canal St to 59 St-Columbus Circle\n.\nSome uptown [E] trains are running express from Canal St to 42 St-Port Authority Bus Terminal\n.\nSome uptown [E] are trains are running via the [F] line from W 4 St-Wash Sq to 5 Av/53 St\n.\nIf your stop is skipped, take a downtown [C][E] train.\nListen to onboard announcements to hear how your train will run.\nBoarding Change:\nSome uptown [C][E] will arrive on the express [A] platform at 34 St-Penn Station.",
+        "header": "Uptown [A] are running with delays. \n[C][E] trains are running with delays in both directions.",
+        "description": "What's Happening?\nWe are addressing a signal problem at 34 St-Penn Station\n.\nAdditional Service Changes:\nSome uptown [C] trains are running express from Canal St to 59 St-Columbus Circle\n.\nSome uptown [E] trains are running express from Canal St to 42 St-Port Authority Bus Terminal\n.\nSome uptown [E] are trains are running via the [F] line from W 4 St-Wash Sq to 5 Av/53 St\n.\nIf your stop is skipped, take a downtown [C][E] train.\nListen to onboard announcements to hear how your train will run.\nBoarding Change:\nSome uptown [C][E] will arrive on the express [A] platform at 34 St-Penn Station.",
         "periods": [
           {
             "start": 1798062278,
@@ -38,15 +38,15 @@
           }
         ],
         "createdAt": 1798062278,
-        "updatedAt": 1798064754
+        "updatedAt": 1798067243
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "9a80d2d36e99e44aed2f9cb2b39d2f220586ef82693e2d0ab9b8e21546a9241c"
+    "sha256": "79cb6a770b2fe7a5a32566d3a6fcefee993d0208bf46a2f74654c3dc7a3d87b1"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T23:05:37.966783Z",
+    "fetchedAt": "2026-12-23T23:20:36.124695Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

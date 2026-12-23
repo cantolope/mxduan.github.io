@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:48:35.234682Z",
+  "generatedAt": "2026-12-23T06:03:53.314746Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,25 +20,25 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T05:28:20Z",
-    "fetchedAt": "2026-12-23T05:48:35.234682Z",
+    "sourceAt": "2026-12-23T05:52:27Z",
+    "fetchedAt": "2026-12-23T06:03:53.314746Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:281513:26",
+        "id": "lmm:alert:281514:26",
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [E][F] trains are running with delays after we moved a train that had its brakes activated at Queens Plaza.",
-        "description": "Downtown [E] trains have resumed running scheduled service from 36 St to W 4 St-Wash Sq.",
+        "header": "[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.",
+        "description": "",
         "periods": [
           {
-            "start": 1798002368,
-            "end": 1798005600
+            "start": 1798005147,
+            "end": null
           }
         ],
-        "createdAt": 1798002368,
-        "updatedAt": 1798003686
+        "createdAt": 1798005147,
+        "updatedAt": 1798005147
       },
       {
         "id": "lmm:planned_work:36712",
@@ -74,7 +74,7 @@
         "periods": [
           {
             "start": 1776333600,
-            "end": 1813555700
+            "end": 1813557146
           }
         ],
         "createdAt": 1784303199,
@@ -82,11 +82,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "6c352476d7f7a681022714daa023999fd6ca3777d175057fdd9a90b64ccdb529"
+    "sha256": "73a534d6da5ddf51eef9caa257f8b303554e121fb7234d79203115839c8cf5ab"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T05:48:35.234682Z",
+    "fetchedAt": "2026-12-23T06:03:53.314746Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

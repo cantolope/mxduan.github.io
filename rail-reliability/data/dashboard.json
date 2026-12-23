@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T19:05:04.575931Z",
+  "generatedAt": "2026-12-23T19:20:05.464451Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,16 +20,33 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T18:46:28Z",
-    "fetchedAt": "2026-12-23T19:05:04.575931Z",
+    "sourceAt": "2026-12-23T19:18:50Z",
+    "fetchedAt": "2026-12-23T19:20:05.464451Z",
     "state": "ok",
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "lmm:alert:281578:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E] trains are delayed entering and leaving World Trade Center while we request EMS assistance for a person in need on a train at World Trade Center.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1798052925,
+            "end": null
+          }
+        ],
+        "createdAt": 1798052925,
+        "updatedAt": 1798052925
+      }
+    ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "881496994d765d5709e52e1572a5a56c07c9ed20256780f49eb60c9747d14bb6"
+    "sha256": "bedaeac1048f45171038b7966134e4b6493aab26916c224826254c4dc6f9954a"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T19:05:04.575931Z",
+    "fetchedAt": "2026-12-23T19:20:05.464451Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

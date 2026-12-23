@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T23:35:36.900865Z",
+  "generatedAt": "2026-12-23T23:50:41.190396Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T23:33:37Z",
-    "fetchedAt": "2026-12-23T23:35:36.900865Z",
+    "sourceAt": "2026-12-23T23:44:19Z",
+    "fetchedAt": "2026-12-23T23:50:41.190396Z",
     "state": "ok",
     "alerts": [
       {
@@ -30,7 +30,7 @@
         "planned": false,
         "priority": 26,
         "header": "Uptown [A] are running with delays. \n[C][E] trains are running with delays in both directions.",
-        "description": "What's Happening?\nWe are addressing a signal problem at 34 St-Penn Station\n.\nAdditional Service Changes:\nSome uptown [C] trains are running express from Canal St to 59 St-Columbus Circle\n.\nSome uptown [E] trains are running express from Canal St to 42 St-Port Authority Bus Terminal\n.\nSome uptown [E] are trains are running via the [F] line from W 4 St-Wash Sq to 5 Av/53 St\n.\nIf your stop is skipped, take a downtown [C][E] train.\nListen to onboard announcements to hear how your train will run.\nBoarding Change:\nSome uptown [C][E] will arrive on the express [A] platform at 34 St-Penn Station.",
+        "description": "What's Happening?\nWe are addressing a signal problem at 34 St-Penn Station.",
         "periods": [
           {
             "start": 1798062278,
@@ -38,15 +38,15 @@
           }
         ],
         "createdAt": 1798062278,
-        "updatedAt": 1798067243
+        "updatedAt": 1798069260
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "55407a3c885cb0ecafca0b2a196e9b4bb6c0d119ac9cc4f9d904a1ffad9452cb"
+    "sha256": "f9912a85fe8ae8d640f944c7fc9c3f7fd7c75692647f51705b93cc20ae0e0ea1"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T23:35:36.900865Z",
+    "fetchedAt": "2026-12-23T23:50:41.190396Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T04:36:20.111931Z",
+  "generatedAt": "2026-12-24T04:51:43.993703Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T04:22:41Z",
-    "fetchedAt": "2026-12-24T04:36:20.111931Z",
+    "sourceAt": "2026-12-24T04:50:42Z",
+    "fetchedAt": "2026-12-24T04:51:43.993703Z",
     "state": "ok",
     "alerts": [
       {
@@ -39,14 +39,38 @@
         ],
         "createdAt": 1798081011,
         "updatedAt": 1798081011
+      },
+      {
+        "id": "lmm:planned_work:36712",
+        "type": "Planned - Stops Skipped",
+        "planned": true,
+        "priority": 16,
+        "header": "In Queens, Jamaica Center-bound [E] skips Briarwood",
+        "description": "For service to this station, take the [E] to Jamaica-Van Wyck and transfer to a Manhattan-bound [E].\n\nFor service from this station, take the [E] or [F] to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound [E].\n\nWhat's happening?\nTrack maintenance",
+        "periods": [
+          {
+            "start": 1797914700,
+            "end": 1797933600
+          },
+          {
+            "start": 1798001100,
+            "end": 1798020000
+          },
+          {
+            "start": 1798087500,
+            "end": 1798106400
+          }
+        ],
+        "createdAt": 1795106524,
+        "updatedAt": 1796142324
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e3d994e7d660c997e5797ba61b7476ea2cd476715dde087fb84178c412a04749"
+    "sha256": "f36bfacf2b14e16c259110358410bc8c74873f0106e50cecf246630f963a4cb7"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T04:36:20.111931Z",
+    "fetchedAt": "2026-12-24T04:51:43.993703Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

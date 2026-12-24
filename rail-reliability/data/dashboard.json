@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T19:22:39.890795Z",
+  "generatedAt": "2026-12-24T19:37:40.802917Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T19:19:53Z",
-    "fetchedAt": "2026-12-24T19:22:39.890795Z",
+    "sourceAt": "2026-12-24T19:36:15Z",
+    "fetchedAt": "2026-12-24T19:37:40.802917Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:281782:34",
-        "type": "Part Suspended",
+        "id": "lmm:alert:281782:26",
+        "type": "Delays",
         "planned": false,
-        "priority": 34,
-        "header": "No [E] trains between Briarwood and Jamaica Center-York College.\n[E] trains are rerouted via the [F] between Briarwood and Jamaica-179 St.",
-        "description": "What's Happening?\nWe're investigating why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.\n\nTravel Alternatives:\nTake nearby Q20, Q44-SBS, and Q60 buses.",
+        "priority": 26,
+        "header": "[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
+        "description": "[E] trains have resumed service between Briarwood and Jamaica Center-York College.",
         "periods": [
           {
             "start": 1798138825,
@@ -38,15 +38,15 @@
           }
         ],
         "createdAt": 1798138825,
-        "updatedAt": 1798139719
+        "updatedAt": 1798140347
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "79f687e89e2747708a23d109827831c53a72a3bcb45df7e27f575e45ba96d73b"
+    "sha256": "316c6cc372dce1088460976c2e18677912f8258bb4e5ee156590dc2395e4a7de"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T19:22:39.890795Z",
+    "fetchedAt": "2026-12-24T19:37:40.802917Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

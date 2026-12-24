@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T03:36:24.316935Z",
+  "generatedAt": "2026-12-24T03:51:17.347144Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T03:21:13Z",
-    "fetchedAt": "2026-12-24T03:36:24.316935Z",
+    "sourceAt": "2026-12-24T03:47:20Z",
+    "fetchedAt": "2026-12-24T03:51:17.347144Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,16 +29,16 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "[E] trains are running with delays in both directions while we address a mechanical problem on a train at Jamaica Center-York College.",
-        "description": "Some [E] trains are rerouted via the [F] line from Kew Gardens-Union Tpke to Jamaica-179 St. \nListen to announcements to hear how your train will operate.",
+        "header": "[E] trains are running with delays in both directions after we addressed a mechanical problem on a train at Jamaica Center-York College.",
+        "description": "",
         "periods": [
           {
             "start": 1798078253,
-            "end": null
+            "end": 1798085400
           }
         ],
         "createdAt": 1798078253,
-        "updatedAt": 1798079284
+        "updatedAt": 1798084039
       },
       {
         "id": "lmm:alert:281644:26",
@@ -58,11 +58,11 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "aa9b934ad4f133d866f833a72b54de271847ade1721657b8c76cad2ddef00302"
+    "sha256": "45b6d2d7628d56682065fbde62353e0cbac8eb4bed63b7d0fc698818ef554237"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T03:36:24.316935Z",
+    "fetchedAt": "2026-12-24T03:51:17.347144Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -73,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-24T01:18:53Z",
-            "toDate": "2026-12-24T06:35:11Z",
+            "toDate": "2026-12-24T06:50:26Z",
             "isNow": true
           }
         ]

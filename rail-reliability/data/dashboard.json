@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T02:21:04.189958Z",
+  "generatedAt": "2026-12-24T02:30:28.870574Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,33 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T02:14:20Z",
-    "fetchedAt": "2026-12-24T02:21:04.189958Z",
+    "sourceAt": "2026-12-24T02:28:04Z",
+    "fetchedAt": "2026-12-24T02:30:28.870574Z",
     "state": "ok",
     "alerts": [
-      {
-        "id": "lmm:alert:281638:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E] trains are running with delays after we addressed a signal problem near 5 Av/53 St.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1798077978,
-            "end": 1798079100
-          }
-        ],
-        "createdAt": 1798077978,
-        "updatedAt": 1798077978
-      },
       {
         "id": "lmm:alert:281640:26",
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Downtown [E] trains are running with delays while we address a mechanical problem on a train at Jamaica Center-York College.",
-        "description": "",
+        "header": "[E] trains are running with delays in both directions while we address a mechanical problem on a train at Jamaica Center-York College.",
+        "description": "Some [E] trains are rerouted via the [F] line from Kew Gardens-Union Tpke to Jamaica-179 St. \nListen to announcements to hear how your train will operate.",
         "periods": [
           {
             "start": 1798078253,
@@ -54,15 +38,15 @@
           }
         ],
         "createdAt": 1798078253,
-        "updatedAt": 1798078253
+        "updatedAt": 1798079284
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "793ebbf4e27627a1d9b5d1c2cebbbe0bbfdeb97af7494a594f7434ed6a9a6da9"
+    "sha256": "68006f1d1dd1b20f8f819aa3b5f29e4b0606b4c0cb5cbaec5f9f0f9dd62e3ff9"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T02:21:04.189958Z",
+    "fetchedAt": "2026-12-24T02:30:28.870574Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -73,7 +57,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-24T01:18:53Z",
-            "toDate": "2026-12-24T05:19:55Z",
+            "toDate": "2026-12-24T05:29:56Z",
             "isNow": true
           }
         ]

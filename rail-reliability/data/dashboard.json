@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T20:22:47.856686Z",
+  "generatedAt": "2026-12-24T20:37:50.307447Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,33 +20,16 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T20:17:55Z",
-    "fetchedAt": "2026-12-24T20:22:47.856686Z",
+    "sourceAt": "2026-12-24T20:31:34Z",
+    "fetchedAt": "2026-12-24T20:37:50.307447Z",
     "state": "ok",
-    "alerts": [
-      {
-        "id": "lmm:alert:281782:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "description": "[E] trains have resumed service between Briarwood and Jamaica Center-York College.",
-        "periods": [
-          {
-            "start": 1798138825,
-            "end": 1798143900
-          }
-        ],
-        "createdAt": 1798138825,
-        "updatedAt": 1798143214
-      }
-    ],
+    "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "071fd6ceb27765f80353513f8d46fa2d66b8142b981fe44d9c9e268802200ecd"
+    "sha256": "44ff2912d30827c4a129f9f86d8b7d240198757c3f6f71fcf66f8fdab6870c23"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T20:22:47.856686Z",
+    "fetchedAt": "2026-12-24T20:37:50.307447Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

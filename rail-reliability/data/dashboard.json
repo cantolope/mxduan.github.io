@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T23:50:41.190396Z",
+  "generatedAt": "2026-12-24T00:05:44.083099Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-23T23:44:19Z",
-    "fetchedAt": "2026-12-23T23:50:41.190396Z",
+    "sourceAt": "2026-12-24T00:04:12Z",
+    "fetchedAt": "2026-12-24T00:05:44.083099Z",
     "state": "ok",
     "alerts": [
       {
@@ -29,8 +29,8 @@
         "type": "Delays",
         "planned": false,
         "priority": 26,
-        "header": "Uptown [A] are running with delays. \n[C][E] trains are running with delays in both directions.",
-        "description": "What's Happening?\nWe are addressing a signal problem at 34 St-Penn Station.",
+        "header": "[E] trains are running with delays in both directions after we addressed a signal problem at 34 St-Penn Station.",
+        "description": "",
         "periods": [
           {
             "start": 1798062278,
@@ -38,15 +38,15 @@
           }
         ],
         "createdAt": 1798062278,
-        "updatedAt": 1798069260
+        "updatedAt": 1798070070
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "f9912a85fe8ae8d640f944c7fc9c3f7fd7c75692647f51705b93cc20ae0e0ea1"
+    "sha256": "a1c167775b84c26793e32f5c56d709600496b5a3fdf8a198ac58098cca8d17d1"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-23T23:50:41.190396Z",
+    "fetchedAt": "2026-12-24T00:05:44.083099Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

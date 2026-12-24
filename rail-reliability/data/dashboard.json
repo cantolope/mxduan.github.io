@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T02:51:08.700626Z",
+  "generatedAt": "2026-12-24T03:06:11.072732Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,8 +20,8 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T02:28:04Z",
-    "fetchedAt": "2026-12-24T02:51:08.700626Z",
+    "sourceAt": "2026-12-24T03:04:29Z",
+    "fetchedAt": "2026-12-24T03:06:11.072732Z",
     "state": "ok",
     "alerts": [
       {
@@ -39,14 +39,30 @@
         ],
         "createdAt": 1798078253,
         "updatedAt": 1798079284
+      },
+      {
+        "id": "lmm:alert:281644:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Queens-bound [E] trains are running with delays while we address a signal problem near Lexington Av/53 St.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1798081011,
+            "end": null
+          }
+        ],
+        "createdAt": 1798081011,
+        "updatedAt": 1798081011
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "68006f1d1dd1b20f8f819aa3b5f29e4b0606b4c0cb5cbaec5f9f0f9dd62e3ff9"
+    "sha256": "d8bc33204246f9cf379b1d40d61830fb5a07a52a01289ea0d0be10e91348d33d"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T02:51:08.700626Z",
+    "fetchedAt": "2026-12-24T03:06:11.072732Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -57,7 +73,7 @@
           {
             "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
             "fromDate": "2026-12-24T01:18:53Z",
-            "toDate": "2026-12-24T05:49:10Z",
+            "toDate": "2026-12-24T06:05:10Z",
             "isNow": true
           }
         ]

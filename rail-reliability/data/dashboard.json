@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T19:07:40.095158Z",
+  "generatedAt": "2026-12-24T19:22:39.890795Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,17 +20,17 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T19:04:50Z",
-    "fetchedAt": "2026-12-24T19:07:40.095158Z",
+    "sourceAt": "2026-12-24T19:19:53Z",
+    "fetchedAt": "2026-12-24T19:22:39.890795Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:alert:281782:26",
-        "type": "Delays",
+        "id": "lmm:alert:281782:34",
+        "type": "Part Suspended",
         "planned": false,
-        "priority": 26,
-        "header": "[E] trains are delayed in both directions while we investigate why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.",
-        "description": "",
+        "priority": 34,
+        "header": "No [E] trains between Briarwood and Jamaica Center-York College.\n[E] trains are rerouted via the [F] between Briarwood and Jamaica-179 St.",
+        "description": "What's Happening?\nWe're investigating why a train's brakes activated at Sutphin Blvd/Archer Av-JFK Airport.\n\nTravel Alternatives:\nTake nearby Q20, Q44-SBS, and Q60 buses.",
         "periods": [
           {
             "start": 1798138825,
@@ -38,15 +38,15 @@
           }
         ],
         "createdAt": 1798138825,
-        "updatedAt": 1798138825
+        "updatedAt": 1798139719
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "f9763ab1fee9476304c5060812d7912e0b063f0df674116b1df789523e4657ed"
+    "sha256": "79f687e89e2747708a23d109827831c53a72a3bcb45df7e27f575e45ba96d73b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T19:07:40.095158Z",
+    "fetchedAt": "2026-12-24T19:22:39.890795Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T15:37:08.180777Z",
+  "generatedAt": "2026-12-24T15:52:09.157290Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,16 +20,33 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T15:34:10Z",
-    "fetchedAt": "2026-12-24T15:37:08.180777Z",
+    "sourceAt": "2026-12-24T15:52:04Z",
+    "fetchedAt": "2026-12-24T15:52:09.157290Z",
     "state": "ok",
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "lmm:alert:281751:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Downtown [E] trains are delayed while we address a door problem on a train at Jackson Heights-Roosevelt Av.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1798127523,
+            "end": null
+          }
+        ],
+        "createdAt": 1798127523,
+        "updatedAt": 1798127523
+      }
+    ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "e80838dda218b47ae59e2edcb606d7900231cf936eb9da14f68bfaec28f3383a"
+    "sha256": "c9f9ffaee43af2e2a41949859b5e8abd418904d5cb8b6c652623d314fd420d8b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T15:37:08.180777Z",
+    "fetchedAt": "2026-12-24T15:52:09.157290Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

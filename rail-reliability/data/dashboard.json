@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T01:56:48.589782Z",
+  "generatedAt": "2026-12-25T08:55:54.547266Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,16 +20,33 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-25T01:41:41Z",
-    "fetchedAt": "2026-12-25T01:56:48.589782Z",
+    "sourceAt": "2026-12-25T08:55:31Z",
+    "fetchedAt": "2026-12-25T08:55:54.547266Z",
     "state": "ok",
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "lmm:planned_work:37098",
+        "type": "Sunday Schedule",
+        "planned": true,
+        "priority": 8,
+        "header": "Subways operate on a Sunday Schedule for Christmas Day",
+        "description": "",
+        "periods": [
+          {
+            "start": 1798174800,
+            "end": 1798261159
+          }
+        ],
+        "createdAt": 1797021439,
+        "updatedAt": 1797450300
+      }
+    ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "93dacecc4161da32be25bfceae021ae6d74783089d1b2a77acd8e91b50a03cfd"
+    "sha256": "f7f05171b8270f3018d703a1a9e54216515880500e4913a9b4b4c4ecb895e667"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-25T01:56:48.589782Z",
+    "fetchedAt": "2026-12-25T08:55:54.547266Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -44,35 +61,16 @@
             "isNow": false
           }
         ]
-      },
-      {
-        "label": "Service Closed",
-        "reason": "Victoria Line: Service closed. Service will resume after 07:00 on 26 December.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-25T00:03:39Z",
-            "toDate": "2026-12-25T04:56:03Z",
-            "isNow": true
-          }
-        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."
   },
   "history": {
     "coverageEnd": "2026-11-29T18:55:00.000",
-    "fetchedAt": "2026-12-24T08:21:38.989409Z",
+    "fetchedAt": "2026-12-25T08:55:54.547266Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-27",
-          "end": "2026-08-28",
-          "coverage": "archive-window",
-          "count": 11,
-          "days": 1
-        },
         {
           "start": "2026-08-28",
           "end": "2026-08-29",
@@ -902,6 +900,13 @@
         {
           "start": "2026-12-24",
           "end": "2026-12-25",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-26",
           "coverage": "unavailable",
           "count": null,
           "days": null

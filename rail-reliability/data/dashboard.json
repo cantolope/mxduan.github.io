@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T23:53:18.023393Z",
+  "generatedAt": "2026-12-25T01:56:48.589782Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,23 +20,42 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-24T23:37:05Z",
-    "fetchedAt": "2026-12-24T23:53:18.023393Z",
+    "sourceAt": "2026-12-25T01:41:41Z",
+    "fetchedAt": "2026-12-25T01:56:48.589782Z",
     "state": "ok",
     "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "cb2d6c67321a6b9b3dfeb161d3f5886c6d68c632a2c3be803c592dcf3a348638"
+    "sha256": "93dacecc4161da32be25bfceae021ae6d74783089d1b2a77acd8e91b50a03cfd"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-24T23:53:18.023393Z",
+    "fetchedAt": "2026-12-25T01:56:48.589782Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Planned Closure",
+        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-25T01:30:00Z",
+            "toDate": "2026-12-25T23:59:00Z",
+            "isNow": false
+          }
+        ]
+      },
+      {
+        "label": "Service Closed",
+        "reason": "Victoria Line: Service closed. Service will resume after 07:00 on 26 December.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-25T00:03:39Z",
+            "toDate": "2026-12-25T04:56:03Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

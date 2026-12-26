@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T19:09:17.704221Z",
+  "generatedAt": "2026-12-26T22:53:06.926911Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,16 +20,33 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-26T19:01:46Z",
-    "fetchedAt": "2026-12-26T19:09:17.704221Z",
+    "sourceAt": "2026-12-26T22:44:53Z",
+    "fetchedAt": "2026-12-26T22:53:06.926911Z",
     "state": "ok",
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "lmm:alert:282052:29",
+        "type": "Stops Skipped",
+        "planned": false,
+        "priority": 29,
+        "header": "Downtown [E] trains are bypassing 7 Av\n.\n[E] trains are running with delays in both directions.\nDowntown [D][F] trains are running with delays.",
+        "description": "Downtown [E] trains have resumed making scheduled stops from 5 Av/53 St to W 4 St-Wash Sq\n.\nIf your stop is skipped, take an uptown [E] train.\n\nWhat's Happening?\nWe're conducting an investigation at 7 Av.",
+        "periods": [
+          {
+            "start": 1798322586,
+            "end": null
+          }
+        ],
+        "createdAt": 1798322586,
+        "updatedAt": 1798324435
+      }
+    ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "92811cdbfd77fcf52651170558b2d9ee12c375dc2bcd66329886defc7e9ed79b"
+    "sha256": "1d5d2a2baf1a140a175fd5d2c66d848eaddb08b4324dee7e673c7706fa9f9934"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-26T19:09:17.704221Z",
+    "fetchedAt": "2026-12-26T22:53:06.926911Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

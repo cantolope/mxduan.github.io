@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T21:34:46.101536Z",
+  "generatedAt": "2026-12-26T01:45:25.946042Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,10 +20,26 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-25T21:32:49Z",
-    "fetchedAt": "2026-12-25T21:34:46.101536Z",
+    "sourceAt": "2026-12-26T01:45:20Z",
+    "fetchedAt": "2026-12-26T01:45:25.946042Z",
     "state": "ok",
     "alerts": [
+      {
+        "id": "lmm:alert:281977:30",
+        "type": "Severe Delays",
+        "planned": false,
+        "priority": 30,
+        "header": "Downtown [E][R] trains are running with severe delays after FDNY extinguished a track fire at Queens Plaza.",
+        "description": "Downtown [E][R] trains have resumed making scheduled stops.",
+        "periods": [
+          {
+            "start": 1798245847,
+            "end": null
+          }
+        ],
+        "createdAt": 1798245847,
+        "updatedAt": 1798248447
+      },
       {
         "id": "lmm:planned_work:37098",
         "type": "Sunday Schedule",
@@ -42,25 +58,18 @@
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "56f9b4fb57e665da892bb1cfa4b34ecb74d8620839af110a0adb94a2fec04942"
+    "sha256": "8d16e8e32e9f87f0cee67e66a47214b8f514b2e38bba1ed825aaf09c004d08f6"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-25T21:34:46.101536Z",
+    "fetchedAt": "2026-12-26T01:45:25.946042Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Planned Closure",
-        "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-25T01:30:00Z",
-            "toDate": "2026-12-25T23:59:00Z",
-            "isNow": false
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."
@@ -4421,7 +4430,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-24T21:53:02.194760Z",
+    "fetchedAt": "2026-12-26T01:45:25.946042Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

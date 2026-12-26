@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T01:45:25.946042Z",
+  "generatedAt": "2026-12-26T07:51:56.370845Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,49 +20,16 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-26T01:45:20Z",
-    "fetchedAt": "2026-12-26T01:45:25.946042Z",
+    "sourceAt": "2026-12-26T06:56:10Z",
+    "fetchedAt": "2026-12-26T07:51:56.370845Z",
     "state": "ok",
-    "alerts": [
-      {
-        "id": "lmm:alert:281977:30",
-        "type": "Severe Delays",
-        "planned": false,
-        "priority": 30,
-        "header": "Downtown [E][R] trains are running with severe delays after FDNY extinguished a track fire at Queens Plaza.",
-        "description": "Downtown [E][R] trains have resumed making scheduled stops.",
-        "periods": [
-          {
-            "start": 1798245847,
-            "end": null
-          }
-        ],
-        "createdAt": 1798245847,
-        "updatedAt": 1798248447
-      },
-      {
-        "id": "lmm:planned_work:37098",
-        "type": "Sunday Schedule",
-        "planned": true,
-        "priority": 8,
-        "header": "Subways operate on a Sunday Schedule for Christmas Day",
-        "description": "",
-        "periods": [
-          {
-            "start": 1798174800,
-            "end": 1798261159
-          }
-        ],
-        "createdAt": 1797021439,
-        "updatedAt": 1797450300
-      }
-    ],
+    "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "8d16e8e32e9f87f0cee67e66a47214b8f514b2e38bba1ed825aaf09c004d08f6"
+    "sha256": "b250dbe9fef0fe9d429e03d88560e3529a4483e8a19a55822047ad706e0bc33f"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-26T01:45:25.946042Z",
+    "fetchedAt": "2026-12-26T07:51:56.370845Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

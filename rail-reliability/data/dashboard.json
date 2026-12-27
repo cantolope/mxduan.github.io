@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T22:53:06.926911Z",
+  "generatedAt": "2026-12-27T02:29:49.728632Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,40 +20,30 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-26T22:44:53Z",
-    "fetchedAt": "2026-12-26T22:53:06.926911Z",
+    "sourceAt": "2026-12-27T02:12:36Z",
+    "fetchedAt": "2026-12-27T02:29:49.728632Z",
     "state": "ok",
-    "alerts": [
-      {
-        "id": "lmm:alert:282052:29",
-        "type": "Stops Skipped",
-        "planned": false,
-        "priority": 29,
-        "header": "Downtown [E] trains are bypassing 7 Av\n.\n[E] trains are running with delays in both directions.\nDowntown [D][F] trains are running with delays.",
-        "description": "Downtown [E] trains have resumed making scheduled stops from 5 Av/53 St to W 4 St-Wash Sq\n.\nIf your stop is skipped, take an uptown [E] train.\n\nWhat's Happening?\nWe're conducting an investigation at 7 Av.",
-        "periods": [
-          {
-            "start": 1798322586,
-            "end": null
-          }
-        ],
-        "createdAt": 1798322586,
-        "updatedAt": 1798324435
-      }
-    ],
+    "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1d5d2a2baf1a140a175fd5d2c66d848eaddb08b4324dee7e673c7706fa9f9934"
+    "sha256": "44da1a520aa619e5ef4a087108d4d2aceef2abec6ec01ee544fa7c4349ccc549"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-26T22:53:06.926911Z",
+    "fetchedAt": "2026-12-27T02:29:49.728632Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Service Closed",
+        "reason": "Victoria Line: Service will resume later this morning.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-27T01:01:02Z",
+            "toDate": "2026-12-27T05:28:16Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."
@@ -4414,7 +4404,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-26T01:45:25.946042Z",
+    "fetchedAt": "2026-12-27T02:29:49.728632Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

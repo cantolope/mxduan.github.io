@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T07:59:36.937650Z",
+  "generatedAt": "2026-12-28T18:55:55.250691Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,16 +20,16 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-28T07:51:18Z",
-    "fetchedAt": "2026-12-28T07:59:36.937650Z",
+    "sourceAt": "2026-12-28T18:55:09Z",
+    "fetchedAt": "2026-12-28T18:55:55.250691Z",
     "state": "ok",
     "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "baa575a89cdef5cab9d649e800e428a453350026d6947f0944f405d3cb62ac3e"
+    "sha256": "b70f8415db95853b146453e70ac5202da3648387f543aaa6a57a18aa10c9651c"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-28T07:59:36.937650Z",
+    "fetchedAt": "2026-12-28T18:55:55.250691Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -43,17 +43,10 @@
   },
   "history": {
     "coverageEnd": "2026-11-29T18:55:00.000",
-    "fetchedAt": "2026-12-27T16:36:35.511144Z",
+    "fetchedAt": "2026-12-28T18:55:55.250691Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-30",
-          "end": "2026-08-31",
-          "coverage": "archive-window",
-          "count": 3,
-          "days": 1
-        },
         {
           "start": "2026-08-31",
           "end": "2026-09-01",
@@ -886,6 +879,13 @@
           "coverage": "unavailable",
           "count": null,
           "days": null
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-29",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
         }
       ],
       "month": [
@@ -1029,13 +1029,6 @@
     "coverageStart": "2020-04-28",
     "weeks": [
       {
-        "start": "2026-09-07",
-        "coverage": "archive-window",
-        "count": 23,
-        "days": 6,
-        "planned": 0
-      },
-      {
         "start": "2026-09-14",
         "coverage": "archive-window",
         "count": 38,
@@ -1135,6 +1128,13 @@
       },
       {
         "start": "2026-12-21",
+        "coverage": "unavailable",
+        "count": null,
+        "days": null,
+        "planned": null
+      },
+      {
+        "start": "2026-12-28",
         "coverage": "unavailable",
         "count": null,
         "days": null,
@@ -4094,214 +4094,6 @@
           "delays"
         ],
         "alertId": "547594"
-      },
-      {
-        "eventId": "267258",
-        "firstDelayAt": "2026-09-13T15:20:00.000",
-        "header": "Downtown C E trains are delayed while we investigate why a train's brakes activated at 42 St-Port Authority Bus Terminal.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "547509"
-      },
-      {
-        "eventId": "267174",
-        "firstDelayAt": "2026-09-12T19:23:00.000",
-        "header": "Uptown C E trains are delayed while we request NYPD for people being disruptive on a train at W 4 St-Wash Sq.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "547315"
-      },
-      {
-        "eventId": "267172",
-        "firstDelayAt": "2026-09-12T18:37:00.000",
-        "header": "Jamaica Center-Parsons/Archer-bound E trains are delayed while we request NYPD for someone being disruptive at Court Sq-23 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "547305"
-      },
-      {
-        "eventId": "267162",
-        "firstDelayAt": "2026-09-12T17:54:00.000",
-        "header": "E F R trains are delayed in both directions while we address a switch problem near Forest Hills-71 Av.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "547292"
-      },
-      {
-        "eventId": "267102",
-        "firstDelayAt": "2026-09-12T12:25:00.000",
-        "header": "A C D trains are running with delays in both directions while we conduct planned maintenance in Manhattan.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "547220"
-      },
-      {
-        "eventId": "267072",
-        "firstDelayAt": "2026-09-11T22:36:00.000",
-        "header": "Jamaica-bound E F trains are delayed while we conduct an investigation near 75 Av.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "547087"
-      },
-      {
-        "eventId": "267052",
-        "firstDelayAt": "2026-09-11T19:31:00.000",
-        "header": "Uptown E trains are delayed while we investigate why a train's brakes activated at W 4 St-Wash Sq.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "547042"
-      },
-      {
-        "eventId": "266953",
-        "firstDelayAt": "2026-09-11T09:19:00.000",
-        "header": "Downtown C E trains are delayed while we address a door problem on a train at 42 St-Port Authority Bus Terminal.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546837"
-      },
-      {
-        "eventId": "266905",
-        "firstDelayAt": "2026-09-11T03:42:00.000",
-        "header": "E trains are delayed in both directions while emergency teams respond to a person struck by a train at Sutphin Blvd.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546763"
-      },
-      {
-        "eventId": "266902",
-        "firstDelayAt": "2026-09-11T03:11:00.000",
-        "header": "Uptown E F trains are running with delays after a rail replacement near Steinway St concluded.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546759"
-      },
-      {
-        "eventId": "266898",
-        "firstDelayAt": "2026-09-11T01:23:00.000",
-        "header": "E F trains are running with delays in both directions while we perform track maintenance in Queens.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546745"
-      },
-      {
-        "eventId": "266863",
-        "firstDelayAt": "2026-09-10T18:47:00.000",
-        "header": "Downtown E F trains are running local from Forest Hills-71 Av to Jackson Heights-Roosevelt Av while we remove a train with a door problem at Forest Hills-71 Av.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546665"
-      },
-      {
-        "eventId": "266781",
-        "firstDelayAt": "2026-09-10T11:26:00.000",
-        "header": "Downtown E F trains are running with delays while we perform track maintenance near 5 Av/53 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546537"
-      },
-      {
-        "eventId": "266773",
-        "firstDelayAt": "2026-09-10T09:51:00.000",
-        "header": "Uptown A C E trains are running with delays.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546518"
-      },
-      {
-        "eventId": "266730",
-        "firstDelayAt": "2026-09-10T05:29:00.000",
-        "header": "Uptown E trains are rerouted via Roosevelt Island from Manhattan to Queens while we perform track maintenance near Lexington Av/53 St.",
-        "labels": [
-          "delays",
-          "reroute"
-        ],
-        "alertId": "546438"
-      },
-      {
-        "eventId": "266718",
-        "firstDelayAt": "2026-09-10T00:14:00.000",
-        "header": "E F trains are running with delays in both directions while we perform track maintenance in Queens.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546410"
-      },
-      {
-        "eventId": "266629",
-        "firstDelayAt": "2026-09-09T09:05:00.000",
-        "header": "A C E trains are running with delays in both directions after FDNY responded to a report of smoke at High St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546244"
-      },
-      {
-        "eventId": "266596",
-        "firstDelayAt": "2026-09-09T00:20:00.000",
-        "header": "E F trains are running with delays in both directions while we perform track maintenance in Queens.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546161"
-      },
-      {
-        "eventId": "266576",
-        "firstDelayAt": "2026-09-08T21:06:00.000",
-        "header": "Downtown C E trains are running with delays while we address a signal problem near Spring St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546130"
-      },
-      {
-        "eventId": "266573",
-        "firstDelayAt": "2026-09-08T20:25:00.000",
-        "header": "Downtown C E trains are running with delays while we address a signal problem near Spring St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546121"
-      },
-      {
-        "eventId": "266558",
-        "firstDelayAt": "2026-09-08T18:35:00.000",
-        "header": "Downtown C E trains are running with delays while we address a signal malfunction near Spring St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "546083"
-      },
-      {
-        "eventId": "266501",
-        "firstDelayAt": "2026-09-08T12:03:00.000",
-        "header": "Downtown E F trains are running with delays while we perform signal maintenance near Jackson Heights-Roosevelt Av.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545972"
-      },
-      {
-        "eventId": "266435",
-        "firstDelayAt": "2026-09-08T00:07:00.000",
-        "header": "Uptown E trains are delayed while we remove a train from service at 5 Av/53 St.",
-        "labels": [
-          "delays"
-        ],
-        "alertId": "545846"
       }
     ],
     "state": "ok",

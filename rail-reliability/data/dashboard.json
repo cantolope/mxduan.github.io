@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T17:39:11.750028Z",
+  "generatedAt": "2026-12-29T22:53:05.578282Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,16 +20,33 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-29T17:34:06Z",
-    "fetchedAt": "2026-12-29T17:39:11.750028Z",
+    "sourceAt": "2026-12-29T22:49:39Z",
+    "fetchedAt": "2026-12-29T22:53:05.578282Z",
     "state": "ok",
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "lmm:alert:282453:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "Jamaica-bound [E][F] trains are running with delays after we removed a train with a door problem from service at Forest Hills-71 Av.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1798582622,
+            "end": 1798584900
+          }
+        ],
+        "createdAt": 1798582622,
+        "updatedAt": 1798583871
+      }
+    ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "3dfeb0389e5bbf6cc9e643764576f69fc72da02ee5cc26a41ee84c11dab6e8ac"
+    "sha256": "6ed8992d338ce05613b1789d33d8787a680de67de8284d2db12cf8a32f6a5852"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-29T17:39:11.750028Z",
+    "fetchedAt": "2026-12-29T22:53:05.578282Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
@@ -43,17 +60,10 @@
   },
   "history": {
     "coverageEnd": "2026-11-29T18:55:00.000",
-    "fetchedAt": "2026-12-28T18:55:55.250691Z",
+    "fetchedAt": "2026-12-29T22:53:05.578282Z",
     "source": "https://data.ny.gov/resource/7kct-peq7.json",
     "periods": {
       "day": [
-        {
-          "start": "2026-08-31",
-          "end": "2026-09-01",
-          "coverage": "archive-window",
-          "count": 2,
-          "days": 1
-        },
         {
           "start": "2026-09-01",
           "end": "2026-09-02",
@@ -883,6 +893,13 @@
         {
           "start": "2026-12-28",
           "end": "2026-12-29",
+          "coverage": "unavailable",
+          "count": null,
+          "days": null
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-30",
           "coverage": "unavailable",
           "count": null,
           "days": null

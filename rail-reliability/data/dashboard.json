@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T02:20:39.845729Z",
+  "generatedAt": "2026-12-29T09:49:57.113326Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,30 +20,40 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-29T02:19:43Z",
-    "fetchedAt": "2026-12-29T02:20:39.845729Z",
+    "sourceAt": "2026-12-29T08:58:59Z",
+    "fetchedAt": "2026-12-29T09:49:57.113326Z",
     "state": "ok",
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "lmm:alert:282369:26",
+        "type": "Delays",
+        "planned": false,
+        "priority": 26,
+        "header": "[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.",
+        "description": "",
+        "periods": [
+          {
+            "start": 1798521865,
+            "end": 1798538280
+          }
+        ],
+        "createdAt": 1798521865,
+        "updatedAt": 1798521874
+      }
+    ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "c91e9b64d950381765bd8e3b149fa26e7655b58cbdac59c8fbeffbe638ac3380"
+    "sha256": "ac2d16539621b69a4c85777c960672d0aae0ba167b8986bfdd85014aa65e15f4"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-29T02:20:39.845729Z",
+    "fetchedAt": "2026-12-29T09:49:57.113326Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Service Closed",
-        "reason": "Victoria Line: Service will resume later this morning.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-29T01:18:40Z",
-            "toDate": "2026-12-29T05:20:04Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."
@@ -4196,7 +4206,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-28T07:59:36.937650Z",
+    "fetchedAt": "2026-12-29T09:49:57.113326Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

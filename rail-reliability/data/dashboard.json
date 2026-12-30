@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T22:53:05.578282Z",
+  "generatedAt": "2026-12-30T03:28:10.056790Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,40 +20,30 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-29T22:49:39Z",
-    "fetchedAt": "2026-12-29T22:53:05.578282Z",
+    "sourceAt": "2026-12-30T03:07:46Z",
+    "fetchedAt": "2026-12-30T03:28:10.056790Z",
     "state": "ok",
-    "alerts": [
-      {
-        "id": "lmm:alert:282453:26",
-        "type": "Delays",
-        "planned": false,
-        "priority": 26,
-        "header": "Jamaica-bound [E][F] trains are running with delays after we removed a train with a door problem from service at Forest Hills-71 Av.",
-        "description": "",
-        "periods": [
-          {
-            "start": 1798582622,
-            "end": 1798584900
-          }
-        ],
-        "createdAt": 1798582622,
-        "updatedAt": 1798583871
-      }
-    ],
+    "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "6ed8992d338ce05613b1789d33d8787a680de67de8284d2db12cf8a32f6a5852"
+    "sha256": "9a7fa8cf7e0c49345bc411733c4bf60a6540a33b5962a212a18169679b5e916b"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-29T22:53:05.578282Z",
+    "fetchedAt": "2026-12-30T03:28:10.056790Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Service Closed",
+        "reason": "Victoria Line: Service will resume later this morning.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-30T01:20:24Z",
+            "toDate": "2026-12-30T06:26:36Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

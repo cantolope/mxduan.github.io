@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T06:06:11.351004Z",
+  "generatedAt": "2026-12-31T14:28:56.152562Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,23 +20,30 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-31T04:35:13Z",
-    "fetchedAt": "2026-12-31T06:06:11.351004Z",
+    "sourceAt": "2026-12-31T14:28:28Z",
+    "fetchedAt": "2026-12-31T14:28:56.152562Z",
     "state": "ok",
     "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "1f347731313d5cf024cafe6b250b94da197e683f0138d925d6b9226a739a7f42"
+    "sha256": "64b42e3802f7bd6dbc572e8b7f5ce276ff577dcb945341350817428e33005d48"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-31T06:06:11.351004Z",
+    "fetchedAt": "2026-12-31T14:28:56.152562Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Good Service",
-        "reason": "",
-        "validity": []
+        "label": "Minor Delays",
+        "reason": "Victoria Line: Minor delays due to train cancellations.",
+        "validity": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+            "fromDate": "2026-12-31T14:03:06Z",
+            "toDate": "2027-01-01T01:29:00Z",
+            "isNow": true
+          }
+        ]
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."
@@ -4189,7 +4196,7 @@
       }
     ],
     "state": "ok",
-    "fetchedAt": "2026-12-30T11:14:07.652045Z",
+    "fetchedAt": "2026-12-31T14:28:56.152562Z",
     "source": "https://data.ny.gov/resource/r7qk-6tcy.json"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T14:28:56.152562Z",
+  "generatedAt": "2026-12-31T21:01:50.649146Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,30 +20,40 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2026-12-31T14:28:28Z",
-    "fetchedAt": "2026-12-31T14:28:56.152562Z",
+    "sourceAt": "2026-12-31T20:59:39Z",
+    "fetchedAt": "2026-12-31T21:01:50.649146Z",
     "state": "ok",
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "lmm:planned_work:37332",
+        "type": "Station Notice",
+        "planned": true,
+        "priority": 3,
+        "header": "At 7 Av [B][D][E] - exits to street level will be subject to closure on New Year's Eve",
+        "description": "What's happening?\nNew Year's Eve in Times Square",
+        "periods": [
+          {
+            "start": 1798736400,
+            "end": 1798779660
+          }
+        ],
+        "createdAt": 1798560647,
+        "updatedAt": 1798573847
+      }
+    ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "64b42e3802f7bd6dbc572e8b7f5ce276ff577dcb945341350817428e33005d48"
+    "sha256": "af247b9cf33404d3bd7551d861586b2aa913f151b936c8c07a843ae70a5958d4"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2026-12-31T14:28:56.152562Z",
+    "fetchedAt": "2026-12-31T21:01:50.649146Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Minor Delays",
-        "reason": "Victoria Line: Minor delays due to train cancellations.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2026-12-31T14:03:06Z",
-            "toDate": "2027-01-01T01:29:00Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."

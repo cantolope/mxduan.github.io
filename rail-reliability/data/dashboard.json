@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T01:52:52.071760Z",
+  "generatedAt": "2027-01-01T09:40:10.125107Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,33 +20,33 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2027-01-01T01:48:50Z",
-    "fetchedAt": "2027-01-01T01:52:52.071760Z",
+    "sourceAt": "2027-01-01T09:39:36Z",
+    "fetchedAt": "2027-01-01T09:40:10.125107Z",
     "state": "ok",
     "alerts": [
       {
-        "id": "lmm:planned_work:37332",
-        "type": "Station Notice",
+        "id": "lmm:planned_work:37135",
+        "type": "Sunday Schedule",
         "planned": true,
-        "priority": 3,
-        "header": "At 7 Av [B][D][E] - exits to street level will be subject to closure on New Year's Eve",
-        "description": "What's happening?\nNew Year's Eve in Times Square",
+        "priority": 8,
+        "header": "Subways operate on a Sunday Schedule for New Year's Day",
+        "description": "",
         "periods": [
           {
-            "start": 1798736400,
-            "end": 1798779660
+            "start": 1798779600,
+            "end": 1798865959
           }
         ],
-        "createdAt": 1798560647,
-        "updatedAt": 1798573847
+        "createdAt": 1797453826,
+        "updatedAt": 1797453849
       }
     ],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "84da5d03d7e6e9b9f0b3522cc888135a820650de136bace6c1a5327445d796a9"
+    "sha256": "43ecb7e2e6cd276197d9ff1e48d36a8ab543ed74599c9b2cb561c1cc2734d6d6"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2027-01-01T01:52:52.071760Z",
+    "fetchedAt": "2027-01-01T09:40:10.125107Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [

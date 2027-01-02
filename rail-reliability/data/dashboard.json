@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T03:23:21.722616Z",
+  "generatedAt": "2027-01-02T10:48:27.159792Z",
   "tozai": {
     "state": "manual",
     "publishedDate": "2026-10-06",
@@ -20,47 +20,23 @@
     "method": "Manual review of official page. Direct machine fetch403. Not an automatic adapter."
   },
   "current": {
-    "sourceAt": "2027-01-02T03:18:47Z",
-    "fetchedAt": "2027-01-02T03:23:21.722616Z",
+    "sourceAt": "2027-01-02T10:41:00Z",
+    "fetchedAt": "2027-01-02T10:48:27.159792Z",
     "state": "ok",
-    "alerts": [
-      {
-        "id": "lmm:planned_work:37135",
-        "type": "Sunday Schedule",
-        "planned": true,
-        "priority": 8,
-        "header": "Subways operate on a Sunday Schedule for New Year's Day",
-        "description": "",
-        "periods": [
-          {
-            "start": 1798779600,
-            "end": 1798865959
-          }
-        ],
-        "createdAt": 1797453826,
-        "updatedAt": 1797453849
-      }
-    ],
+    "alerts": [],
     "source": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fsubway-alerts",
-    "sha256": "bb8477faeccba04df967fe295b95a9d3deb1701ae4d407b13a57601612c40ab1"
+    "sha256": "70829d099646a1cb17203c7cfd89dd66e28627c6609fb8a70b6beee83745fa44"
   },
   "victoria": {
     "state": "ok",
-    "fetchedAt": "2027-01-02T03:23:21.722616Z",
+    "fetchedAt": "2027-01-02T10:48:27.159792Z",
     "sourceAt": null,
     "source": "https://api.tfl.gov.uk/Line/victoria/Status",
     "statuses": [
       {
-        "label": "Service Closed",
-        "reason": "Victoria Line: Service will resume later this morning.",
-        "validity": [
-          {
-            "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-            "fromDate": "2027-01-02T01:18:49Z",
-            "toDate": "2027-01-02T06:21:43Z",
-            "isNow": true
-          }
-        ]
+        "label": "Good Service",
+        "reason": "",
+        "validity": []
       }
     ],
     "definition": "Operator line status; not delayed trains or a punctuality percentage. Historical retention not verified."
